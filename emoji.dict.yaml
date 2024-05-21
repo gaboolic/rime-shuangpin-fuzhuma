@@ -1,0 +1,2672 @@
+# emoji.dict.yaml
+# 雪齋 <leoyoontsaw@gmail.com>
+# 編碼以 Unicode 分類爲主，Kunki Chou 整理
+# 29-Apr-2014 添加字頻，字頻得自 http://www.emojitracker.com ，統計自 twitter.com
+
+---
+name: emoji
+version: "2.5"
+sort: by_weight
+use_preset_vocabulary: false
+columns:
+  - text
+  - code
+  - weight
+...
+
+# Custom
+➜ 	cmd;
+🄯	copyleft;
+🉑	ke;
+
+#天氣
+☀	sunny;tian'qi`weather	10908516
+☔	rain;tian'qi`weather	951774
+⛈	storm;tian'qi`weather
+⛆	haze;tian'qi`weather
+⛅	cloudy;tian'qi`weather	771487
+☁	cloud;tian'qi`weather	2024540
+❄	snow;tian'qi`weather	2407391
+⚡	lightening;tian'qi`weather	952903
+🌊	tsunami;tian'qi`weather	1043014
+🌀	typhoon;tian'qi`weather	1434111
+🌂	rain;tian'qi`weather	139837
+🌁	fog;tian'qi`weather	68865
+#自然
+🌃	night;zi'ran`nature	309628
+🌄	sunrise;zi'ran`nature	158657
+🌅	dawn;zi'ran`nature	447459
+🌆	dusk;zi'ran`nature	151344
+🌇	sunset;zi'ran`nature	137905
+🌈	rainbow;zi'ran`nature	713068
+🌉	night;zi'ran`nature	77242
+🌋	volcano;zi'ran`nature	102404
+🌌	milkyway;zi'ran`nature	384578
+#地球
+🌍	world;di'qiu`globe	1209176
+🌎	world;di'qiu`globe	1190195
+🌏	world;di'qiu`globe	557643
+🌐	globe;di'qiu	102806
+#天體
+🌑	newmoon;lunar;tian'ti`celestial	717191
+🌒	lunar;tian'ti`celestial	569330
+🌓	lunar;tian'ti`celestial	575153
+🌔	lunar;tian'ti`celestial	555204
+🌕	fullmoon,lunar;tian'ti`celestial	752822
+🌖	lunar;tian'ti`celestial	528816
+🌗	lunar;tian'ti`celestial	552074
+🌘	lunar;tian'ti`celestial	538503
+🌙	crescent,moon;tian'ti`celestial	1676075
+🌚	new,moon;tian'ti`celestial	5502431
+🌛	moon;tian'ti`celestial	386495
+🌜	moon;tian'ti`celestial	353601
+🌝	full,moon;tian'ti`celestial	1812416
+🌞	sun;tian'ti`celestial	3028152
+🌟	star;tian'ti`celestial	2380502
+🌠	star;tian'ti`celestial
+#植物
+🌰	chestnut,nut;zhi'wu`plant	189349
+🌱	seed,tree;zhi'wu`plant	215939
+🌲	evergreen,tree;zhi'wu`plant	265862
+🌳	deciduous,tree;zhi'wu`plant	284983
+🌴	palm,tree;zhi'wu`plant	1952713
+🌵	cactus;zhi'wu`plant	1770620
+🌷	tulip,flower;zhi'wu`plant	1383323
+🌸	cherry,flower;zhi'wu`plant	9835327
+🌹	rose,flower;zhi'wu`plant	11591746
+🌺	hibiscus,flower;zhi'wu`plant	2647722
+🌻	sun,flower;zhi'wu`plant	1607728
+🌼	blossom,flower;zhi'wu`plant	754131
+🌽	maize,harvest;zhi'wu`plant	231763
+🌾	rice,harvest;zhi'wu`plant	644982
+🌿	herb,leaf;zhi'wu`plant	667177
+🍀	fourleaf,leaf;zhi'wu`plant	1822124
+🍁	maple,leaf;zhi'wu`plant	1313274
+🍂	fallen,leaf;zhi'wu`plant	907880
+🍃	leaf,wind;zhi'wu`plant	1659761
+🍄	mushroom;zhi'wu`plant	360205
+#水果
+🍅	tomato,vagetable;shui'guo`fruit	142801
+🍆	eggplant,vegetable;shui'guo`fruit
+🍇	grape;shui'guo`fruit	408946
+🍈	pomelo;shui'guo`fruit	63763
+🍉	watermelon;shui'guo`fruit	839223
+🍊	orange;shui'guo`fruit	395798
+🍋	lemon;shui'guo`fruit	267089
+🍌	banana;shui'guo`fruit	968374
+🍍	pinapple;shui'guo`fruit	466668
+🍎	apple,red;shui'guo`fruit	479779
+🍏	apple,green;shui'guo`fruit	184593
+🍐	pear;shui'guo`fruit	96351
+🍑	peach;shui'guo`fruit	465304
+🍒	cherry;shui'guo`fruit	576022
+🍓	strawberry;shui'guo`fruit	658670
+#食物
+🍔	hamberger;shi'wu`food	918418
+🍕	pie;shi'wu`food	2646435
+🍖	meat,bone;shi'wu`food	232560
+🍗	chicken,leg;shi'wu`food	617039
+🍘	rice,cracker;shi'wu`food	36448
+🍙	rice,ball;shi'wu`food	68303
+🍚	rice;shi'wu`food	213603
+🍛	rice,curry;shi'wu`food	203831
+🍜	nuddle;shi'wu`food	458638
+🍝	spaghetti,nuddle;shi'wu`food	561103
+🍞	bread;shi'wu`food	355183
+🍟	french,fries;shi'wu`food	881153
+🍠	sweet,potato;shi'wu`food	59682
+🍡	dango,skewer;shi'wu`food	86912
+🍢	oden,skewer;shi'wu`food	94296
+🍣	sushi;shi'wu`food	279845
+🍤	fried,shrimp;shi'wu`food	356626
+🍥	fish,cake;shi'wu`food	223313
+🍦	icecream;shi'wu`food	951968
+🍧	icecream,shaved;shi'wu`food	313125
+🍨	icecream;shi'wu`food	192195
+🍩	doughnut;shi'wu`food	1334698
+🍪	cookie,biscuit;shi'wu`food	1042322
+🍫	chocolate;shi'wu`food	795966
+🍬	candy;shi'wu`food	368065
+🍭	lollipop,candy;shi'wu`food	838169
+🍮	custard,cake;shi'wu`food	193118
+🍯	honey,pot;shi'wu`food	164405
+🍰	cake,slice;shi'wu`food
+🍱	bentobox,meal;shi'wu`food	190598
+🍲	meal,pot;shi'wu`food	248437
+🍳	cooking,pan;shi'wu`food	371933
+#飲料
+🍵	tea,cup;yin'liao`beverage	236491
+🍶	shake,bottle;yin'liao`beverage	53858
+🍷	wine,glass;yin'liao`beverage	1092026
+🍸	cocktail,glass;yin'liao`beverage	880423
+🍹	drink,tropical;yin'liao`beverage	831315
+🍺	beer,mug;yin'liao`beverage	1207404
+🍻	beer,cheers;yin'liao`beverage	2660515
+🍼	baby,bottle;yin'liao`beverage	285011
+#節日
+🎀	ribbon;jie'ri`celebrate	3375792
+🎁	gift,package;jie'ri`celebrate	2080680
+🎂	birthday,cake;jie'ri`celebrate	1552281
+🎃	halloween,lantern;jie'ri`celebrate	842997
+🎄	christmas,tree;jie'ri`celebrate	1862210
+🎅	father,christmas;jie'ri`celebrate	1558671
+🎆	fireworks;jie'ri`celebrate	315235
+🎇	fireworks,spark;jie'ri`celebrate	140551
+🎈	balloon;jie'ri`celebrate	2657791
+🎉	party,popper;jie'ri`celebrate	9538587
+🎊	confetti,congratulations;jie'ri`celebrate	1514576
+🎋	tanabata,tree;jie'ri`celebrate	88966
+🎌	cross,flag;jie'ri`celebrate	52299
+🎍	pine,japan;jie'ri`celebrate	63549
+🎎	doll,japan;jie'ri`celebrate	200574
+🎏	carp,flag;jie'ri`celebrate	47774
+🎐	windchime,balloon;jie'ri`celebrate	64510
+🎑	mid,autumn;jie'ri`celebrate	20195
+🎒	school,entrence;jie'ri`celebrate	62518
+🎓	graduation,cap;jie'ri`celebrate	554877
+#娛樂
+🎠	carouselhorse,park;yu'le`entertainment	43177
+🎡	ferriswheel,park;yu'le`entertainment	94670
+🎢	rollercoaster,park;yu'le`entertainment	157053
+🎣	fishing;yu'le`entertainment	479270
+🎤	microphone,karaokay;yu'le`entertainment	2174297
+🎥	movie,cinema;yu'le`entertainment	1145741
+🎦	cinema,movie;yu'le`entertainment	22495
+🎧	headphone,music;yu'le`entertainment	7705315
+🎨	painting,art;yu'le`entertainment	433879
+🎩	theater,magician;yu'le`entertainment	317170
+🎪	circus,theater;yu'le`entertainment	43558
+🎫	ticket;yu'le`entertainment	26746
+🎬	action,movie;yu'le`entertainment	473788
+🎭	mask,party;yu'le`entertainment	279275
+#遊戲
+🎮	video,game;you'xi	800686
+🎯	dart,target;you'xi`game	219076
+🎰	gamble;you'xi`game	38954
+🎱	billiards;you'xi`game	151739
+⛄	snowman;you'xi`game	1314601
+🎲	dice;you'xi`game	91670
+🎳	bowling;you'xi`game	213258
+🎴	cards,flower;you'xi`game	20840
+#音樂
+🎵	note,music;yin'yue	3386847
+🎶	notes,music;yin'yue	24360083
+🎷	saxophone;yin'yue`music	73147
+🎸	guitar;yin'yue`music	698011
+🎹	piano;yin'yue`music	148245
+🎺	trumpet;yin'yue`music	63479
+🎻	violin;yin'yue`music	101300
+🎼	script,music;yin'yue	688214
+#運動
+🎽	sport,shirt;yun'dong`sport	91072
+🎾	tennis;yun'dong`sport	348955
+🎿	ski,boot;yun'dong`sport	132027
+🏀	basket,ball;yun'dong`sport	3174878
+🏁	racing;yun'dong`sport
+🏂	snowboard,ski;yun'dong`sport	258012
+🏃	run,race;yun'dong`sport	3139065
+🏄	surf;yun'dong`sport	505059
+🏆	win;yun'dong`sport	943031
+🏇	horse,racing;yun'dong`sport	147421
+🏈	football;yun'dong`sport	1935364
+🏉	football,rugby;yun'dong`sport	169892
+🏊	swim;yun'dong`sport	928274
+#建築
+🏠	house;jian'zhu`building	455959
+🏡	house,garden;jian'zhu`building	650064
+🏢	office,building;jian'zhu	108929
+🏣	post,japan;jian'zhu`building	12655
+🏤	post,europe;jian'zhu`building	56285
+🏥	hospital;jian'zhu`building	154418
+🏦	bank;jian'zhu`building	24374
+🏧	atm;jian'zhu`building	41189
+🏨	hotel;jian'zhu`building	44690
+🏩	hotel,love;jian'zhu`building	94572
+🏪	convenience,store;jian'zhu`building	25652
+🏫	school;jian'zhu`building	78016
+🏬	department,store;jian'zhu`building	13297
+🏭	factory;jian'zhu`building	9302
+🏮	lantern,izakaya;jian'zhu`building	17856
+🏯	japan,castle;jian'zhu`building	26602
+🏰	europe,castle;jian'zhu`building	73552
+#動物
+🐀	rat,mouse;dong'wu`animal	119682
+🐁	mouse;dong'wu`animal	43355
+🐂	ox;dong'wu`animal	96159
+🐃	buffalo,ox;dong'wu`animal	55424
+🐄	cow,ox;dong'wu`animal	161179
+🐅	tiger,cat;dong'wu`animal	169674
+🐆	leopard,cat;dong'wu`animal	84249
+🐇	rabbit;dong'wu`animal	137956
+🐈	cat;dong'wu`animal	188700
+🐉	dragon,snake;dong'wu`animal	151856
+🐊	crocodile,snake;dong'wu`animal	238894
+🐋	wheal;dong'wu`animal	458342
+🐌	snail,insect;dong'wu`animal	232225
+🐍	snake;dong'wu`animal	799236
+🐎	horse;dong'wu`animal	360988
+🐏	ram,sheep;dong'wu`animal	137730
+🐐	goat,sheep;dong'wu`animal	138297
+🐑	sheep;dong'wu`animal	303957
+🐒	monkey;dong'wu`animal	808799
+🐓	cock,chicken;dong'wu`animal	226548
+🐔	chicken;dong'wu`animal	453867
+🐕	dog;dong'wu`animal	108103
+🐖	pig;dong'wu`animal	111989
+🐗	boar,pig;dong'wu`animal	128526
+🐘	elephant;dong'wu`animal	595676
+🐙	octopus;dong'wu`animal	608731
+🐚	shell;dong'wu`animal	180517
+🐛	bug,insect;dong'wu`animal	277487
+🐜	ant,insect;dong'wu`animal	232611
+🐝	bee,insect;dong'wu`animal	741357
+🐞	beetle,incect;dong'wu`animal	173367
+🐟	fish;dong'wu`animal	476960
+🐠	fish;dong'wu`animal	558513
+🐡	fish;dong'wu`animal	84272
+🐢	turtle;dong'wu`animal	1108766
+🐣	chick,chicken;dong'wu`animal	878568
+🐤	chick,chicken;dong'wu`animal	266999
+🐥	chick,chicken;dong'wu`animal	693362
+🐦	bird;dong'wu`animal	347226
+🐧	penguin,bird;dong'wu`animal	2197214
+🐨	koala;dong'wu`animal	405843
+🐩	poodle,dog;dong'wu`animal	208888
+🐪	camel;dong'wu`animal	314073
+🐫	camel;dong'wu`animal	262439
+🐬	dolphin;dong'wu`animal	672425
+🐳	wheal;dong'wu`animal	803852
+#生肖
+🐭	mouse,shu;sheng'xiao`zodiac	384001
+🐮	ox,niu;sheng'xiao`zodiac	374332
+🐯	tiger,hu;sheng'xiao`zodiac	1111901
+🐰	rabit,tu;sheng'xiao`zodiac	839623
+🐲	dragon,long;sheng'xiao`zodiac	130431
+🐍	snake,she;sheng'xiao`zodiac	799236
+🐴	horse,ma;sheng'xiao`zodiac	539978
+🐏	sheep,yang;sheng'xiao`zodiac	137730
+🐵	monkey,hou;sheng'xiao`zodiac	378952
+🐔	chicken,ji;sheng'xiao`zodiac	453867
+🐶	dog,gou;sheng'xiao`zodiac	2760967
+🐷	pig,zhu;sheng'xiao`zodiac	1257035
+#獸面
+🐱	cat;shou'mian`animalface	2245073
+🐸	frog;shou'mian`animalface	576379
+🐹	hamster,mouse;shou'mian`animalface	216262
+🐺	wolf;shou'mian`animalface	339595
+🐻	bear;shou'mian`animalface	809156
+🐼	panda;shou'mian`animalface	947653
+🐽	stupid;shou'mian`animalface	426046
+🐾	paw;shou'mian`animalface	665221
+#五官
+👀	eye;wu'guan`body	23438909
+👂	ear;wu'guan`body	663356
+👃	nose;wu'guan`body	701279
+👄	mouth;wu'guan`body	1229323
+👅	tougue;wu'guan`body	2902990
+#手
+👆	up,direction;shou`hand	2257487
+👇	down,direction;shou`hand	2325308
+👈	left,direction;shou`hand	3478729
+👉	right,direction;shou`hand	3766346
+👊	fist;shou`hand	13226267
+👋	palm;shou`hand	12301045
+👌	ok;shou`hand	97194094
+👍	good;shou`hand	37332839
+👎	bad;shou`hand	8034991
+👏	clap;shou`hand	21997828
+👐	no;shou`hand	4304078
+🙌	no;shou`hand	35777430
+🙏	bless;shou`hand	26838022
+#衣物
+👑	clown;yi'wu`clothes	4125318
+👒	hat;yi'wu`clothes	101157
+👓	glasses;yi'wu`clothes	579839
+👔	shirt;yi'wu`clothes	233100
+👕	shirt;yi'wu`clothes	180050
+👖	pants;yi'wu`clothes	304600
+👗	dress;yi'wu`clothes	471785
+👘	dress;yi'wu`clothes	63144
+👙	bikini;yi'wu`clothes	652482
+👚	shirt;yi'wu`clothes	97509
+👛	bag;yi'wu`clothes
+👜	bag;yi'wu`clothes	212062
+👝	bag;yi'wu`clothes	25172
+👞	shoe;yi'wu`clothes	190592
+👟	shoe;yi'wu`clothes	646977
+👠	highheeled,shoe;yi'wu`clothes	622361
+👡	highheeled,shoe;yi'wu`clothes	110674
+👢	boot,shoe;yi'wu`clothes	139855
+👣	footprint;yi'wu`clothes	938055
+#頭
+👤	portrait;tou`head	215858
+👥	portrait;tou`head	234356
+👦	boy,head;tou`head
+👧	girl,head;tou`head	583781
+👨	man,head;tou`head
+👩	woman,head;tou`head
+👮	police;tou`head	325325
+👱	western,head;tou`head	297490
+👲	chinese,head;tou`head	505572
+👳	arabic,head;tou`head	874286
+👴	old,head;tou`head	601592
+👵	old,head;tou`head	795285
+👶	baby,head;tou`head	1684352
+👷	worker,head;tou`head	182830
+👸	queen;tou`head	2129888
+👹	evil;tou`head	1119758
+👺	evil;tou`head	390376
+👻	ghost;tou`head	2236829
+👼	angle;tou`head	2268270
+👽	ghost;tou`head	2040806
+👾	evil;tou`head	716605
+👿	evil;tou`head	1834205
+💀	dead;tou`head	5362119
+#人
+👯	dancing;ren`people	4291879
+👰	wendding;ren`people	582569
+👪	people;ren`people	712062
+👫	people;ren`people	2859426
+👬	people;ren`people	656135
+👭	people;ren`people	2617945
+💁	role;ren`people	33722403
+💂	role;ren`people	1324903
+💃	dancing;ren`people	6913103
+🙅	no;ren`people	10131547
+🙆	lookfar;ren`people	3963552
+🙇	working;ren`people	3390600
+🙋	hand,raise;ren`people	8177749
+🙍	upset;ren`people	3062491
+🙎	stare;ren`people	1068795
+#膚色
+🏻	white;fu'se`tone
+🏼	yellow;fu'se`tone
+🏽	brown;fu'se`tone
+🏾	dark;fu'se`tone
+🏿	black;fu'se`tone
+#化妝
+💄	lip,stick;hua'zhuang`makeup	627751
+💅	nail,polisher;hua'zhuang`makeup	2789941
+💆	face,massage;hua'zhuang`makeup	1698402
+💇	hair,cut;hua'zhuang`makeup	1007552
+💈	hair,cut;hua'zhuang`makeup	154896
+#愛情
+💋	kiss;ai'qing`love	15758247
+💌	love,letter;ai'qing`love	563476
+💍	ring;ai'qing`love	2066268
+💎	diamond;ai'qing`love	2569468
+💏	love;ai'qing`love	2616344
+💐	bouquet;ai'qing`love	1855112
+💑	love;ai'qing`love	1294906
+💒	wedding;ai'qing`love	117072
+#心
+💓	heart;xin	3465507
+💔	broken,heart;xin	16106883
+💕	heart;xin	60923922
+💖	heart;xin	10731414
+💗	heart;xin	11366103
+💘	heart;xin	7458038
+💙	heart;xin	13475552
+💚	heart;xin	6685368
+💛	heart;xin	7326096
+💜	heart;xin	15190285
+💝	heart;xin	1399543
+💞	heart;xin	9423084
+💟	heart;xin	780159
+#效果
+💠	icon;xiao'guo`comic	181185
+💡	bulb;xiao'guo`comic
+💢	hit;xiao'guo`comic	987600
+💣	bomb;xiao'guo`comic	1313794
+💤	sleepy;xiao'guo`comic	3956491
+💥	collision;xiao'guo`comic	2253170
+💦	sweat;xiao'guo`comic	2665811
+💧	tear;xiao'guo`comic	324942
+💨	dash;xiao'guo`comic	2457481
+💩	shit;xiao'guo`comic	6147261
+💪	muscle;xiao'guo`comic	9065904
+💫	dizzy;xiao'guo`comic	2151531
+💬	speech;xiao'guo`comic	595757
+💭	thought;xiao'guo`comic	2136072
+#錢
+💰	money;qian`money	2664138
+💱	money;qian`money	18349
+💲	money;qian`money	162062
+💳	bank,card;qian`money	188370
+💴	bill;qian`money	90155
+💵	bill;qian`money	1062479
+💶	bill;qian`money	116854
+💷	bill;qian`money	165502
+💸	bill;qian`money	1656248
+💹	stock;qian`money	10694
+#符號
+💺	chair,seat;fu'hao`symbol	221817
+💻	computer;fu'hao`symbol	198017
+💼	bag;fu'hao`symbol	97788
+💽	disc;fu'hao`symbol	72091
+💾	floppy,disc;fu'hao`symbol	21799
+💿	cd,disc;fu'hao`symbol	145015
+📀	dvd,disc;fu'hao`symbol	71893
+📁	folder;fu'hao`symbol	10000
+📂	folder;fu'hao`symbol	7982
+📃	page,print;fu'hao`symbol	30498
+📄	page;fu'hao`symbol	39447
+📅	calendar;fu'hao`symbol	54624
+📆	calendar;fu'hao`symbol	43575
+📇	card;fu'hao`symbol	15311
+📈	chart,prosperity;fu'hao`symbol	38156
+📉	chart,depression;fu'hao`symbol	26665
+📊	bar,chart;fu'hao`symbol	29180
+📋	clip,board;fu'hao`symbol	28205
+📌	pin;fu'hao`symbol	80723
+📍	pin;fu'hao`symbol	111597
+📎	clip;fu'hao`symbol	28624
+📏	ruler;fu'hao`symbol	20423
+📐	ruler;fu'hao`symbol	21127
+📑	book,mark;fu'hao`symbol	29100
+📒	note,book;fu'hao`symbol	65717
+📓	note,book;fu'hao`symbol
+📔	note,book;fu'hao`symbol	28900
+📕	note,book;fu'hao`symbol	81908
+📖	book,open;fu'hao`symbol	535575
+📗	book,green;fu'hao`symbol	35913
+📘	book,blue;fu'hao`symbol	39624
+📙	book,orange;fu'hao`symbol	26782
+📚	books;fu'hao`symbol	746311
+📛	name,bar;fu'hao`symbol	33931
+📜	script;fu'hao`symbol	52128
+🔞	numeric,sign;fu'hao`symbol	238572
+🔟	numeric,sign;fu'hao`symbol	103388
+🔠	uppercase;fu'hao`symbol	9838
+🔡	lowercase;fu'hao`symbol	6232
+🔢	numbermode;fu'hao`symbol	33889
+🔣	punctmode;fu'hao`symbol	9030
+🔤	englishmode;fu'hao`symbol	11369
+💮	good;fu'hao`symbol	125042
+💯	good;fu'hao`symbol	19994225
+#⃣	pound,mark;fu'hao`symbol
+⭕	yes;fu'hao`symbol	2252206
+❌	no;fu'hao`symbol	1488451
+#通訊
+📝	memo;tong'xun`communication	554135
+📞	tele,phone;tong'xun`communication	351898
+📟	pager;tong'xun`communication	20463
+📠	fax;tong'xun`communication	18040
+📡	antenna;tong'xun`communication	46362
+📢	speaker;tong'xun`communication	485610
+📣	speaker;tong'xun`communication	137956
+📤	outbox;tong'xun`communication	5938
+📥	inbox;tong'xun`communication	12050
+📦	gift;tong'xun`communication	141694
+📧	email;tong'xun`communication	24228
+📨	email;tong'xun`communication	16366
+📩	email;tong'xun`communication	111180
+📪	mail,box;tong'xun`communication	6542
+📫	mail,box;tong'xun`communication	17484
+📬	newmail,mailbox;tong'xun`communication	40688
+📭	empty,mailbox;tong'xun`communication	8317
+📮	post,box;tong'xun`communication	21236
+📯	horn;tong'xun`communication	28623
+📰	newspaper;tong'xun`communication	58629
+📱	mobile,phone;tong'xun`communication	860006
+📲	mobile,phone;tong'xun`communication	925009
+📳	mobile,phone;tong'xun`communication	20617
+📴	mobile,phone;tong'xun`communication	71891
+📵	no,phone;tong'xun`communication	54069
+📶	signal;tong'xun`communication	91599
+#工具
+💉	inject;gong'ju`tool	932696
+💊	pill;gong'ju`tool	537208
+📷	camara;gong'ju`tool	940278
+📹	vcr;gong'ju`tool	79204
+📺	tv;gong'ju`tool	718012
+📻	radio;gong'ju`tool	69636
+📼	video,cassette;gong'ju`tool	40853
+🍴	fork,knife;gong'ju`tool	1276553
+#介面
+🔀	random,play;jie'mian	14466
+🔁	repeat,play;jie'mian	141631
+🔂	nonrepeat,play;jie'mian	42656
+🔃	repeat,play;jie'mian	181917
+🔄	repeat,play;jie'mian	144265
+🔅	brightness,ui;jie'mian	75157
+🔆	brightness,ui;jie'mian	266473
+🔇	sound,ui;jie'mian	81339
+🔈	sound,ui;jie'mian
+🔉	sound,ui;jie'mian	20183
+🔊	sound,ui;jie'mian	634274
+🔋	battery,ui;jie'mian	189742
+🔌	plug,ui;jie'mian	257275
+🔍	zoom,ui;jie'mian	47211
+🔎	zoom,ui;jie'mian	60711
+🔏	lock,ui;jie'mian	16791
+🔐	lock,ui;jie'mian	470571
+🔑	key,ui;jie'mian	357330
+🔒	lock,ui;jie'mian	270377
+🔓	unlock,ui;jie'mian	182491
+🔔	ring,bell;jie'mian	136160
+🔕	ring,bell;jie'mian	33108
+🔖	book,mark;jie'mian	21147
+🔗	link,ui;jie'mian	39426
+🔘	button,ui;jie'mian	127482
+🔺	previous,ui;jie'mian	170080
+🔻	next,ui;jie'mian	153036
+🔼	previous,ui;jie'mian	40180
+🔽	next,ui;jie'mian	30991
+🆗	ok,buttom;jie'mian	377666
+🆕	new,ui;jie'mian	70256
+🆙	up;,ui;jiemian	196994
+🆒	cool,ui;jie'mian	524082
+🎦	camera,ui;jie'mian	22495
+📶	signal,ui;jie'mian	91599
+#箭頭
+🔙	back;jian'tou	199172
+🔚	end;jian'tou	61628
+🔛	on;jian'tou	76091
+🔜	soon;jian'tou	131712
+🔝	top;jian'tou	564521
+⬆	up,arrow;jian'tou	203143
+⬇	down,arrow;jian'tou	376244
+⬅	left,arrow;jian'tou	397957
+➡	right,arrow;jian'tou	739926
+↗	upright,arrow;jian'tou	308902
+↖	upleft,arrow;jian'tou	148750
+↘	downright,arrow;jian'tou	250329
+↙	downleft,arrow;jian'tou	376844
+◀	back,ui;jian'tou	791619
+▶	preceed,ui;jian'tou	2855698
+⏪	forward,ui;jian'tou	36449
+⏩	babckward,ui;jian'tou	66389
+#輸入法
+🔥	fire;shu'ru'fa`input	5191394
+🔦	light;shu'ru'fa`input	95241
+🔧	tool;shu'ru'fa`input	55000
+🔨	tool;shu'ru'fa`input	235172
+🔩	tool;shu'ru'fa`input	84705
+🔪	knife;shu'ru'fa`input	1424148
+🔫	gun;shu'ru'fa`input	9571757
+🔬	micro,scope;shu'ru'fa`input	40423
+🔭	tele,scope;shu'ru'fa`input	80855
+🔮	cry,sadstal,ball;shu'ru'fa`input	429054
+🔯	hex,star;shu'ru'fa`input	62941
+🔰	shield;shu'ru'fa`input	71043
+🔱	triad;shu'ru'fa`input	181580
+#幾何
+🔲	square;ji'he`geometry	313362
+🔳	square;ji'he`geometry	77243
+🔴	circle;ji'he`geometry	1898394
+🔵	circle;ji'he`geometry	335148
+🔶	rhombic;ji'he`geometry	166498
+🔷	rhombic;ji'he`geometry	159605
+🔸	rhombic;ji'he`geometry	164997
+🔹	rhombic;ji'he`geometry	261498
+#宗敎
+🕀	cross;zong'jiao`religious
+🕁	cross;zong'jiao`religious
+🕂	cross;zong'jiao`religious
+🕃	religious;zong'jiao
+#鐘
+🕐	one,clock;zhong	85680
+🕑	two,clock;zhong	72299
+🕒	three,clock;zhong	63555
+🕓	four,clock;zhong	49878
+🕔	five,clock;zhong	39738
+🕕	six,clock;zhong	23945
+🕖	seven,clock;zhong	25045
+🕗	eight,clock;zhong	31827
+🕘	nine,clock;zhong	43726
+🕙	ten,clock;zhong	35423
+🕚	eleven,clock;zhong	29338
+🕛	twelve,clock;zhong	77109
+🕜	clock,onehalf;zhong	24059
+🕝	twohalf,clock;zhong	19605
+🕞	threehalf,clock;zhong	14573
+🕟	fourhalf,clock;zhong	16914
+🕠	fivehalf,clock;zhong	14460
+🕡	sixhalf,clock;zhong	8660
+🕢	sevenhalf,clock;zhong	21384
+🕣	eighthalf,clock;zhong	10890
+🕤	ninehalf,clock;zhong	16857
+🕥	tenhalfe,clock;zhong	22884
+🕦	elevenhalf,clock;zhong	23384
+🕧	twelvehalf,clock;zhong	19448
+#國
+🗻	japan;guo`landmark	118790
+🗼	france;guo`landmark	58285
+🗽	usa;guo`landmark	188015
+🗾	japan;guo`landmark	18168
+🗿	easter;guo`landmark	344879
+🇯🇵	japan,country;guo	137619
+🇰🇷	korea,country;guo	423154	63792
+🇨🇳	china,country;guo	53912
+🇺🇸	usa,country;guo	1874864	249847	80292
+🇫🇷	france,country;guo	423154	63792
+🇪🇸	spain,country;guo	1874864	249847	139766
+🇮🇹	italy,country;guo	504114
+🇷🇺	russia,country;guo	423154	80292	63792
+🇬🇧	uk,country;guo	499461
+🇩🇪	germany,country;guo	139766
+🇦🇺	austrilia,country;guo
+🇦🇹	austria,country;guo
+🇧🇪	belgium,country;guo
+🇧🇷	brazil,country;guo
+🇨🇦	canada,country;guo
+🇨🇱	chile,country;guo
+🇨🇴	colombia,country;guo
+🇩🇰	denmark,country;guo
+🇫🇮	finland,country;guo
+🇭🇰	hongkong,country;guo
+🇮🇳	india,country;guo
+🇮🇩	indonesia,country;guo
+🇮🇪	ireland,country;guo
+🇮🇱	israel,country;guo
+🇲🇴	macau,country;guo
+🇲🇾	malaysia,country;guo
+🇲🇽	mexico,country;guo
+🇳🇱	netherlands,country;guo
+🇳🇿	newzealand,country;guo
+🇳🇴	norway,country;guo
+🇵🇭	philippin,country;guo
+🇵🇱	poland,country;guo
+🇵🇹	portugal,country;guo
+🇵🇷	puertorico,country;guo
+🇸🇦	saudiarabia,country;guo
+🇸🇬	singapore,country;guo
+🇿🇦	southafrica,country;guo
+🇸🇪	sweden,country;guo
+🇹🇷	turkey,country;guo
+🇨🇭	switzerland,country;guo
+🇦🇪	unitedarab,country;guo
+🇻🇳	vietnam,country;guo
+#表情
+#微笑
+😀	smile,happy;biao'qing	5732540
+😉	smile,happy;biao'qing	34784906
+😊	smile,happy;biao'qing	87799028
+😅	smile,happy;biao'qing	12998885
+😇	smile,happy;biao'qing	3762620
+😈	smile,happy;biao'qing	12022677
+😎	smile,happy;biao'qing	28860296
+😺	smile,happy;biao'qing	841816
+#大笑
+😂	laugh,happy;biao'qing	241199504
+😃	laugh,happy;biao'qing	13208072
+😄	laugh,happy;biao'qing	22690419
+😆	laugh,happy;biao'qing	8660315
+😋	laugh,happy;biao'qing	25368750
+😸	laugh,happy;biao'qing	1349135
+😹	laugh,happy;biao'qing	3046282
+#厭惡
+😱	dislike,bad;biao'qing	17443628
+😲	dislike,bad;biao'qing	2292518
+😷	dislike,bad;biao'qing	12164762
+😗	dislike,bad;biao'qing	1007647
+😩	dislike,bad;biao'qing	77509573
+😴	dislike,bad;biao'qing	22627074
+😵	dislike,bad;biao'qing	2344824
+🙀	dislike,bad;biao'qing	1532341
+#嘆气
+😣	sigh,sad;biao'qing	11902724
+😥	sigh,sad;biao'qing	8279481
+😪	sigh,sad;biao'qing	14381841
+😞	sigh,sad;biao'qing	24327038
+😟	sigh,sad;biao'qing	4067110
+#哭泣
+😭	cry,sad;biao'qing	68806085
+😫	cry,sad;biao'qing	18084845
+#冷淡
+👽	indifferent;biao'qing	2040806
+😌	indifferent;biao'qing	31636039
+😒	indifferent;biao'qing	120603862
+😔	indifferent;biao'qing	79868168
+😚	indifferent;biao'qing	8044811
+😐	indifferent;biao'qing	19934628
+😑	indifferent;biao'qing	27128491
+😕	indifferent;biao'qing	20956092
+😶	indifferent;biao'qing	7690554
+#喜歡
+😍	like,happy;biao'qing	108789568
+😘	like,happy;biao'qing	89072430
+😙	like,happy;biao'qing	1719673
+😚	like,happy;biao'qing	8044811
+😻	like,happy;biao'qing	6298445
+😽	like,happy;biao'qing	1303998
+#驚喜
+😨	surprise;biao'qing	3633824
+😳	surprise;biao'qing	51861810
+😖	surprise;biao'qing	9940594
+😦	surprise;biao'qing	1695715
+😧	surprise;biao'qing	2069022
+😬	surprise;biao'qing	9749617
+😮	surprise;biao'qing	2636735
+😯	surprise;biao'qing	2548727
+#咧嘴笑
+😏	grin;biao'qing	71614858
+😁	grin;biao'qing	65097366
+😜	grin;biao'qing	25047549
+😝	grin;biao'qing	14206104
+😛	grin;biao'qing	6849627
+😼	grin;biao'qing	1676259
+#生气
+👿	angry,bad;biao'qing	1834205
+😠	angry,bad;biao'qing	9979042
+😡	angry,bad;biao'qing	19714661
+😤	angry,bad;biao'qing	13445053
+😾	angry,bad;biao'qing	958974
+#懷疑
+😢	doubt;biao'qing	19730321
+😓	doubt;biao'qing	8695126
+😰	doubt;biao'qing	5641447
+😿	doubt;biao'qing	1841188
+#猴子表情
+🙈	no,see;biao'qing	30945531
+🙉	no,hear;biao'qing	2704402
+🙊	no,speak;biao'qing	22319510
+#交通
+🚀	rocket;jiao'tong`transportation	975972
+🚁	helicopter;jiao'tong`transportation	80491
+🚂	train;jiao'tong`transportation	230112
+🚃	train;jiao'tong`transportation	64648
+🚄	fast,train;jiao'tong`transportation	46800
+🚅	fast,train;jiao'tong`transportation	27916
+🚆	fast,train;jiao'tong`transportation	33452
+🚇	metro;jiao'tong`transportation	40947
+🚈	train;jiao'tong`transportation	19827
+🚉	train;jiao'tong`transportation	70807
+🚊	tram;jiao'tong`transportation	73887
+🚋	tram;jiao'tong`transportation
+🚌	bus;jiao'tong`transportation	206132
+🚍	bus;jiao'tong`transportation	125304
+🚎	bus;jiao'tong`transportation	35618
+🚏	bus;jiao'tong`transportation	9794
+🚐	mini,bus;jiao'tong`transportation	39321
+🚑	ambulence,emergency;jiao'tong`transportation	127898
+🚒	fireman,emergency;jiao'tong`transportation	75797
+🚓	police,emergency;jiao'tong`transportation	180737
+🚔	taxi;jiao'tong`transportation	149871
+🚕	taxi;jiao'tong`transportation	114019
+🚖	car;jiao'tong`transportation	72780
+🚗	car;jiao'tong`transportation	1264744
+🚘	car;jiao'tong`transportation	664416
+🚙	truck;jiao'tong`transportation	474568
+🚚	truck;jiao'tong`transportation	65151
+🚛	truck;jiao'tong`transportation	47428
+🚝	railway;jiao'tong`transportation	17644
+🚞	railway;jiao'tong`transportation	14732
+🚟	cable,car;jiao'tong`transportation	3529
+🚠	cable,car;jiao'tong`transportation	5651
+🚡	cable,car;jiao'tong`transportation	7643
+🚢	ship;jiao'tong`transportation	129782
+🚣	ship;jiao'tong`transportation	234703
+🚤	ship;jiao'tong`transportation	98318
+#標誌
+🚥	traffic;biao'zhi`icon	29616
+🚦	traffic;biao'zhi`icon	100964
+🚧	traffic;biao'zhi`icon	48549
+🚨	traffic;biao'zhi`icon	551124
+🚩	flag;biao'zhi`icon	88212
+🚪	door;biao'zhi`icon	154974
+🚫	admin,sign;biao'zhi`icon	730602
+🚬	admin,sign;biao'zhi`icon	1052832
+🚭	admin,sign;biao'zhi`icon	60459
+🚮	admin,sign;biao'zhi`icon	91451
+🚯	admin,sign;biao'zhi`icon	9041
+🚰	admin,sign;biao'zhi`icon	17040
+🚱	admin,sign;biao'zhi`icon	8234
+🚲	road,sign;biao'zhi`icon	330838
+🚳	road,sign;biao'zhi`icon	5758
+🚴	road,sign;biao'zhi`icon	184153
+🚵	road,sign;biao'zhi`icon	32848
+🚶	road,sign;biao'zhi`icon	5583984
+🚷	road,sign;biao'zhi`icon	56872
+🚸	road,sign;biao'zhi`icon	15503
+🚹	wc;biao'zhi`icon	39606
+🚺	wc;biao'zhi`icon	74818
+🚻	wc;biao'zhi`icon	24966
+🚼	wc;biao'zhi`icon	205220
+🚽	wc;biao'zhi`icon	241549
+🚾	wc;biao'zhi`icon	39773
+🚿	wc;biao'zhi`icon	776310
+🛀	wc;biao'zhi`icon	406079
+🛁	wc;biao'zhi`icon	59030
+🛂	borderadmin;biao'zhi`icon	3810
+🛃	borderadmin;biao'zhi`icon	3849
+🛄	luggage;biao'zhi`icon	2872
+🛅	luggage;biao'zhi`icon	2430
+#數字
+1⃣	one,squared;shu'zi`number
+2⃣	two,squared;shu'zi`number
+3⃣	three,squared;shu'zi`number
+4⃣	four,squared;shu'zi`number
+5⃣	five,squared;shu'zi`number
+6⃣	six,squared;shu'zi`number
+7⃣	seven,squared;shu'zi`number
+8⃣	eight,squared;shu'zi`number
+9⃣	nine,squared;shu'zi`number
+0⃣	zero,squared;shu'zi`number
+🄂	one,withcomma;shu'zi`number
+🄃	two,withcomma;shu'zi`number
+🄄	three,withcomma;shu'zi`number
+🄅	four,withcomma;shu'zi`number
+🄆	five,withcomma;shu'zi`number
+🄇	six,withcomma;shu'zi`number
+🄈	seven,withcomma;shu'zi`number
+🄉	eight,withcomma;shu'zi`number
+🄊	nine,withcomma;shu'zi`number
+🄁	zero,withcomma;shu'zi`number
+#字
+🈵	man,hanzi;zi`kanji	9333
+🈳	kong,hanzi;zi`kanji	9490
+🉐	de,hanzi;zi`kanji	39631
+🈹	ge,hanzi;zi`kanji	13020
+🈯	zhi,hanzi;zi`kanji	7260
+🈺	ying,hanzi;zi`kanji	4969
+🈶	you,hanzi;zi`kanji	4236
+🈚	wu,hanzi;zi`kanji	3202
+🈷	yue,hanzi;zi`kanji	2862
+🈸	shen,hanzi;zi`kanji	3594
+🈐	shou,hanzi;zi`kanji
+🈑	zi,hanzi;zi`kanji
+🈒	shuang,hanzi;zi`kanji
+🈩	yi,hanzi;zi`kanji
+🈔	er,hanzi;zi`kanji
+🈪	san,hanzi;zi`kanji
+🈬	zuo,hanzi;zi`kanji
+🈭	zhong,hanzi;zi`kanji
+🈮	you,hanzi;zi`kanji
+🈕	duo,hanzi;zi`kanji
+🈖	jie,hanzi;zi`kanji
+🈗	tian,hanzi;zi`kanji
+🈘	jiao,hanzi;zi`kanji
+🈙	ying,hanzi;zi`kanji
+🈛	liao,hanzi;zi`kanji
+🈜	qian,hanzi;zi`kanji
+🈝	hou,hanzi;zi`kanji
+🈞	zai,hanzi;zi`kanji
+🈟	xin,hanzi;zi`kanji
+🈠	chu,hanzi;zi`kanji
+🈡	zhong,hanzi;zi`kanji
+🈢	sheng,hanzi;zi`kanji
+🈣	fan,hanzi;zi`kanji
+🈤	sheng,hanzi;zi`kanji
+🈥	chui,hanzi;zi`kanji
+🈦	yan,hanzi;zi`kanji
+🈧	tou,hanzi;zi`kanji
+🈨	bu,hanzi;zi`kanji
+🈫	you,hanzi;zi`kanji
+🈰	zou,hanzi;zi`kanji
+🈱	da,hanzi;zi`kanji
+🈲	jin,hanzi;zi`kanji	9435
+🈴	he,hanzi;zi`kanji	7790
+🈂	sa;zi`katakana	5296
+🈁	koko;zi`katakana	3188
+🈓	de;zi`katakana
+#星座
+♈	aries;xing'zuo`horoscope	157740
+♉	taurus;xing'zuo`horoscope	126345
+♊	gemini;xing'zuo`horoscope	128460
+♋	cancer;xing'zuo`horoscope	201504
+♌	leo;xing'zuo`horoscope	140977
+♍	virgo;xing'zuo`horoscope	119390
+♎	libra;xing'zuo`horoscope	102128
+♏	scorpio;xing'zuo`horoscope	168885
+♐	sagittarius;xing'zuo`horoscope	101701
+♑	capricorn;xing'zuo`horoscope	76847
+♒	aquarius;xing'zuo`horoscope	121862
+♓	pices;xing'zuo`horoscope	89859
+⛎	ophiuchus;xing'zuo`horoscope	12220
+#字母
+#帶括號
+🄐	lettera,bracket;zi'mu
+🄑	letterb,bracket;zi'mu
+🄒	letterc,bracket;zi'mu
+🄓	letterd,bracket;zi'mu
+🄔	lettere,bracket;zi'mu
+🄕	letterf,bracket;zi'mu
+🄖	letterg,bracket;zi'mu
+🄗	letterh,bracket;zi'mu
+🄘	letteri,bracket;zi'mu
+🄙	letterj,bracket;zi'mu
+🄚	letterk,bracket;zi'mu
+🄛	letterl,bracket;zi'mu
+🄜	letterm,bracket;zi'mu
+🄝	lettern,bracket;zi'mu
+🄞	lettero,bracket;zi'mu
+🄟	letterp,bracket;zi'mu
+🄠	letterq,bracket;zi'mu
+🄡	letterr,bracket;zi'mu
+🄢	letters,bracket;zi'mu
+🄣	lettert,bracket;zi'mu
+🄤	letteru,bracket;zi'mu
+🄥	letterv,bracket;zi'mu
+🄦	letterw,bracket;zi'mu
+🄧	letterx,bracket;zi'mu
+🄨	lettery,bracket;zi'mu
+🄩	letterz,bracket;zi'mu
+#帶方框
+🄰	lettera,squared;zi'mu
+🄱	letterb,squared;zi'mu
+🄲	letterc,squared;zi'mu
+🄳	letterd,squared;zi'mu
+🄴	lettere,squared;zi'mu
+🄵	letterf,squared;zi'mu
+🄶	letterg,squared;zi'mu
+🄷	letterh,squared;zi'mu
+🄸	letteri,squared;zi'mu
+🄹	letterj,squared;zi'mu
+🄺	letterk,squared;zi'mu
+🄻	letterl,squared;zi'mu
+🄼	letterm,squared;zi'mu
+🄽	lettern,squared;zi'mu
+🄾	lettero,squared;zi'mu
+🄿	letterp,squared;zi'mu
+🅀	letterq,squared;zi'mu
+🅁	letterr,squared;zi'mu
+🅂	letters,squared;zi'mu
+🅃	lettert,squared;zi'mu
+🅄	letteru,squared;zi'mu
+🅅	letterv,squared;zi'mu
+🅆	letterw,squared;zi'mu
+🅇	letterx,squared;zi'mu
+🅈	lettery,squared;zi'mu
+🅉	letterz,squared;zi'mu
+#帶圓圈
+🅐	lettera,circled;zi'mu
+🅑	letterb,circled;zi'mu
+🅒	letterc,circled;zi'mu
+🅓	letterd,circled;zi'mu
+🅔	lettere,circled;zi'mu
+🅕	letterf,circled;zi'mu
+🅖	letterg,circled;zi'mu
+🅗	letterh,circled;zi'mu
+🅘	letteri,circled;zi'mu
+🅙	letterj,circled;zi'mu
+🅚	letterk,circled;zi'mu
+🅛	letterl,circled;zi'mu
+🅜	letterm,circled;zi'mu
+🅝	lettern,circled;zi'mu
+🅞	lettero,circled;zi'mu
+🅟	letterp,circled;zi'mu
+🅠	letterq,circled;zi'mu
+🅡	letterr,circled;zi'mu
+🅢	letters,circled;zi'mu
+🅣	lettert,circled;zi'mu
+🅤	letteru,circled;zi'mu
+🅥	letterv,circled;zi'mu
+🅦	letterw,circled;zi'mu
+🅧	letterx,circled;zi'mu
+🅨	lettery,circled;zi'mu
+🅩	letterz,circled;zi'mu
+#帶圓角方框
+🅰	lettera,roundsqr;zi'mu`bloodtype	206533
+🅱	letterb,roundsqr;zi'mu`bloodtype	157653
+🅲	letterc,roundsqr;zi'mu
+🅳	letterd,roundsqr;zi'mu
+🅴	lettere,roundsqr;zi'mu
+🅵	letterf,roundsqr;zi'mu
+🅶	letterg,roundsqr;zi'mu
+🅷	letterh,roundsqr;zi'mu
+🅸	letteri,roundsqr;zi'mu
+🅹	letterj,roundsqr;zi'mu
+🅺	letterk,roundsqr;zi'mu
+🅻	letterl,roundsqr;zi'mu
+🅼	letterm,roundsqr;zi'mu
+🅽	lettern,roundsqr;zi'mu
+🅾	lettero,roundsqr;zi'mu`bloodtype
+🅿	letterp,roundsqr;zi'mu	20655
+🆀	letterq,roundsqr;zi'mu
+🆁	letterr,roundsqr;zi'mu
+🆂	letters,roundsqr;zi'mu
+🆃	lettert,roundsqr;zi'mu
+🆄	letteru,roundsqr;zi'mu
+🆅	letterv,roundsqr;zi'mu
+🆆	letterw,roundsqr;zi'mu
+🆇	letterx,roundsqr;zi'mu
+🆈	lettery,roundsqr;zi'mu
+🆉	letterz,roundsqr;zi'mu
+🆎	letterab,roundsqr;zi'mu`bloodtype	25807
+
+#custom
+👖	jeans;people
+👩‍⚕️	worker;people
+👘	kimono;people
+🈚	u7121;symbols
+🇸🇲	marino;flags
+🚼	symbol;symbols
+🚯	litter;symbols
+👩‍❤️‍💋‍👩	woman;people
+📳	mode;symbols
+🇨🇱	chile;flags
+😍	eyes;people
+🇬🇷	greece;flags
+🤒	thermometer;people
+🐴	horse;animals_and_nature
+👼	angel;people
+😻	cat;people
+🙉	evil;animals_and_nature
+💙	heart;symbols
+🤳	selfie;people
+📹	camera;objects
+🎟	tickets;activity
+🇧🇲	bermuda;flags
+♎	libra;symbols
+⌛	hourglass;objects
+🎞	strip;objects
+🚎	trolleybus;travel_and_places
+🌪	tornado;animals_and_nature
+😫	face;people
+⛪	church;travel_and_places
+⏺	button;symbols
+🛋	lamp;objects
+🚔	car;travel_and_places
+🕎	menorah;symbols
+🐫	camel;animals_and_nature
+📗	book;objects
+🍛	curry;food_and_drink
+🎯	dart;activity
+👶	baby;people
+🐂	ox;animals_and_nature
+🔬	microscope;objects
+🍟	fries;food_and_drink
+🔂	one;symbols
+👩‍👧	girl;people
+🇸🇰	slovakia;flags
+👩‍👩‍👧‍👧	girl;people
+🐜	ant;animals_and_nature
+🇲🇾	malaysia;flags
+📖	book;objects
+♌	leo;symbols
+🌿	herb;animals_and_nature
+⚡	zap;animals_and_nature
+🆕	new;symbols
+🍨	cream;food_and_drink
+🍥	cake;food_and_drink
+🛄	claim;symbols
+🏣	office;travel_and_places
+🍦	icecream;food_and_drink
+©️	copyright;symbols
+🇫🇲	micronesia;flags
+🈳	u7a7a;symbols
+🍊	tangerine;food_and_drink
+🤥	face;people
+🇰🇾	islands;flags
+🎳	bowling;activity
+🗂	dividers;objects
+😋	yum;people
+💰	moneybag;objects
+🚋	train;travel_and_places
+😊	blush;people
+🍃	leaves;animals_and_nature
+🐸	frog;animals_and_nature
+🍹	drink;food_and_drink
+🏦	bank;travel_and_places
+🎪	tent;activity
+📃	curl;objects
+🇲🇶	martinique;flags
+🇨🇴	colombia;flags
+🚁	helicopter;travel_and_places
+🇵🇼	palau;flags
+🕣	clock830;symbols
+🇸🇩	sudan;flags
+🤤	face;people
+🐡	blowfish;animals_and_nature
+💺	seat;travel_and_places
+🇬🇳	guinea;flags
+🍮	custard;food_and_drink
+🇧🇯	benin;flags
+🐐	goat;animals_and_nature
+🦍	gorilla;animals_and_nature
+🍠	potato;food_and_drink
+🎈	balloon;objects
+🌞	face;animals_and_nature
+👳‍♀️	turban;people
+👩‍🔬	scientist;people
+💃	dancer;people
+🃏	joker;symbols
+🇧🇱	barthelemy;flags
+🤷	shrugging;people
+💥	boom;animals_and_nature
+🍎	apple;food_and_drink
+🇧🇦	herzegovina;flags
+🔇	mute;symbols
+🇲🇭	islands;flags
+👔	necktie;people
+❓	question;symbols
+💏	woman;people
+🇬🇧	uk;flags
+↩️	hook;symbols
+🏔	snow;travel_and_places
+🔊	sound;symbols
+🍙	ball;food_and_drink
+🇫🇮	finland;flags
+🇮🇹	it;flags
+🗓	calendar;objects
+⏹	button;symbols
+🐱	cat;animals_and_nature
+♋	cancer;symbols
+7️⃣	seven;symbols
+🇧🇬	bulgaria;flags
+👩	woman;people
+🖊	pen;objects
+🌳	tree;animals_and_nature
+🔧	wrench;objects
+🎆	fireworks;travel_and_places
+💅	care;people
+📝	memo;objects
+👨‍👦‍👦	boy;people
+🗃	box;objects
+🎋	tree;animals_and_nature
+💪	muscle;people
+🙃	face;people
+🇧🇮	burundi;flags
+🇸🇧	islands;flags
+⚫	circle;symbols
+👙	bikini;people
+🇷🇺	ru;flags
+🍗	leg;food_and_drink
+👜	handbag;people
+↪️	hook;symbols
+🇨🇫	republic;flags
+🦑	squid;animals_and_nature
+😥	relieved;people
+☃	snow;animals_and_nature
+🎻	violin;activity
+🔞	underage;symbols
+🇲🇽	mexico;flags
+🌶	pepper;food_and_drink
+👓	eyeglasses;people
+💔	heart;symbols
+🆑	cl;symbols
+👑	crown;people
+👱	man;people
+🤕	bandage;people
+👨‍🌾	farmer;people
+🤵	tuxedo;people
+⏩	forward;symbols
+⚖	scale;objects
+🏈	football;activity
+🔍	mag;objects
+🇸🇳	senegal;flags
+👩‍👩‍👧‍👦	boy;people
+🇻🇪	venezuela;flags
+💬	balloon;symbols
+🤗	hugs;people
+🕜	clock130;symbols
+⚪	circle;symbols
+Ⓜ️	m;symbols
+🇯🇪	jersey;flags
+🇫🇯	fiji;flags
+🦆	duck;animals_and_nature
+🕟	clock430;symbols
+🏉	football;activity
+🎏	flags;objects
+㊗️	congratulations;symbols
+🇸🇨	seychelles;flags
+🏘	houses;travel_and_places
+🇹🇩	chad;flags
+👩‍👧‍👧	girl;people
+🇲🇦	morocco;flags
+🤽‍♀️	polo;activity
+🌇	sunrise;travel_and_places
+📚	books;objects
+🔳	button;symbols
+🛁	bathtub;objects
+🇸🇻	salvador;flags
+🤛	left;people
+🌋	volcano;travel_and_places
+▶️	forward;symbols
+😭	sob;people
+🐋	whale2;animals_and_nature
+🎁	gift;objects
+🌴	tree;animals_and_nature
+🇾🇪	yemen;flags
+🔋	battery;objects
+🏮	lantern;objects
+📕	book;objects
+🏸	badminton;activity
+📈	trend;objects
+🇧🇾	belarus;flags
+🌠	stars;travel_and_places
+📦	package;objects
+🇧🇪	belgium;flags
+🍫	bar;food_and_drink
+📟	pager;objects
+🇳🇴	norway;flags
+🔭	telescope;objects
+🛅	luggage;symbols
+🏑	hockey;activity
+🕵️‍♀️	detective;people
+👽	alien;people
+🏪	store;travel_and_places
+🤘	metal;people
+❔	question;symbols
+🐹	hamster;animals_and_nature
+㊙️	secret;symbols
+🇪🇭	sahara;flags
+🐎	racehorse;animals_and_nature
+🌟	star2;animals_and_nature
+🙍	woman;people
+☔	umbrella;animals_and_nature
+💆	woman;people
+🐬	dolphin;animals_and_nature
+👨‍👩‍👧	girl;people
+🎤	microphone;activity
+🇨🇾	cyprus;flags
+🎢	coaster;travel_and_places
+🇵🇱	poland;flags
+🚏	busstop;travel_and_places
+🇦🇹	austria;flags
+😮	mouth;people
+🌘	moon;animals_and_nature
+🌀	cyclone;symbols
+🏡	garden;travel_and_places
+🧀	cheese;food_and_drink
+🗾	japan;travel_and_places
+👁	eye;people
+🍑	peach;food_and_drink
+🦐	shrimp;animals_and_nature
+👵	woman;people
+🐻	bear;animals_and_nature
+👺	goblin;people
+👌	hand;people
+🦏	rhinoceros;animals_and_nature
+🇧🇴	bolivia;flags
+🎒	satchel;people
+🇪🇨	ecuador;flags
+🇳🇫	island;flags
+📡	satellite;objects
+🕓	clock4;symbols
+🏀	basketball;activity
+🏒	hockey;activity
+💓	heartbeat;symbols
+🈶	u6709;symbols
+🐥	chick;animals_and_nature
+🐿	chipmunk;animals_and_nature
+👨‍❤️‍💋‍👨	man;people
+🥔	potato;food_and_drink
+😼	cat;people
+🏫	school;travel_and_places
+😐	face;people
+🇱🇸	lesotho;flags
+🏄	man;activity
+🕖	clock7;symbols
+🕷	spider;animals_and_nature
+🇳🇺	niue;flags
+👤	silhouette;people
+🍾	champagne;food_and_drink
+😲	astonished;people
+👈	left;people
+⛩	shrine;travel_and_places
+🤔	thinking;people
+💟	decoration;symbols
+🇲🇴	macau;flags
+👩‍🎤	singer;people
+🚊	tram;travel_and_places
+🇳🇷	nauru;flags
+🔄	counterclockwise;symbols
+➕	sign;symbols
+🚭	smoking;symbols
+🌾	rice;animals_and_nature
+🔩	bolt;objects
+🔖	bookmark;objects
+🔑	key;objects
+⚗	alembic;objects
+💒	wedding;travel_and_places
+❣	exclamation;symbols
+🎃	lantern;animals_and_nature
+🍭	lollipop;food_and_drink
+🕢	clock730;symbols
+🍂	leaf;animals_and_nature
+🍋	lemon;food_and_drink
+✖️	x;symbols
+💑	man;people
+🇵🇳	islands;flags
+🇦🇸	samoa;flags
+🕊	dove;animals_and_nature
+👪	boy;people
+🤠	face;people
+👾	invader;activity
+🇳🇬	nigeria;flags
+🍝	spaghetti;food_and_drink
+🇱🇦	laos;flags
+👠	heel;people
+👨‍🚀	astronaut;people
+😱	scream;people
+🇴🇲	oman;flags
+🏰	castle;travel_and_places
+💼	briefcase;people
+⬛	square;symbols
+🚵	man;activity
+🛵	scooter;travel_and_places
+🏓	pong;activity
+🛤	track;travel_and_places
+💯	100;symbols
+🎫	ticket;activity
+🤸‍♀️	cartwheeling;activity
+🇩🇿	algeria;flags
+💧	droplet;animals_and_nature
+🛃	customs;symbols
+⏸	button;symbols
+🇬🇺	guam;flags
+🇦🇪	emirates;flags
+🐃	buffalo;animals_and_nature
+⛸	skate;activity
+🏋	man;activity
+🐟	fish;animals_and_nature
+😎	sunglasses;people
+🏳	flag;objects
+®️	registered;symbols
+👩‍👩‍👧	girl;people
+🔌	plug;objects
+🇳🇨	caledonia;flags
+🗨	bubble;symbols
+🗽	liberty;travel_and_places
+1️⃣	one;symbols
+🔡	abcd;symbols
+💍	ring;people
+🥂	glasses;food_and_drink
+🏜	desert;travel_and_places
+🇲🇱	mali;flags
+📼	vhs;objects
+🇱🇨	lucia;flags
+🇹🇨	islands;flags
+⚔	swords;objects
+🙋	woman;people
+👧	girl;people
+💗	heartpulse;symbols
+🎖	military;activity
+📄	up;objects
+🏕	camping;travel_and_places
+🌫	fog;animals_and_nature
+👂	ear;people
+🗑	wastebasket;objects
+🕸	web;animals_and_nature
+🍉	watermelon;food_and_drink
+⬅️	left;symbols
+🏥	hospital;travel_and_places
+🇲🇸	montserrat;flags
+⏰	clock;objects
+🌮	taco;food_and_drink
+⛑	helmet;people
+🇭🇰	kong;flags
+🇧🇫	faso;flags
+🎷	saxophone;activity
+🦁	lion;animals_and_nature
+🇨🇩	kinshasa;flags
+👨‍👧‍👦	boy;people
+👀	eyes;people
+⛺	tent;travel_and_places
+😢	cry;people
+📎	paperclip;objects
+🎊	ball;objects
+🤣	rofl;people
+🇻🇨	grenadines;flags
+🚲	bike;travel_and_places
+🌅	sunrise;travel_and_places
+🏐	volleyball;activity
+🇸🇱	leone;flags
+⏪	rewind;symbols
+🚗	car;travel_and_places
+🕋	kaaba;travel_and_places
+🇨🇽	island;flags
+😀	grinning;people
+🍼	bottle;food_and_drink
+🐘	elephant;animals_and_nature
+👸	princess;people
+🛂	control;symbols
+🛐	worship;symbols
+👕	tshirt;people
+🇩🇲	dominica;flags
+💖	heart;symbols
+6️⃣	six;symbols
+🛡	shield;objects
+😩	weary;people
+🎲	die;activity
+🚵‍♀️	woman;activity
+🇪🇷	eritrea;flags
+💆‍♂️	man;people
+🙏	pray;people
+✌	v;people
+🆖	ng;symbols
+👦	boy;people
+📐	ruler;objects
+📀	dvd;objects
+🇰🇿	kazakhstan;flags
+🚶‍♀️	woman;people
+🏁	flag;travel_and_places
+💽	minidisc;objects
+🛥	boat;travel_and_places
+🎿	ski;activity
+👩‍❤️‍👩	woman;people
+🏟	stadium;travel_and_places
+🇺🇾	uruguay;flags
+🏅	sports;activity
+🚣‍♀️	woman;activity
+🚅	front;travel_and_places
+🚴	man;activity
+🐢	turtle;animals_and_nature
+🇬🇪	georgia;flags
+🙄	eyes;people
+🇮🇩	indonesia;flags
+🎑	scene;travel_and_places
+⛷	skier;activity
+⛳	golf;activity
+🐇	rabbit2;animals_and_nature
+⚾	baseball;activity
+🚡	tramway;travel_and_places
+🎛	knobs;objects
+👨‍💼	worker;people
+👨‍🔧	mechanic;people
+🗳	box;objects
+🌷	tulip;animals_and_nature
+👩‍👧‍👦	boy;people
+🌖	moon;animals_and_nature
+🌡	thermometer;objects
+🖕	fu;people
+🌙	moon;animals_and_nature
+🛌	bed;objects
+🏹	arrow;activity
+🍳	egg;food_and_drink
+🆗	ok;symbols
+💾	disk;objects
+🔒	lock;objects
+🇩🇪	de;flags
+🇲🇰	macedonia;flags
+♈	aries;symbols
+👻	ghost;people
+↗️	right;symbols
+💚	heart;symbols
+🇻🇺	vanuatu;flags
+😟	worried;people
+🤼‍♂️	wrestling;activity
+😵	face;people
+🤝	handshake;people
+🅿️	parking;symbols
+🇰🇮	kiribati;flags
+🇦🇿	azerbaijan;flags
+🐓	rooster;animals_and_nature
+🥑	avocado;food_and_drink
+🎱	8ball;activity
+🤦	facepalming;people
+🕶	sunglasses;people
+👩‍⚖️	judge;people
+👳	turban;people
+👥	silhouette;people
+🍯	pot;food_and_drink
+👨‍⚖️	judge;people
+🍄	mushroom;animals_and_nature
+🦋	butterfly;animals_and_nature
+🕌	mosque;travel_and_places
+🇰🇼	kuwait;flags
+👨‍👨‍👧	girl;people
+🇩🇰	denmark;flags
+◼️	square;symbols
+🤹‍♂️	juggling;activity
+🇬🇭	ghana;flags
+🇹🇼	taiwan;flags
+🇮🇸	iceland;flags
+👡	sandal;people
+⌚	watch;objects
+🌌	way;travel_and_places
+🥐	croissant;food_and_drink
+📯	horn;objects
+🇨🇿	republic;flags
+🕺	dancing;people
+🎸	guitar;activity
+🐗	boar;animals_and_nature
+🤶	claus;people
+🈵	u6e80;symbols
+🚪	door;objects
+🔀	arrows;symbols
+✂️	scissors;objects
+🌧	rain;animals_and_nature
+🇧🇧	barbados;flags
+🇸🇷	suriname;flags
+🔸	diamond;symbols
+🐼	face;animals_and_nature
+5️⃣	five;symbols
+🇬🇹	guatemala;flags
+🙆	woman;people
+👏	clap;people
+🕚	clock11;symbols
+▫️	square;symbols
+🥉	medal;activity
+😄	smile;people
+⚱	urn;objects
+🐚	shell;animals_and_nature
+🇨🇦	canada;flags
+🎂	birthday;food_and_drink
+🇰🇬	kyrgyzstan;flags
+🚉	station;travel_and_places
+🌆	sunset;travel_and_places
+🗼	tower;travel_and_places
+🐁	mouse2;animals_and_nature
+🏋️‍♀️	woman;activity
+💕	hearts;symbols
+🇬🇲	gambia;flags
+👩‍👦	boy;people
+🛳	ship;travel_and_places
+🌯	burrito;food_and_drink
+🀄	mahjong;symbols
+🎚	slider;objects
+🇼🇫	futuna;flags
+🔺	triangle;symbols
+🤜	right;people
+🇦🇷	argentina;flags
+✋	hand;people
+✈️	airplane;travel_and_places
+🍲	stew;food_and_drink
+🥃	glass;food_and_drink
+🌍	africa;animals_and_nature
+0️⃣	zero;symbols
+🕙	clock10;symbols
+📏	ruler;objects
+🍽	cutlery;food_and_drink
+🇸🇬	singapore;flags
+🇳🇮	nicaragua;flags
+✳️	asterisk;symbols
+🚇	metro;travel_and_places
+🎅	santa;people
+🇪🇹	ethiopia;flags
+4️⃣	four;symbols
+👿	imp;people
+💀	skull;people
+⚙	gear;objects
+😸	cat;people
+🇲🇷	mauritania;flags
+🥛	glass;food_and_drink
+⚓	anchor;travel_and_places
+🏤	office;travel_and_places
+😛	tongue;people
+🇿🇼	zimbabwe;flags
+🌈	rainbow;travel_and_places
+🍒	cherries;food_and_drink
+🐰	rabbit;animals_and_nature
+👨‍🔬	scientist;people
+😒	unamused;people
+🌂	umbrella;people
+🎦	cinema;symbols
+↙️	left;symbols
+😹	cat;people
+🙇‍♀️	woman;people
+🦊	face;animals_and_nature
+🍕	pizza;food_and_drink
+😦	frowning;people
+🍇	grapes;food_and_drink
+🇦🇽	islands;flags
+🐏	ram;animals_and_nature
+🕝	clock230;symbols
+🖨	printer;objects
+🅱️	b;symbols
+🇦🇴	angola;flags
+😠	angry;people
+🎵	note;symbols
+↖️	left;symbols
+👩‍💼	worker;people
+🇭🇷	croatia;flags
+🐨	koala;animals_and_nature
+🇳🇦	namibia;flags
+❇️	sparkle;symbols
+🈂️	sa;symbols
+🖥	computer;objects
+2️⃣	two;symbols
+♉	taurus;symbols
+🐕	dog2;animals_and_nature
+🦄	unicorn;animals_and_nature
+🆒	cool;symbols
+🌦	cloud;animals_and_nature
+🇪🇸	es;flags
+📅	date;objects
+🌕	moon;animals_and_nature
+🖐	splayed;people
+🕍	synagogue;travel_and_places
+📧	mail;objects
+🐲	face;animals_and_nature
+🍁	leaf;animals_and_nature
+🐧	penguin;animals_and_nature
+👨‍👧‍👧	girl;people
+🅰️	a;symbols
+🚸	crossing;symbols
+🇦🇫	afghanistan;flags
+😧	anguished;people
+🍧	ice;food_and_drink
+🇧🇶	netherlands;flags
+🇱🇰	lanka;flags
+👚	clothes;people
+👛	purse;people
+👷	man;people
+🚶	man;people
+🔵	circle;symbols
+👨‍👨‍👧‍👧	girl;people
+🕞	clock330;symbols
+🕠	clock530;symbols
+🏚	house;travel_and_places
+🌒	moon;animals_and_nature
+🛏	bed;objects
+🇵🇭	philippines;flags
+♦️	diamonds;symbols
+🇲🇬	madagascar;flags
+😤	triumph;people
+🔼	small;symbols
+*⃣	asterisk;symbols
+🏛	building;travel_and_places
+🔽	small;symbols
+🌽	corn;food_and_drink
+🚝	monorail;travel_and_places
+🇯🇲	jamaica;flags
+🐳	whale;animals_and_nature
+9️⃣	nine;symbols
+💂	guardsman;people
+🍤	shrimp;food_and_drink
+🗣	head;people
+🥞	pancakes;food_and_drink
+🔔	bell;symbols
+🖇	paperclips;objects
+🤸‍♂️	cartwheeling;activity
+⭕	o;symbols
+👨‍🍳	cook;people
+♨️	hotsprings;symbols
+🇲🇵	islands;flags
+🕗	clock8;symbols
+🕛	clock12;symbols
+🐅	tiger2;animals_and_nature
+🇨🇰	islands;flags
+⛵	sailboat;travel_and_places
+🇵🇹	portugal;flags
+👮	policeman;people
+☁️	cloud;animals_and_nature
+🍣	sushi;food_and_drink
+💢	anger;symbols
+📶	strength;symbols
+🍶	sake;food_and_drink
+📱	iphone;objects
+💮	flower;symbols
+📊	chart;objects
+🇦🇲	armenia;flags
+🇲🇳	mongolia;flags
+🇹🇴	tonga;flags
+📌	pushpin;objects
+💋	kiss;people
+🖤	heart;symbols
+🇺🇿	uzbekistan;flags
+🚽	toilet;objects
+🇵🇪	peru;flags
+🔉	sound;symbols
+🗝	key;objects
+👮‍♀️	policewoman;people
+👩‍👩‍👦‍👦	boy;people
+🇬🇵	guadeloupe;flags
+🇫🇴	islands;flags
+🐑	sheep;animals_and_nature
+🕒	clock3;symbols
+✨	sparkles;animals_and_nature
+▪️	square;symbols
+👩‍🍳	cook;people
+🔘	button;symbols
+🤙	hand;people
+👨‍🎓	student;people
+✒️	nib;objects
+🇭🇺	hungary;flags
+🇧🇼	botswana;flags
+🌵	cactus;animals_and_nature
+🏝	island;travel_and_places
+💎	gem;objects
+🍔	hamburger;food_and_drink
+🇹🇰	tokelau;flags
+😅	smile;people
+🤖	robot;people
+🔃	clockwise;symbols
+☣	biohazard;symbols
+🏬	store;travel_and_places
+🕹	joystick;objects
+🇲🇩	moldova;flags
+🚞	railway;travel_and_places
+🇷🇪	reunion;flags
+🎭	arts;activity
+🥋	uniform;activity
+🇵🇷	rico;flags
+⏬	down;symbols
+🥙	flatbread;food_and_drink
+🤾‍♂️	handball;activity
+📋	clipboard;objects
+🏎	car;travel_and_places
+🇱🇷	liberia;flags
+🈁	koko;symbols
+🇸🇿	swaziland;flags
+🐔	chicken;animals_and_nature
+🇳🇿	zealand;flags
+🎽	sash;activity
+‼️	bangbang;symbols
+🚐	minibus;travel_and_places
+🤴	prince;people
+🇮🇳	india;flags
+👫	couple;people
+😴	sleeping;people
+🇪🇬	egypt;flags
+😰	sweat;people
+🍆	eggplant;food_and_drink
+💇‍♂️	man;people
+🍷	glass;food_and_drink
+⭐	star;animals_and_nature
+🗯	bubble;symbols
+🇵🇰	pakistan;flags
+🔅	brightness;symbols
+🍞	bread;food_and_drink
+📥	tray;objects
+👷‍♀️	woman;people
+🔦	flashlight;objects
+💝	heart;symbols
+🇦🇱	albania;flags
+❗	exclamation;symbols
+⬜	square;symbols
+😞	disappointed;people
+⚛	symbol;symbols
+🐵	face;animals_and_nature
+🏺	amphora;objects
+🇵🇫	polynesia;flags
+🇲🇺	mauritius;flags
+👒	hat;people
+🚖	taxi;travel_and_places
+😌	relieved;people
+🥄	spoon;food_and_drink
+🔯	star;symbols
+🏧	atm;symbols
+🇹🇬	togo;flags
+🇩🇴	republic;flags
+🛣	motorway;travel_and_places
+🌹	rose;animals_and_nature
+🎥	camera;objects
+♣️	clubs;symbols
+🍩	doughnut;food_and_drink
+🇧🇩	bangladesh;flags
+👨‍🚒	firefighter;people
+🐞	beetle;animals_and_nature
+💊	pill;objects
+🎹	keyboard;activity
+☝	up;people
+🗻	fuji;travel_and_places
+🛶	canoe;travel_and_places
+☕	coffee;food_and_drink
+➗	sign;symbols
+🙊	evil;animals_and_nature
+🐷	pig;animals_and_nature
+🐣	chick;animals_and_nature
+💂‍♀️	guardswoman;people
+🎣	fish;activity
+💩	poop;people
+🔤	abc;symbols
+🌔	moon;animals_and_nature
+💨	dash;animals_and_nature
+💉	syringe;objects
+✡	david;symbols
+😺	cat;people
+😗	kissing;people
+🚕	taxi;travel_and_places
+✝	cross;symbols
+💇	woman;people
+🇹🇯	tajikistan;flags
+💤	zzz;people
+⛈	rain;animals_and_nature
+🎾	tennis;activity
+🌺	hibiscus;animals_and_nature
+👬	hands;people
+🏗	construction;travel_and_places
+📪	closed;objects
+👨‍🏫	teacher;people
+🌲	tree;animals_and_nature
+😽	cat;people
+🤓	face;people
+🍏	apple;food_and_drink
+🚥	light;travel_and_places
+🌬	face;animals_and_nature
+🚓	car;travel_and_places
+🚟	railway;travel_and_places
+🔕	bell;symbols
+🖼	picture;objects
+🥊	glove;activity
+🍈	melon;food_and_drink
+⏯	button;symbols
+🚺	womens;symbols
+🕕	clock6;symbols
+🇿🇦	africa;flags
+🔜	soon;symbols
+🔷	diamond;symbols
+🖲	trackball;objects
+🌥	cloud;animals_and_nature
+🇮🇪	ireland;flags
+⚒	pick;objects
+🚳	bicycles;symbols
+🥝	fruit;food_and_drink
+😑	expressionless;people
+🤧	face;people
+🏭	factory;travel_and_places
+🥓	bacon;food_and_drink
+🌱	seedling;animals_and_nature
+😆	laughing;people
+🇨🇷	rica;flags
+🔫	gun;objects
+🈯	u6307;symbols
+🚑	ambulance;travel_and_places
+🏃	man;people
+👊	facepunch;people
+🐙	octopus;animals_and_nature
+🚨	light;travel_and_places
+💲	sign;symbols
+🐽	nose;animals_and_nature
+🈷️	u6708;symbols
+☪	crescent;symbols
+🕡	clock630;symbols
+🇰🇪	kenya;flags
+😡	rage;people
+➡️	right;symbols
+⏱	stopwatch;objects
+🔏	pen;objects
+⛏	pick;objects
+〰️	dash;symbols
+🔣	symbols;symbols
+♠️	spades;symbols
+🔟	ten;symbols
+➰	loop;symbols
+🇬🇫	guiana;flags
+🇺🇸	us;flags
+🇬🇱	greenland;flags
+🕑	clock2;symbols
+#️⃣	hash;symbols
+🍱	bento;food_and_drink
+📴	off;symbols
+↔️	arrow;symbols
+🏙	cityscape;travel_and_places
+🇮🇨	islands;flags
+🔐	key;objects
+🔶	diamond;symbols
+🙎	woman;people
+🇽🇰	kosovo;flags
+🇸🇸	sudan;flags
+📞	receiver;objects
+🇰🇵	korea;flags
+🗒	notepad;objects
+🔴	circle;symbols
+☀️	sunny;animals_and_nature
+🐄	cow2;animals_and_nature
+🔠	abcd;symbols
+🎠	horse;travel_and_places
+🌨	snow;animals_and_nature
+🙎‍♂️	man;people
+🐦	bird;animals_and_nature
+🕉	om;symbols
+🇻🇦	city;flags
+🔗	link;objects
+🇵🇬	guinea;flags
+💫	dizzy;animals_and_nature
+🐀	rat;animals_and_nature
+🖋	pen;objects
+🚛	lorry;travel_and_places
+🛎	bell;objects
+⬇️	down;symbols
+🇦🇺	australia;flags
+⛹️‍♀️	woman;activity
+📵	phones;symbols
+🇫🇷	fr;flags
+⁉️	interrobang;symbols
+🇷🇸	serbia;flags
+🦈	shark;animals_and_nature
+🛀	bath;activity
+🇦🇬	barbuda;flags
+😨	fearful;people
+🇧🇹	bhutan;flags
+🚮	place;symbols
+🇦🇶	antarctica;flags
+☮	symbol;symbols
+🇼🇸	samoa;flags
+🔰	beginner;symbols
+🇮🇱	israel;flags
+◻️	square;symbols
+🆓	free;symbols
+☦	cross;symbols
+♓	pisces;symbols
+⚰	coffin;objects
+👩‍💻	technologist;people
+🇷🇼	rwanda;flags
+🆔	id;symbols
+🚾	wc;symbols
+🇹🇳	tunisia;flags
+🚦	light;travel_and_places
+🔱	trident;symbols
+🇭🇹	haiti;flags
+🕯	candle;objects
+🏢	office;travel_and_places
+🚚	truck;travel_and_places
+🏌️‍♀️	woman;activity
+🎴	cards;symbols
+🛩	airplane;travel_and_places
+📉	trend;objects
+👋	wave;people
+❕	exclamation;symbols
+🍘	cracker;food_and_drink
+😣	persevere;people
+🇿🇲	zambia;flags
+💁‍♂️	man;people
+🚂	locomotive;travel_and_places
+📢	loudspeaker;symbols
+🐠	fish;animals_and_nature
+🏊‍♀️	woman;activity
+🙈	evil;animals_and_nature
+👹	ogre;people
+⏫	up;symbols
+🌄	mountains;travel_and_places
+🔓	unlock;objects
+🔮	ball;objects
+😶	mouth;people
+💳	card;objects
+📷	camera;objects
+🍅	tomato;food_and_drink
+🇨🇭	switzerland;flags
+🐊	crocodile;animals_and_nature
+🙌	hands;people
+🎮	game;activity
+👨‍👨‍👦	boy;people
+🎰	machine;activity
+🌝	face;animals_and_nature
+🌗	moon;animals_and_nature
+🌭	hotdog;food_and_drink
+📠	fax;objects
+👐	hands;people
+✍	hand;people
+🚠	cableway;travel_and_places
+🙅‍♂️	man;people
+🛰	satellite;travel_and_places
+🎉	tada;objects
+👨‍🏭	worker;people
+😳	flushed;people
+😝	eyes;people
+🌩	lightning;animals_and_nature
+📘	book;objects
+🙋‍♂️	man;people
+🐒	monkey;animals_and_nature
+🚻	restroom;symbols
+🔹	diamond;symbols
+🤚	hand;people
+🏏	cricket;activity
+🇺🇬	uganda;flags
+💡	bulb;objects
+🏩	hotel;travel_and_places
+💹	chart;symbols
+👱‍♀️	woman;people
+👩‍🌾	farmer;people
+💛	heart;symbols
+🎬	clapper;activity
+😚	eyes;people
+🇱🇾	libya;flags
+🇹🇷	tr;flags
+🍖	bone;food_and_drink
+👩‍🏫	teacher;people
+👨‍✈️	pilot;people
+❤️	heart;symbols
+🇨🇲	cameroon;flags
+🥖	bread;food_and_drink
+🍚	rice;food_and_drink
+🏳️‍🌈	flag;objects
+🍀	clover;animals_and_nature
+🌏	asia;animals_and_nature
+📒	ledger;objects
+🇵🇲	miquelon;flags
+🇰🇳	nevis;flags
+🎺	trumpet;activity
+↕️	down;symbols
+🐝	honeybee;animals_and_nature
+🍍	pineapple;food_and_drink
+👩‍🚒	firefighter;people
+😏	smirk;people
+🚒	engine;travel_and_places
+🇲🇹	malta;flags
+🌎	americas;animals_and_nature
+✔️	mark;symbols
+❌	x;symbols
+🚈	rail;travel_and_places
+🇨🇺	cuba;flags
+🚙	car;travel_and_places
+🐶	dog;animals_and_nature
+🍿	popcorn;food_and_drink
+💿	cd;objects
+🇬🇶	guinea;flags
+🚣	man;activity
+🕔	clock5;symbols
+🦌	deer;animals_and_nature
+♿	wheelchair;symbols
+🚍	bus;travel_and_places
+🇨🇨	islands;flags
+🤢	face;people
+🇸🇭	helena;flags
+🇰🇭	cambodia;flags
+👢	boot;people
+🏴	flag;objects
+🥒	cucumber;food_and_drink
+🐩	poodle;animals_and_nature
+🐺	wolf;animals_and_nature
+♒	aquarius;symbols
+🇧🇳	brunei;flags
+🔨	hammer;objects
+🇨🇳	cn;flags
+👇	down;people
+👰	veil;people
+♻️	recycle;symbols
+📂	folder;objects
+⛹	man;activity
+🏌	man;activity
+🅾️	o2;symbols
+👩‍👩‍👦	boy;people
+🏄‍♀️	woman;activity
+🦅	eagle;animals_and_nature
+🌉	night;travel_and_places
+™️	tm;symbols
+🗿	moyai;objects
+🦉	owl;animals_and_nature
+🐭	mouse;animals_and_nature
+🇷🇴	romania;flags
+🔝	top;symbols
+📬	mail;objects
+🔥	fire;animals_and_nature
+🐖	pig2;animals_and_nature
+🙀	cat;people
+🇲🇪	montenegro;flags
+⛽	fuelpump;travel_and_places
+😔	pensive;people
+🕴	levitating;activity
+🇨🇬	brazzaville;flags
+🚩	post;objects
+♐	sagittarius;symbols
+🕘	clock9;symbols
+📭	mail;objects
+🚆	train2;travel_and_places
+👟	shoe;people
+💸	wings;objects
+🔎	right;objects
+🇬🇾	guyana;flags
+🥗	salad;food_and_drink
+🚱	water;symbols
+📁	folder;objects
+🛬	arrival;travel_and_places
+🐮	cow;animals_and_nature
+🕤	clock930;symbols
+🇯🇵	jp;flags
+🔈	speaker;symbols
+🛢	drum;objects
+🍜	ramen;food_and_drink
+🚜	tractor;travel_and_places
+🇭🇳	honduras;flags
+🍰	cake;food_and_drink
+👨	man;people
+👨‍👨‍👦‍👦	boy;people
+◀️	backward;symbols
+🇮🇲	man;flags
+🖖	salute;people
+👨‍👩‍👦‍👦	boy;people
+🤡	face;people
+🍸	cocktail;food_and_drink
+👅	tongue;people
+☠	crossbones;objects
+🥈	medal;activity
+👨‍💻	technologist;people
+⛅	sunny;animals_and_nature
+😇	innocent;people
+🍢	oden;food_and_drink
+🎗	ribbon;activity
+⛱	ground;objects
+🎼	score;activity
+◾	square;symbols
+👄	lips;people
+🕳	hole;objects
+🐯	tiger;animals_and_nature
+🇧🇿	belize;flags
+🚀	rocket;travel_and_places
+◽	square;symbols
+⛄	snowman;animals_and_nature
+🙆‍♂️	man;people
+🇲🇼	malawi;flags
+📙	book;objects
+☎️	phone;objects
+🛫	departure;travel_and_places
+💄	lipstick;people
+🇳🇵	nepal;flags
+📿	beads;objects
+💈	barber;objects
+🙁	face;people
+🇦🇩	andorra;flags
+🌜	face;animals_and_nature
+😙	eyes;people
+😷	mask;people
+🇨🇮	divoire;flags
+👎	1;people
+⏭	button;symbols
+🏆	trophy;activity
+🗞	roll;objects
+☺️	relaxed;people
+🇬🇸	islands;flags
+😘	heart;people
+🇮🇷	iran;flags
+🏯	castle;travel_and_places
+😓	sweat;people
+🕰	clock;objects
+🚫	ban;symbols
+😪	sleepy;people
+🏞	park;travel_and_places
+🛴	scooter;travel_and_places
+🐍	snake;animals_and_nature
+👩‍👦‍👦	boy;people
+🛠	wrench;objects
+👩‍🔧	mechanic;people
+👃	nose;people
+🛑	sign;symbols
+🖍	crayon;objects
+🤺	fencing;activity
+🌓	moon;animals_and_nature
+🍓	strawberry;food_and_drink
+🐈	cat2;animals_and_nature
+⛰	mountain;travel_and_places
+🕥	clock1030;symbols
+➖	sign;symbols
+⛴	ferry;travel_and_places
+😖	confounded;people
+🏠	house;travel_and_places
+🎙	microphone;objects
+🔛	on;symbols
+⛓	chains;objects
+🍬	candy;food_and_drink
+🚿	shower;objects
+🇻🇬	islands;flags
+🥜	peanuts;food_and_drink
+⚽	soccer;activity
+🚬	smoking;objects
+🇸🇽	maarten;flags
+🌰	chestnut;animals_and_nature
+🚄	side;travel_and_places
+☑️	check;symbols
+😬	grimacing;people
+😈	imp;people
+🦀	crab;animals_and_nature
+⏲	clock;objects
+👩‍🎨	artist;people
+🇸🇦	arabia;flags
+🍵	tea;food_and_drink
+🏊	man;activity
+🚴‍♀️	woman;activity
+🇱🇹	lithuania;flags
+🇮🇴	territory;flags
+🤦‍♀️	facepalming;people
+⚜	lis;symbols
+🤾‍♀️	handball;activity
+⛔	entry;symbols
+😜	eye;people
+✅	mark;symbols
+⬆️	up;symbols
+🤐	face;people
+🍡	dango;food_and_drink
+👨‍⚕️	worker;people
+😁	grin;people
+😕	confused;people
+🇧🇭	bahrain;flags
+🥅	net;activity
+ℹ️	source;symbols
+👩‍🏭	worker;people
+☹	face;people
+🇶🇦	qatar;flags
+🇵🇦	panama;flags
+📍	pushpin;objects
+😾	cat;people
+🇾🇹	mayotte;flags
+📸	flash;objects
+🎌	flags;objects
+🎄	tree;animals_and_nature
+🈲	u7981;symbols
+💱	exchange;symbols
+🚃	car;travel_and_places
+🎓	board;people
+👗	dress;people
+🇵🇸	territories;flags
+🔪	hocho;objects
+👭	hands;people
+⛲	fountain;travel_and_places
+🕧	clock1230;symbols
+🎩	tophat;people
+👯	women;people
+🏷	label;objects
+🥘	food;food_and_drink
+🇺🇦	ukraine;flags
+💘	cupid;symbols
+🏇	racing;activity
+🇳🇱	netherlands;flags
+📣	mega;symbols
+🇸🇹	principe;flags
+🥕	carrot;food_and_drink
+🇨🇻	verde;flags
+📺	tv;objects
+📔	cover;objects
+🦂	scorpion;animals_and_nature
+🇮🇶	iraq;flags
+🆚	vs;symbols
+🆎	ab;symbols
+🇹🇹	tobago;flags
+🌊	ocean;animals_and_nature
+❎	mark;symbols
+🦃	turkey;animals_and_nature
+🌐	meridians;symbols
+📫	mailbox;objects
+💵	dollar;objects
+🙇	man;people
+👍	+1;people
+🌃	stars;travel_and_places
+🐾	prints;animals_and_nature
+☢	radioactive;symbols
+👨‍❤️‍👨	man;people
+🚰	water;symbols
+🕵	detective;people
+🌤	cloud;animals_and_nature
+🇫🇰	islands;flags
+🍐	pear;food_and_drink
+🎐	chime;objects
+🇹🇭	thailand;flags
+🏂	snowboarder;activity
+✉️	email;objects
+⏮	button;symbols
+🤰	woman;people
+🚢	ship;travel_and_places
+👞	shoe;people
+🇲🇻	maldives;flags
+🔆	brightness;symbols
+👩‍🎓	student;people
+😿	face;people
+🔢	1234;symbols
+👆	2;people
+🦇	bat;animals_and_nature
+📰	newspaper;objects
+💁	woman;people
+☂	umbrella;animals_and_nature
+🇦🇼	aruba;flags
+🈹	u5272;symbols
+❄️	snowflake;animals_and_nature
+🗡	dagger;objects
+🇸🇾	syria;flags
+💜	heart;symbols
+💭	balloon;symbols
+🤼‍♀️	wrestling;activity
+🐌	snail;animals_and_nature
+💞	hearts;symbols
+🌼	blossom;animals_and_nature
+🇧🇷	brazil;flags
+🍌	banana;food_and_drink
+🎡	wheel;travel_and_places
+😃	smiley;people
+🇰🇲	comoros;flags
+➿	loop;symbols
+🚌	bus;travel_and_places
+🚤	speedboat;travel_and_places
+🍴	knife;food_and_drink
+🉑	accept;symbols
+🌑	moon;animals_and_nature
+⌨	keyboard;objects
+🤑	face;people
+🙅	woman;people
+📻	radio;objects
+🛍	shopping;objects
+✊	fist;people
+😂	joy;people
+⤵️	down;symbols
+⛎	ophiuchus;symbols
+🕐	clock1;symbols
+🎀	ribbon;objects
+🗄	cabinet;objects
+💻	computer;objects
+🇱🇻	latvia;flags
+🇬🇮	gibraltar;flags
+💐	bouquet;animals_and_nature
+🖱	mouse;objects
+🤞	fingers;people
+🇸🇪	sweden;flags
+🐤	chick;animals_and_nature
+🉐	advantage;symbols
+🗜	clamp;objects
+🏍	motorcycle;travel_and_places
+🇳🇪	niger;flags
+👨‍👧	girl;people
+💣	bomb;objects
+👨‍👦	boy;people
+♍	virgo;symbols
+📜	scroll;objects
+♥️	hearts;symbols
+🔲	button;symbols
+🎧	headphones;activity
+👩‍🚀	astronaut;people
+💴	yen;objects
+🇱🇮	liechtenstein;flags
+🇦🇮	anguilla;flags
+☸	dharma;symbols
+✏️	pencil2;objects
+🥚	egg;food_and_drink
+🆘	sos;symbols
+♏	scorpius;symbols
+👲	mao;people
+☘	shamrock;animals_and_nature
+🦎	lizard;animals_and_nature
+🛒	cart;objects
+🇬🇼	bissau;flags
+🇲🇲	myanmar;flags
+🇵🇾	paraguay;flags
+🇬🇬	guernsey;flags
+🎎	dolls;objects
+🚹	mens;symbols
+👉	right;people
+🙍‍♂️	man;people
+🇻🇮	islands;flags
+🇻🇳	vietnam;flags
+👨‍👩‍👧‍👦	boy;people
+👩‍✈️	pilot;people
+🍻	beers;food_and_drink
+🤹‍♀️	juggling;activity
+🎍	bamboo;animals_and_nature
+🇱🇧	lebanon;flags
+🎶	notes;symbols
+🇰🇷	kr;flags
+🗺	map;objects
+🌚	face;animals_and_nature
+🍺	beer;food_and_drink
+📲	calling;objects
+👨‍🎤	singer;people
+🌻	sunflower;animals_and_nature
+📤	tray;objects
+🇹🇿	tanzania;flags
+📮	postbox;objects
+👴	man;people
+🎇	sparkler;travel_and_places
+🔻	down;symbols
+♊	gemini;symbols
+📓	notebook;objects
+⤴️	up;symbols
+👨‍👩‍👧‍👧	girl;people
+🐆	leopard;animals_and_nature
+👯‍♂️	men;people
+🐛	bug;animals_and_nature
+☯	yang;symbols
+💶	euro;objects
+👣	footprints;people
+☄	comet;animals_and_nature
+🚷	pedestrians;symbols
+🚧	construction;travel_and_places
+👨‍🎨	artist;people
+📆	calendar;objects
+🇪🇪	estonia;flags
+🇩🇯	djibouti;flags
+📛	badge;symbols
+📇	index;objects
+🇲🇿	mozambique;flags
+🇹🇫	territories;flags
+🐪	camel;animals_and_nature
+🇪🇺	eu;flags
+👝	pouch;people
+📽	projector;objects
+⏳	sand;objects
+🇹🇲	turkmenistan;flags
+↘️	right;symbols
+🕦	clock1130;symbols
+🌛	face;animals_and_nature
+🤷‍♂️	shrugging;people
+📨	envelope;objects
+🇬🇦	gabon;flags
+🏨	hotel;travel_and_places
+🈸	u7533;symbols
+💌	letter;objects
+🙂	face;people
+👨‍👨‍👧‍👦	boy;people
+🇹🇱	leste;flags
+🇧🇸	bahamas;flags
+🐉	dragon;animals_and_nature
+🔁	repeat;symbols
+🥀	flower;animals_and_nature
+🏵	rosette;activity
+🈺	u55b6;symbols
+🔙	back;symbols
+🏃‍♀️	woman;people
+🇬🇩	grenada;flags
+8️⃣	eight;symbols
+🇱🇺	luxembourg;flags
+3️⃣	three;symbols
+😯	hushed;people
+🇸🇮	slovenia;flags
+🍪	cookie;food_and_drink
+🚘	automobile;travel_and_places
+🖌	paintbrush;objects
+🤽‍♂️	polo;activity
+🥁	drum;activity
+♑	capricorn;symbols
+😉	wink;people
+✴️	star;symbols
+📩	arrow;objects
+💷	pound;objects
+🏖	umbrella;travel_and_places
+🥇	medal;activity
+💦	drops;animals_and_nature
+⚠️	warning;symbols
+🔚	end;symbols
+🎨	art;activity
+📑	tabs;objects
+🌁	foggy;travel_and_places
+🇨🇼	curacao;flags
+🇹🇻	tuvalu;flags
+🇲🇨	monaco;flags
+🇸🇴	somalia;flags
+💠	inside;symbols
+🇯🇴	jordan;flags
+🆙	up;symbols
+〽️	mark;symbols
+🌸	blossom;animals_and_nature
+🈴	u5408;symbols
+
+# https://github.com/yangshann/rime-dict/blob/master/symbols.dict.yaml
+😂	xiao ku
+🤦	wu lian
+🙃	dao lian
+😰	leng han
+😰	han
+😀	da xiao
+😅	da xiao
+😁	hei hei
+😃	ha ha
+😆	ha ha
+😌	wei xiao
+😄	gao xing
+😏	he he
+😆	kai xin
+😊	xiao
+😭	da ku
+😟	pie zui
+😡	nan guo
+😢	heng
+😔	wu shi
+😰	xia ku
+😲	jing ya
+😮	chi jing
+😦	zhen jing
+😧	jing ya
+😱	ke pa
+😱	kong bu
+😨	hai pa
+😥	bei shang
+😠	nan guo
+😍	se
+😘	wen
+😘	qin
+😚	qin
+💋	wen
+😜	tu she
+😜	ke ai
+😛	tiao pi
+😴	shui
+😴	shui jiao
+😷	kou zhao
+😷	gan mao
+😇	tian shi
+🤗	yong bao
+🤗	bao
+🤔	kao lv
+🤔	xiang
+👏	gu zhang
+👏	huan ying
+👌	ok
+👌	hao
+👍	zan
+👍	ding
+👍	li hai
+👎	fan dui
+👎	dao
+👎	diss
+✌	yeah
+✌	sheng li
+🙏	qi dao
+🙏	bao you
+🙏	he shi
+✋	bu
+✋	zai jian
+💪	qiang
+💪	ji rou
+💪	duan lian
+💪	zhuang
+💗	xin
+❤	ai xin
+💔	xin sui
+💕	ai
+💕	love
+👀	yan
+👀	kan
+👀	qiao
+😈	emo
+😈	mo
+💀	tou gu
+💀	ku lou
+💀	kong bu
+🤖	ji qi ren
+🤖	robot
+👮	jing cha
+💊	yao
+💊	yao wan
+💉	zhen
+💉	da zhen
+👙	bi ji ni
+👙	bikini
+👙	yong yi
+🔒	suo
+🌏	ditu
+🌐	shijie
+🗺	ditu
+🗺	world
+🌏	world
+🌏	di qiu
+🌏	earth
+🌎	world
+🌏	di qiu
+🌎	di qiu
+🌎	earch
+🌏	earch
+💰	qian
+💸	qian
+🤑	qian
+🤑	dollar
+💰	dollar
+💰	mei yuan
+💰	mei dao
+💰	dao
+💸	money
+🛀	xi zao
+🎮	game
+🎮	you xi
+🎮	wan you xi
+🎮	da you xi
+🎁	liwu
+🎉	pai dui
+🎉	party
+🎉	qing zhu
+⚡	shan dian
+⚡	dian
+🆗	ok
+🆗	hao
+☕	coffe
+☕	ka fei
+🍵	kao fei
+☕	xiu xi
+🍵	cha
+🍵	he cha
+🍺	pi jiu
+🍺	jiu
+🍺	he jiu
+🍻	gan bei
+🍻	cheers
+🍚	fan
+🍚	chi fan
+🆙	up
+🆚	vs
+⬆	shang
+⬇	xia
+⬅	zuo
+➡	you
+↖	zuo shang
+↗	you shang
+↘	you xia
+↙	zuo xia
+✔	dui
+✔	gou
+✖	cuo
+✖	cha
+©	ban quan
+©	copyright
+®	zhu ce shang biao
+®	register
+🎵	yin yue
+🎵	music
+✉	xin xi
+📨	email
+📨	you jian
+🏳	qi
+🏳	flag
+✈	fei ji
+☔	san
+🌂	san
+☔	yu san
+🌧	yu
+⛈	xia yu
+🌤	yun
+🌞	tai yang
+🌞	ri
+🌙	yue
+❇	xue
+☆	star
+★	star
+✳	xing
+🌟	xing
+★	xing
+☆	xing
+🌟	wu xing
+☆	wu xing
+🌹	hua
+🌹	rose
+🌹	mei gui
+🐧	qie
+🐼	xiong mao
+🐼	panda
+🐼	da xiong mao
+🕐	shi jian
+🐸	qing wa
+🐸	moha
+🐸	wa
+🐸	gou
+🐸	ha
+∞	wu xian
+∞	wu qiong
+☭	dang
+☭	gong chan dang
+☯	taiji
+☯	yin yang
+♂	nan
+♂	man
+♂	men
+♁	nv
+♁	woman
+♁	women
+💯	bai
