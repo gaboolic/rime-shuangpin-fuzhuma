@@ -622530,3 +622530,11 @@ sort: by_weight
 # 2026-11-26 新增：知乎热榜缺词（2 词）
 成没成	cheng;wv;wv;gg,wg;rh;is;na;dn;vg; mei;du;dy;du;kl;ee;kr;im;dy; cheng;wv;wv;gg,wg;rh;is;na;dn;vg;	0
 穿绳	chuan;by;by;xy,by;iu;jh;el;pw;gy; sheng;sd;sd;sd,sm;er,ee;vu;id;xk;sd;	0
+
+# 2026-12-02 新增：知乎热榜缺词（1 词）
+改价	gai;jw;jw;wj,jw;tj;sk;vh;nt;jw; jia;rj;rl;rj;xp;ol;jp;ww;rj;	0
+
+# 2026-12-02 补录：用户指定（3 词）
+抹匀	mo;fw;fm;fm;je;qj;ue;rg;fm; yun;bd;bd;gd;uf;pm;nw;qu;pd;	0
+匀了	yun;bd;bd;gd;uf;pm;nw;qu;pd; le;al;vl;aa,vu;rp;nn;rl;b,bn;vv;	0
+抹匀了	mo;fw;fm;fm;je;qj;ue;rg;fm; yun;bd;bd;gd;uf;pm;nw;qu;pd; le;al;vl;aa,vu;rp;nn;rl;b,bn;vv;	0

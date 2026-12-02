@@ -5128,6 +5128,148 @@ sort: by_weight
 恶邻	e;yx;yx;xy;dn;mp;fh;go;yx; lin;re;re;el;eb;ol;jt;wy;re;	0
 按实	an;fn;fn;fa;jy;qv;ub;rp;fn; shi;bd;bd;bt;ix;jk;wm;pu;gd;	0
 签书	qian;vq;va;va,vq;nd;hm;rf;tw;va; shu;vd;vd;ad,vd;rh;is;ai;nn;vd;	0
+
+# 2026-12-02 新增：知乎热榜缺词（20 词）
+家师	jia;bu;bu;bu;ih;jo;wj;pe;gn; shi;lj;lj;ab,aj,db,dj;py;lb;pr;jg;aj;	0
+雷将	lei;yt;yt;yt;yw;mw;tq;fl;yt; jiang;lc;dc;dc,jc,pc;lk;li;ak;uq;dc;	0
+云粉	yun;ag,es;es;es,se;up;mi;by;fc;ev; fen;mf;md;mf;li,lu;fh;pp;ow;md;	0
+下宾	xia;ab;ab;ab,ad;dh;my;fy;gh;ab; bin;bb;bb;bb;if;jc;wh;pr;gb;	0
+主墓	zhu;wt;dw;dw;ig,ha;yg;in;y,yg;wt; mu;ct;ct;tm,ct;zg;tg;lg;aj;ct;	0
+主棺	zhu;wt;dw;dw;ig,ha;yg;in;y,yg;wt; guan;ml;mk;mg;wd;dr;ek;sp;lg;	0
+主椁	zhu;wt;dw;dw;ig,ha;yg;in;y,yg;wt; guo;mz;mz;mx;wa;dd;eh;sy;lz;	0
+四帝	si;ke;ke;aa,ke;nk;wc;ys;lh;we; di;wj;wj;jb,wj,lj;iy;yb;ir;up;wj;	0
+墨滴	mo;lt;ht;th,ht;ng;wg;pg;lf;ht; di;dg;dk;dd,dg;ko;eb;kc;iu;dk;	0
+常存	chang;xj;xj;jk,xd,dd;hy;fb;sr;ip;ej; cun;uz;uz;uz,za;sa,da;kd;nh;dh;az;	0
+批站	pi;fb;fb;fb;ja;qp;uv;rx;fb; zhan;lv;lk;lv;bo;yr;id;uh;lk;	0
+报号	bao;fy;fy;fy;jl;qe;ur;rb;fy; hao;kk;kv;kk;or;rs;da;kg;kv;	0
+泵入	beng;uu;uu;uu;to;me,xe;mk;di;uu; ru;pn;pn;pd;ee,uh;oh;ju;ty;pn;	0
+漆箱	qi;du;du;dq,du;kf,ko;ee;kk;is;du; xiang;vo;vo;vx;ns;hu;rq;ts;vm;	0
+特请	te;nc;nc;ns;bk;hi;qk;tr;nc; qing;yo;yo;yq;cl;ib;sv;yg;yo;	0
+独属	du;qi;qi;qi;bf;ki;mc;qt;qi; shu;uy;uy;uy;qh;sb;cv;nt;uy;	0
+盗洞	dao;dm;dm;mc;fa,fd;it;wa;uq;dm; dong;dk;dk;dt;ko;er;kd;im;dk;	0
+致渴	zhi;gw;aw;wv;dj;mk;yh;gc;vw; ke;dr;dv;dh;kr;ev;kf;ij;dv;	0
+闭户	bi;mc;mc;mc;ou;lh;at;uf;mc; hu;du;du;dp,du;qq;is;mh;yn;du;	0
+防呆	fang;ef;ef;ef;bf;ns;tl;by;ef; dai;km;km;km;ow;rd;de;ks;kl;	0
+
+# 2026-12-02 补录：用户指定（5 词）
+孙割	sun;zx;zx;zx;af;nf;hy;bi;zx; ge;bd;bd;dh;ii;jn;wp;pd;gd;	0
+混币器	hun;db;db;dk;ka;ep;kv;ij;db; bi;pj;pj;pj;uy;hb;tr;tm;pj; qi;kk;kk;kk,qk;oo;rr;dd;kk;kk;	0
+混币	hun;db;db;dk;ka;ep;kv;ij;db; bi;pj;pj;pj;uy;hb;tr;tm;pj;	0
+萌宝	meng;co;co;cm;zl;tb;lv;aj;co; bao;by;by;by;ia,ih;ji;wi;pg;gy;	0
+细纲	xi;st;st;st;ew;vw;iq;xl;st; gang;sx;sx;sg;ey;vk;ib;xm;sx;	0
+
+# 2026-12-02 新增：ethereum.org 中文站缺词（107 词）
+链下	lian;ji;jz;jl;dq;oq;zu;ql;ji; xia;ab;ab;ab,ad;dh;my;fy;gh;ab;	0
+链外	lian;ji;jz;jl;dq;oq;zu;ql;ji; wai;xb;xb;xb;fh;ny;ly;qh;xb;	0
+主网	zhu;wt;dw;dw;ig,ha;yg;in;y,yg;wt; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+主链	zhu;wt;dw;dw;ig,ha;yg;in;y,yg;wt; lian;ji;jz;jl;dq;oq;zu;ql;ji;	0
+父链	fu;bx;bx;bi,pd;fy;ck;hb;wq;bx; lian;ji;jz;jl;dq;oq;zu;ql;ji;	0
+根链	gen;mg;mg;mg;wh;dv;ei;sv;lh; lian;ji;jz;jl;dq;oq;zu;ql;ji;	0
+多链	duo;xx;xx;xx;ff;ni;ll;qq;xx; lian;ji;jz;jl;dq;oq;zu;ql;ji;	0
+链头	lian;ji;jz;jl;dq;oq;zu;ql;ji; tou;dd;dd;dd;hx;yk,xk;wm;ud;dd;	0
+叔块	shu;uy;uy;yx;pl;ye;yr;hi;uy; kuai;tg;tg;td,tg;ge,gx;gk;gj;fn;tn;	0
+废块	fei;gy;gd;gf;rh,rl;ie;xi;yn;gy; kuai;tg;tg;td,tg;ge,gx;gk;gj;fn;tn;	0
+出块	chu;uu;vk;ck,aa;pp;uu;sm;bm;va; kuai;tg;tg;td,tg;ge,gx;gk;gj;fn;tn;	0
+逐块	zhu;zu;zu;zu;dq;yo;ju;ep;zn; kuai;tg;tg;td,tg;ge,gx;gk;gj;fn;tn;	0
+双签	shuang;yy;yy;yy;ll;ee,xe;rr;cc;yy; qian;vq;va;va,vq;nd;hm;rf;tw;va;	0
+盲签	mang;wo;wo;ow;is;yu;fq;yn;wm; qian;vq;va;va,vq;nd;hm;rf;tw;va;	0
+下溢	xia;ab;ab;ab,ad;dh;my;fy;gh;ab; yi;dm;dm;dy;kd,ka;et;ka;iu;dm;	0
+零层	ling;ys;ys;yl;yp,yh;mi;tk;fw;yv; ceng;uy;us;uy;qp;si;cb;nf;uv;	0
+卷叠	juan;jv;jv;ef,je;ft;fu;hz;ud;dv; die;yq;yq;qr,qu,yy;lu;em;rf;cc;yq;	0
+喂价	wei;ky;kn;kw;oh;rv;dt;kl;kh; jia;rj;rl;rj;xp;ol;jp;ww;rj;	0
+模幂	mo;md;md;mm;wx;dk;em;sa;ld; mi;bj;bj;bj,jd;iy;bb;wr;pj;gj;	0
+元币	yuan;aw;ee;aw,ee;uk;mu;mp;fq;ee; bi;pj;pj;pj;uy;hb;tr;tm;pj;	0
+标头	biao;mu;mx;mu;wf;df;ef;sf;lx; tou;dd;dd;dd;hx;yk,xk;wm;ud;dd;	0
+吉瓦	ji;tk;uk;ku,uk;go;gr;gd;fk;uk; wa;ad;ad;ad;dh;mi;rw;gn;ad;	0
+负碳	fu;db;dr;db;gm;no;xo;qm;er; tan;uh;uh;ut;tt;mf;mc;dm;uh;	0
+跨层	kua;zk;zk;zk;gr;rs;pa;kh;zk; ceng;uy;us;uy;qp;si;cb;nf;uv;	0
+芬尼	fen;cf;cd;cf;zi,zu;th;lp;aw;cd; ni;ub;ub;ub;qa;sp;cv;nx;ub;	0
+原像	yuan;ix;ix;ix;rf;mf;xy;dr;ix; xiang;ru;rn;rx;xh;oo;jw;wq;rx;	0
+黑入	hei;lh;lh;ad,ha;nn;wf;ph;lf;ae; ru;pn;pn;pd;ee,uh;oh;ju;ty;pn;	0
+端序	duan;le;le;le;be;yb;il;um;le; xu;gy;gl;gy;rp;in;xi;yc;gy;	0
+大端序	da;ar;un;ad;xx;kk;md;dd;an; duan;le;le;le;be;yb;il;um;le; xu;gy;gl;gy;rp;in;xi;yc;gy;	0
+小端序	xiao;lb;ld;ad;pf;nc;yx;ih;vd; duan;le;le;le;be;yb;il;um;le; xu;gy;gl;gy;rp;in;xi;yc;gy;	0
+说明符	shuo;yx;ye;yd;ck;iu;sp;yu;ye; ming;oo;oo;oo;vl;ab;ov;je;oo; fu;vc;vc;vf;nw,nk;hi;rk;tw;vc;	0
+质押者	zhi;ib;pr;bu,pb;um,rm;ho;xo;rf;pr; ya;fj;fj;fj;jp;ql;us;rl;fj; zhe;lo;lo;lo,ol;gv;ja;qo;ft;uo;	0
+质押池	zhi;ib;pr;bu,pb;um,rm;ho;xo;rf;pr; ya;fj;fj;fj;jp;ql;us;rl;fj; chi;dy;dy;dy;kr;ed;ke;ib;dy;	0
+梦幻体育	meng;mx;mx;mx,xl;wf;di;el;ss;lx; huan;yv;yv;yg;rr;vs,xs;ia;xn;sv; ti;rb;rb;rb;xd;om;jf;ws;rb; yu;wo;wo;os,wo;il;yb;bv;yc;wo;	0
+一层网络	yi;aa;aa;aa;dd;mm;fi;g,gg;aa; ceng;uy;us;uy;qp;si;cb;nf;uv; wang;kx;kx;ki;oy;bk;mb;mq;ax; luo;sk;sk;sg;er,eo;vr;is;xt;sk;	0
+独立质押	du;qi;qi;qi;bf;ki;mc;qt;qi; li;wb;wa;da;bb;yt;il;uu;wa; zhi;ib;pr;bu,pb;um,rm;ho;xo;rf;pr; ya;fj;fj;fj;jp;ql;us;rl;fj;	0
+联合质押	lian;et;et;eg;dx;sk;qm;bu;ed; he;rk;rk;rk;eo;or;jd;wg;rk; zhi;ib;pr;bu,pb;um,rm;ho;xo;rf;pr; ya;fj;fj;fj;jp;ql;us;rl;fj;	0
+跨链桥	kua;zk;zk;zk;gr;rs;pa;kh;zk; lian;ji;jz;jl;dq;oq;zu;ql;ji; qiao;ml;ml;mq;wp;dl;ep;st;lq;	0
+包含列表	bao;bs;bs;gs;ut;pu;nv;qn;pv; han;rk;rk;kj,rk;eo;or;jd;wy;rk; lie;dd;dd;dd;fi;mn;gp;gq;dd; biao;fy;fy;fy;ah;qv;at;ge;ah;	0
+分叉选择	fen;bd;bd;bd,db;fu,fi;ch;hp;wv;bd; cha;yd;yd;dy,yd;lh;ei,xi;ri;cy;yd; xuan;ze;ze;zx;bq;yu;qu;tf;ze; ze;ff;fl;ff;jp;qq;uu;rc;fa;	0
+提款地址	ti;fz;fr;fu;je;qo;ut;rj;fr; kuan;tq;ur;qu;ge;go;ge;ff;ur; di;ty;ty;ty;gr,ga;gd;ge;f,fb;ty; zhi;tv;tv;tv;gr;gm;gs;fh;tv;	0
+提款凭证	ti;fz;fr;fu;je;qo;ut;rj;fr; kuan;tq;ur;qu;ge;go;ge;ff;ur; ping;rj;rj;jr;xi;on;jo;wt;rj; zheng;yv;yv;yv;cr;im;ss;yg;yv;	0
+提款密钥	ti;fz;fr;fu;je;qo;ut;rj;fr; kuan;tq;ur;qu;ge;go;ge;ff;ur; mi;bu;be;ub,bu;ip;ju;wv;pn;gs; yao;jo;jo;jo;dl;ob;zv;qe;jo;	0
+提款请求	ti;fz;fr;fu;je;qo;ut;rj;fr; kuan;tq;ur;qu;ge;go;ge;ff;ur; qing;yo;yo;yq;cl;ib;sv;yg;yo; qiu;au,ad;ad;ad;dh;ie;fi;fi;ad;	0
+抗审查性	kang;fj;fj;fk;ji;qn;uo;ry;fj; shen;bu;bu;bu;ip;jl;wg;pj;gu; cha;md;ma;md;wd;dm;ef;sj;ld; xing;xu;xu;xu;ng,na;pm;hl;nt;xu;	0
+无须信任	wu;ay;ay;ag,ay,ee;uk,ur;mu;du;fq;av; xu;py;pr;py,yp;um;ho;ew;ed;pr; xin;rk;rk;ry;xo,xc;or;js;wy;rk; ren;rw;rr;rr;xd,xg,xa;og;jg;wt;rr;	0
+欺诈证明	qi;cq;qr;qq;ve;to;ze;ad;qr; zha;yv;yv;yv;cu;is;sw;yt;yv; zheng;yv;yv;yv;cr;im;ss;yg;yv; ming;oo;oo;oo;vl;ab;ov;je;oo;	0
+密码短语	mi;bu;be;ub,bu;ip;ju;wv;pn;gs; ma;um;um;um;tz;mm;mn;dc;um; duan;ub;ua;ud;ed;ot;oz;td;ud; yu;yk;yk;yw;co;ir;sd;yg;yk;	0
+有效余额	you;uo;uo;ou,uo;sl,dl;kb;nv;e,de;ao; xiao;ww;ww;wj;ij;yk;ah;uq;ww; yu;rm;rh;rb,rd,rh;ef;od;jx;wt;rx; e;by;br;yk;im;jo;ww;pt;gr;	0
+见证数据	jian;ke;ke;ag,ek,ke;pk,pr;bu;ej;mq;av; zheng;yv;yv;yv;cr;im;ss;yg;yv; shu;mw;mw;wl;lj;fk;ph;ov;mw; ju;fg;fk;fj;jo;qr;uc;rn;fk;	0
+默克尔树	mo;lq;hq;hq;nb,nh;wk;pm;lf;hq; ke;ux,ge;ue;eg,ux;sk;ju;cp;dq;ue; er;dx;dx;dx,xd;gf;nf;xy;qi;ex; shu;mc;mc;md;wk;di;ek;sc;lc;	0
+授权额度	shou;fy;fy;fu;jl;qe;ur;re;fy; quan;my;my;my;wl;de;er;sc;ly; e;by;br;yk;im;jo;ww;pt;gr; du;gy;gy;gy;rl;ie;xr;ya;gy;	0
+非同质化	fei;ls;la;aa;pu,up;ly;rf;dj;aa; tong;kk;kk;kk;oo;br;md;m,mg;ak; zhi;ib;pr;bu,pb;um,rm;ho;xo;rf;pr; hua;rb;rb;rb;xa;op;jv;wx;rb;	0
+区块生产	qu;kx;kx;ki;dr;sk;nb;aq;kx; kuai;tg;tg;td,tg;ge,gx;gk;gj;fn;tn; sheng;pf;pf;na;eg;hm;ls;tg;pa; chan;wi;lp,wi;dp,li,wp;bu,br,ir;yh;ix;u,ut;wi;	0
+斑点空间	ban;ww;ww;ww;aj,aa;mg;nn;gy;ww; dian;vh;lh;hv;pn;yf,xf;yc;hk;ve; kong;bg;bg;xg,bg;ip;jm;eu;pw;gg; jian;mo;mo;mo,om;ov;la;ao;uj;mo;	0
+权威证明	quan;my;my;my;wl;de;er;sc;ly; wei;wn;xn,ad,wn;gn,ng,wn;rh;iv;nb;dg;ng; zheng;yv;yv;yv;cr;im;ss;yg;yv; ming;oo;oo;oo;vl;ab;ov;je;oo;	0
+归档节点	gui;le;le;ax,dx;ps;lm;pb;jv;aa; dang;me;me;md;ws;dm;eb;si;ld; jie;ce;ce;ce;zb;tl;lz;ab;ce; dian;vh;lh;hv;pn;yf,xf;yc;hk;ve;	0
+信任假设	xin;rk;rk;ry;xo,xc;or;js;wy;rk; ren;rw;rr;rr;xd,xg,xa;og;jg;wt;rr; jia;ry;ry;rj,ry;xl;oe;jr;wn;ry; she;yu;yy;yu;cl;ie;sr;ym;yy;	0
+弱主观性	ruo;gg;gd;gd;rf;nm;bw;xu;gd; zhu;wt;dw;dw;ig,ha;yg;in;y,yg;wt; guan;yj;ye;jy,yj;lk,lr;eu;re;cm;yj; xing;xu;xu;xu;ng,na;pm;hl;nt;xu;	0
+引导节点	yin;gl;gl;ga;rp;nl;bg;xh;ga; dao;sc;sc;cs,sc;tk;ri;vk;nf;vc; jie;ce;ce;ce;zb;tl;lz;ab;ce; dian;vh;lh;hv;pn;yf,xf;yc;hk;ve;	0
+沃克尔树	wo;dy;dy;dy;kx;ek;km;it;dy; ke;ux,ge;ue;eg,ux;sk;ju;cp;dq;ue; er;dx;dx;dx,xd;gf;nf;xy;qi;ex; shu;mc;mc;md;wk;di;ek;sc;lc;	0
+诈骗代币	zha;yv;yv;yv;cu;is;sw;yt;yv; pian;mc;mc;mb;zd,zj;nb;ni;cy;mc; dai;ry;ry;ry;xa,xh;op;jp;wa;rg; bi;pj;pj;pj;uy;hb;tr;tm;pj;	0
+漏洞赏金	lou;dy;dy;dl,dy;ky;eb;kt;in;dy; dong;dk;dk;dt;ko;er;kd;im;dk; shang;xb;xr;bk,dk,xy;hm;fo;so;ip;er; jin;rb;ra;ra,pa;ed,ef;cc;zj;qq;ra;	0
+隐形地址	yin;ex;ex;ej;bn;np;th;bq;ex; xing;kp;kp;pk;uu;mh;fe;ga;kp; di;ty;ty;ty;gr,ga;gd;ge;f,fb;ty; zhi;tv;tv;tv;gr;gm;gs;fh;tv;	0
+外围合约	wai;xb;xb;xb;fh;ny;ly;qh;xb; wei;kw;kw;kw;np;ws;rg;lf;ww; he;rk;rk;rk;eo;or;jd;wg;rk; yue;su;su;su;eh;vi;ii;xq;su;	0
+执行负载	zhi;fw;fw;fw;jh;qi;ui;rv;fw; xing;rd;ii;xd,xi;hj,hp;hn;px;tf;rd; fu;db;dr;db;gm;no;xo;qm;er; zai;gi;ui;gi,ig;st,ha,sh,gh,gt;jq;ny;fa;ig;	0
+费用市场	fei;fb;fr;bf,fb;rm;lo;to;xj;fr; yong;kf,ol;kl;kf;lp;bq;ty;et;pa; shi;wj;wj;wj;iy;yb;zr;ym;wj; chang;tp;tp;ty;gu;gh;ge;fn;tp;	0
+怠工泄漏	dai;sx;sx;sx,xt;pn;ip,xp;kh;ck;vx; gong;aa;aa;aa;pp;mm;ug;a,aa;aa; xie;du;du;du;kr;et;ka;ia;du; lou;dy;dy;dl,dy;ky;eb;kt;in;dy;	0
+乐观汇总	le;px;pd;pd,px;uf;hd;by;qi;pd; guan;yj;ye;jy,yj;lk,lr;eu;re;cm;yj; hui;dk;dk;dk;kr;es;kn;ia;dk; zong;bx;bx;bx,xk;fn;cp;hh;uk;ex;	0
+攻击向量	gong;gw;gw;gw,wg;pj;mk;uh;at;gw; ji;fk;ak;aa,eu,fk;up;qu;um;fm;aa; xiang;pk;pk;pk;uo;hr;td;tm;pk; liang;ol;ol;ol;vg;ag;od;jg;dl;	0
+边缘情况	bian;zl;zl;zl;uq;ys;su;lp;zl; yuan;su;su;st,su;eh;vo;ij;xx;sn; qing;xo;xo;xq;nl;pb;hv;ng;xo; kuang;dx;de;dx;fk;iu;wp;uk;de;	0
+无效化器	wu;ay;ay;ag,ay,ee;uk,ur;mu;du;fq;av; xiao;ww;ww;wj;ij;yk;ah;uq;ww; hua;rb;rb;rb;xa;op;jv;wx;rb; qi;kk;kk;kk,qk;oo;rr;dd;kk;kk;	0
+社交图谱	she;pt;pt;ut,tu;hg;ig;fg;py;pt; jiao;wf;wx;li,wf,df;iy;yk;ab;uq;wx; tu;kd;kd;kd;nh;wy;rw;lt;wd; pu;yo;yo;yp;cv;ia;so;yu;yo;	0
+恢复短语	hui;xh;xh;xh;nt;pf;hc;nd;xh; fu;pw;pw;pw,rw,wo;ej;oe;eh;tj;pw; duan;ub;ua;ud;ed;ot;oz;td;ud; yu;yk;yk;yw;co;ir;sd;yg;yk;	0
+双重支付	shuang;yy;yy;yy;ll;ee,xe;rr;cc;yy; chong;ql;pa;pa,ql;sg;hg;ld;tg;pa; zhi;uy;uy;uy;sl;je;ci;fc;uy; fu;rc;rc;rc;ww,xk;oi;jk;wf;rc;	0
+状态过期	zhuang;lq;dq;jq,pq,qp;lb,lh;lk;am;ud;dq; tai;tx;tx;xt;xn;kp;mh;dy;tx; guo;zc;zc;zc;kq;yi;ku;fp;zc; qi;co;qo;oq,qo;vl;tb;zv;ad;qo;	0
+女巫攻击	nv;va;va;aa,vh;yy;vv;bn;vv;va; wu;gr;gr;gc,gr;dd,pe;mo;uj;aw;aa; gong;gw;gw;gw,wg;pj;mk;uh;at;gw; ji;fk;ak;aa,eu,fk;up;qu;um;fm;aa;	0
+碳信用额	tan;uh;uh;ut;tt;mf;mc;dm;uh; xin;rk;rk;ry;xo,xc;or;js;wy;rk; yong;kf,ol;kl;kf;lp;bq;ty;et;pa; e;by;br;yk;im;jo;ww;pt;gr;	0
+瞬态存储	shun;of;ol;ou;sp;bq;qv;he;mu; tai;tx;tx;xt;xn;kp;mh;dy;tx; cun;uz;uz;uz,za;sa,da;kd;nh;dh;az; chu;ro;ro;rv;xv;oa;jo;wy;ro;	0
+钻石模式	zuan;jv;jk;jv;do;or;zd;qh;jk; shi;ak;ak;kp,aa,ak,pk;tt;mr;ms;dg;ak; mo;md;md;mm;wx;dk;em;sa;ld; shi;yg;yg;gy,yg;dh,ha,ap;im;pu;aa;gg;	0
+广义索引	guang;di;di,wp;dp;rr;yh;xg;yy;wp; yi;dx;dx;di,id;hy,yh;ik,xk;ib;yq;dx; suo;ux;ux;sb,us;sf;jf;ni;fp;ux; yin;gl;gl;ga;rp;nl;bg;xh;ga;	0
+流言传播	liu;di;dv;di;kr;eu;ko;iy;dv; yan;wk;wk;da,dk,wk;cc,io;yr;sy;yy;wk; chuan;rv;rv;rv;xh;oi;ji;wf;rv; bo;ft;ft;ff;jw;qw;uq;rt;ft;	0
+事前重组	shi;gy;al;aa;dp;jn;fb;gk;av; qian;bd;bd;bd,qd;fi;tn;hp;ue;ed; chong;ql;pa;pa,ql;sg;hg;ld;tg;pa; zu;sq;sq;sq;eu;vm;if;xe;sq;	0
+事后重组	shi;gy;al;aa;dp;jn;fb;gk;av; hou;ik;pk;pk;uo;hr;xd;rg;pk; chong;ql;pa;pa,ql;sg;hg;ld;tg;pa; zu;sq;sq;sq;eu;vm;if;xe;sq;	0
+雪崩攻击	xue;ye;ye;yx;ys;mm;tb;fv;ya; beng;uo;eo;up;pl;ub;vv;me;so; gong;gw;gw;gw,wg;pj;mk;uh;at;gw; ji;fk;ak;aa,eu,fk;up;qu;um;fm;aa;	0
+跳转目标	tiao;zv;zd;zv;gh,gf;ro;pw;kh;zv; zhuan;iv;iv;iv;th;ki;yi;lf;iv; mu;ke;ka;aa,om,mu;ss;bu;qm;hh;we; biao;mu;mx;mu;wf;df;ef;sf;lx;	0
+去信任化	qu;ts;ts;ts;gp;gi;gk;fc;tv; xin;rk;rk;ry;xo,xc;or;js;wy;rk; ren;rw;rr;rr;xd,xg,xa;og;jg;wt;rr; hua;rb;rb;rb;xa;op;jv;wx;rb;	0
+丹克分片	dan;kd;pa;pd;ua,ud,uz,od,oz;by;mz;my;pa; ke;ux,ge;ue;eg,ux;sk;ju;cp;dq;ue; fen;bd;bd;bd,db;fu,fi;ch;hp;wv;bd; pian;pv;pv;pa,pv;ii,ur;ll,ln;ap;th;pv;	0
+登昆升级	deng;bb;va;dd;rd;nt;hz;wg;vd; kun;ob;ob;ob;va;ap;ov;jx;ob; sheng;pc;pc;pc;uz,up;ht;tl;ta;pa; ji;sj;sj;sj;eh;ve;ic;xe;sj;	0
+伦敦升级	lun;rl;rb;rl;ea,xa;op;jj;ww;rb; dun;ww;ww;wx;ij;yk;gh;yb;ww; sheng;pc;pc;pc;uz,up;ht;tl;ta;pa; ji;sj;sj;sj;eh;ve;ic;xe;sj;	0
+箭形冰川	jian;vd;vd;vq;ni;hn;rp;tu;vd; xing;kp;kp;pk;uu;mh;fe;ga;kp; bing;du;du;du;fo;ie;wk;ui;du; chuan;pl;pl;pa;up;ll;oc;kt;pa;	0
+缪尔冰川	miu;sp;sp;sl,sp;eu;vh;ie;xn;sp; er;dx;dx;dx,xd;gf;nf;xy;qi;ex; bing;du;du;du;fo;ie;wk;ui;du; chuan;pl;pl;pa;up;ll;oc;kt;pa;	0
+佩克特拉	pei;rj;rj;rb,rj;xy;ob;jr;wm;rj; ke;ux,ge;ue;eg,ux;sk;ju;cp;dq;ue; te;nc;nc;ns;bk;hi;qk;tr;nc; la;fl;fl;fl;jb;qt;ui;ru;fl;	0
+弗萨卡	fu;gl;vl;aa,gd,vu;rp;ln;tf;xj;va; sa;ci;ci;ci;zu,zr;th;lx;ab;ci; ka;ub;ub;bx,ub;ph;yy;yy;hh;ub;	0
+登昆	deng;bb;va;dd;rd;nt;hz;wg;vd; kun;ob;ob;ob;va;ap;ov;jx;ob;	0
+德内布	de;rx;ix;xx;hn;hp;wh;tf;rx; nei;kr;ld;ad,kr;oe;ob,xb;mj;mw;ad; bu;uj;uj;ju,uj;sy,dy;kb;nr;dm;aj;	0
+尤尼斯瓦普	you;yd;yd,ud;ad,yd;dh,sh;iu;oy;dn;av; ni;ub;ub;ub;qa;sp;cv;nx;ub; si;cj;qj;jq,qj;vp;tl;zt;ad;qj; wa;ad;ad;ad;dh;mi;rw;gn;ad; pu;bo;bo;ob,bo;fv;ta;ho;uo;eo;	0
+切恩林克	qie;qd;qd;dq,qd;ai,au;ph;rp;av;qd; en;yx;kx;xy;nn;wp;rh;ld;wx; lin;mm;mm;mm;ww;dd;ee;ss;ll; ke;ux,ge;ue;eg,ux;sk;ju;cp;dq;ue;	0
+埃基德纳	ai;tu;tu;tu,ty;gx;gk;go;fc;td; ji;ct;qt;tq,qt;vg;tg;zg;ad;qt; de;rx;ix;xx;hn;hp;wh;tf;rx; na;sn;sn;sn;ee;vb;ij;xm;sn;	0
+莱特豪斯	lai;cl;cl;cl;zf,zl;tt;lh;ag;cl; te;nc;nc;ns;bk;hi;qk;tr;nc; hao;wu;wu;ub,wu;ih;yo;gj;yp;wn; si;cj;qj;jq,qj;vp;tl;zt;ad;qj;	0
+尼姆巴斯	ni;ub;ub;ub;qa;sp;cv;nx;ub; mu;nm;nm;nm;yh;vi;bk;vx;nm; ba;sl;sl,vv;ag,kg,vg;tt;au;mb;cn;vv; si;cj;qj;jq,qj;vp;tl;zt;ad;qj;	0
+普莱斯姆	pu;bo;bo;ob,bo;fv;ta;ho;uo;eo; lai;cl;cl;cl;zf,zl;tt;lh;ag;cl; si;cj;qj;jq,qj;vp;tl;zt;ad;qj; mu;nm;nm;nm;yh;vi;bk;vx;nm;	0
+洛德斯塔	luo;dk;dk;dg;ko;er;ks;it;dk; de;rx;ix;xx;hn;hp;wh;tf;rx; si;cj;qj;jq,qj;vp;tl;zt;ad;qj; ta;tk;tk;td,th;go;gr;gd;fa;tk;	0
+泰库	tai;iu;fu;fu,uf;uf,uo;qe;ak;dw;au; ku;gi;gi;gi;rt;iq;xy;yl;gi;	0
+贝苏	bei;kr;kr;ad,kr;mm;bo;ob;mh;ar; su;cb;cb;cb;zf;tc;lh;al;cb;	0
+埃里贡	ai;tu;tu;tu,ty;gx;gk;go;fc;td; li;tt;la;aa,tt;vg;wg;dl;jf;aa; gong;gb;gr;bg,gb;pm;mo,xo;uo;am;gr;	0
+奈瑟曼德	nai;du;dx;du;xf;kf;mf;df;dx; se;wb;wb;wb;au;mh;nt;gg;wb; man;oy;oy;oy;vl;ae;or;jl;oy; de;rx;ix;xx;hn;hp;wh;tf;rx;	0
+
+# 2026-12-02 补录：用户指定（2 词）
+多签	duo;xx;xx;xx;ff;ni;ll;qq;xx; qian;vq;va;va,vq;nd;hm;rf;tw;va;	0
+小端	xiao;lb;ld;ad;pf;nc;yx;ih;vd; duan;le;le;le;be;yb;il;um;le;	0
 曲彤	qu;kc;la;aa,oa;pd,vp;tw,xw;yq;ma;aa; tong;dp;dp;pd;ou,uu;bh;me;my;dp;	0
 刘明远	liu;wd;wd;dw,wd;ji;yn;vp;yj;wd; ming;oo;oo;oo;vl;ab;ov;je;oo; yuan;zy;ze;zy;uq;yu;mu;fq;ze;	0
 王义为	wang;at;at;aa;aa;mg;nw;gg;at; yi;dx;dx;di,id;hy,yh;ik,xk;ib;yq;dx; wei;ld;dd;dd;hh,uu;ii;ii;o,yl;dd;	0
