@@ -5296,6 +5296,572 @@ sort: by_weight
 追视	zhui;zl;zk;zv;uq;yr;tu;wn;za; shi;pj;pe;ju,uj;hk,hr;iu;fe;py;pj;	0
 撞图	zhuang;fl;fl;ft;jg;qg;ud;ru;fl; tu;kd;kd;kd;nh;wy;rw;lt;wd;	0
 俄叙	e;rw;rw;rw;xa;oi;jp;wt;rg; xu;ry;ry;yy;el;oe;jr;wt;ry;	0
+
+# 2026-12-05 新增：知乎热榜缺词（8 词）
+阳神	yang;eo;eo;eo;bv;na;to;bj;eo; shen;pu;pu;uu;hp;il;fg;py;pu;	0
+家马	jia;bu;bu;bu;ih;jo;wj;pe;gn; ma;va;va;aa,vh;zz;nm;nm;cn;va;	0
+厌童	yan;iq;iq;iq,qi;rb,rh;mk;xm;dd;iq; tong;ll;ll;ll;bg;yg;id;uj;ll;	0
+涉核	she;du;dp;db;ku;eh;ks;ih;db; he;mr;mr;mh;we,wh;do;ek;sy;lr;	0
+首堆	shou;bz;bz;qz;fs;tu;ho;ut;em; dui;tv;tf;tv;ga;gg;gu;fw;ta;	0
+拖期	tuo;fy;fy;fy;jr;qd;ue;rt;fy; qi;co;qo;oq,qo;vl;tb;zv;ad;qo;	0
+森永	sen;mm;mm;ml;ww;dd;ee;ss;ll; yong;du;dn;dd;hh;ie;ik;yn;dn;	0
+后蹄	hou;ik;pk;pk;uo;hr;xd;rg;pk; ti;zj;zj;zd;gy;rb;pr;kh;zj;	0
+
+# 2026-12-05 新增：知乎热榜缺词（5 词）
+土铳	tu;ua;ua;aa;gg;gg;gt;ff;ua; chong;jy;je;jy;dk;ou,xi;zp;qy;je;	0
+炸膛	zha;hv;hv;hv;tu;fs;cw;ot;hv; tang;ot;ot;ot;lg;bg;vg;ei;ot;	0
+爆座	bao;hu;hu;hb;to,tf;fe;ck;oj;hu; zuo;gr;gt;gz;rg;ig;xg;yw;gt;	0
+神锤	shen;pu;pu;uu;hp;il;fg;py;pu; chui;jt;ji;ji;dg;om;zg;qt;ji;	0
+全司	quan;rw;rw;rw;ea;og;jn;wg;rw; si;vk;vk;gk,ka;ro;sr;ad;ng;vk;	0
+
+# 2026-12-05 新增：腾讯词库清理（404 词）
+专业书籍	zhuan;ts;ad;ad,fs;uh;qi;mi;fn;ad; ye;la;la;aa;pd,hd;tc,xc;cy;og;aa; shu;vd;vd;ad,vd;rh;is;ai;nn;vd; ji;vo;vo;vj,vx;nv;ha;ro;td;vo;	0
+串并口	chuan;kl,vv;ll;aa,vv;op;ll;dg;kk;aa; bing;bk;bk;bk,qc;fp,fz;tt,xt;hl;ua;ek; kou;la;la;aa;oo;rr;dk;kk;aa;	0
+乌桕树	wu;pa;pa;pa;ud;pm;xu;qn;pa; jiu;mj;mj;mj;ws;dx;ep;sv;lj; shu;mc;mc;md;wk;di;ek;sc;lc;	0
+交易类型	jiao;wf;wx;li,wf,df;iy;yk;ab;uq;wx; yi;ow;ow;ow;vi,vu;ah;oe;jq;ow; lei;md;md;md;lx;fk;pm;od;md; xing;kt;kt;tx;ug;mg;fg;ga;kt;	0
+产品代理	chan;wi;lp,wi;dp,li,wp;bu,br,ir;yh;ix;u,ut;wi; pin;kk;kk;kk;oo;rr;dd;kk;kk; dai;ry;ry;ry;xa,xh;op;jp;wa;rg; li;wl;wl;wl;ag;mg;nd;gj;wl;	0
+产品品质	chan;wi;lp,wi;dp,li,wp;bu,br,ir;yh;ix;u,ut;wi; pin;kk;kk;kk;oo;rr;dd;kk;kk; pin;kk;kk;kk;oo;rr;dd;kk;kk; zhi;ib;pr;bu,pb;um,rm;ho;xo;rf;pr;	0
+产品型号	chan;wi;lp,wi;dp,li,wp;bu,br,ir;yh;ix;u,ut;wi; pin;kk;kk;kk;oo;rr;dd;kk;kk; xing;kt;kt;tx;ug;mg;fg;ga;kt; hao;kk;kv;kk;or;rs;da;kg;kv;	0
+产品描述	chan;wi;lp,wi;dp,li,wp;bu,br,ir;yh;ix;u,ut;wi; pin;kk;kk;kk;oo;rr;dd;kk;kk; miao;ft;ft;fm;jw;qw;uq;ra;ft; shu;zu;zu;zu;wq;yd,yc;eu;sy;zu;	0
+产品目录	chan;wi;lp,wi;dp,li,wp;bu,br,ir;yh;ix;u,ut;wi; pin;kk;kk;kk;oo;rr;dd;kk;kk; mu;ke;ka;aa,om,mu;ss;bu;qm;hh;we; lu;eu;eu;au,ua,vu;so,sf;ne;bk;vi;vu;	0
+产品类别	chan;wi;lp,wi;dp,li,wp;bu,br,ir;yh;ix;u,ut;wi; pin;kk;kk;kk;oo;rr;dd;kk;kk; lei;md;md;md;lx;fk;pm;od;md; bie;kd;kd;dl;oi;rn,xn;dp;kl;kd;	0
+代建制	dai;ry;ry;ry;xa,xh;op;jp;wa;rg; jian;zy;zy;zy;rq,sq;nq;bu;vf;za; zhi;nd;pd;dg,dv;bi;hn;qp;rm;pd;	0
+企业目录	qi;rv;rv;rv;er;om;js;wh;rv; ye;la;la;aa;pd,hd;tc,xc;cy;og;aa; mu;ke;ka;aa,om,mu;ss;bu;qm;hh;we; lu;eu;eu;au,ua,vu;so,sf;ne;bk;vi;vu;	0
+作业点	zuo;rv;rv;rv;xu;os;jw;wt;rv; ye;la;la;aa;pd,hd;tc,xc;cy;og;aa; dian;vh;lh;hv;pn;yf,xf;yc;hk;ve;	0
+作家列表	zuo;rv;rv;rv;xu;os;jw;wt;rv; jia;bu;bu;bu;ih;jo;wj;pe;gn; lie;dd;dd;dd;fi;mn;gp;gq;dd; biao;fy;fy;fy;ah;qv;at;ge;ah;	0
+供应器	gong;rg;rb;rg;xf;oc;jh;wa;rb; ying;ga;ga;ga;rd;im;xf;yi;ga; qi;kk;kk;kk,qk;oo;rr;dd;kk;kk;	0
+供气站	gong;rg;rb;rg;xf;oc;jh;wa;rb; qi;pv;pv;py,ry;ss;on,xn;vq;rn;pv; zhan;lv;lk;lv;bo;yr;id;uh;lk;	0
+保温套	bao;rm;rm;rd;xw;od;je;wk;rl; wen;dm;dm;dm,dw;kd,ka;et;ka;ij;dm; tao;dg;ds;di;xp,xh;ki;mp;dd;dv;	0
+信号楼	xin;rk;rk;ry;xo,xc;or;js;wy;rk; hao;kk;kv;kk;or;rs;da;kg;kv; lou;mn;mn;ml;wy;dv;eb;so;ln;	0
+储气库	chu;ro;ro;rv;xv;oa;jo;wy;ro; qi;pv;pv;py,ry;ss;on,xn;vq;rn;pv; ku;gi;gi;gi;rt;iq;xy;yl;gi;	0
+储集层	chu;ro;ro;rv;xv;oa;jo;wy;ro; ji;rm;rm;mv,vm;xw;od;ue;wy;rl; ceng;uy;us;uy;qp;si;cb;nf;uv;	0
+偶合器	ou;rd;ry;ry;xh;ob;jv;wj;rd; he;rk;rk;rk;eo;or;jd;wg;rk; qi;kk;kk;kk,qk;oo;rr;dd;kk;kk;	0
+光致溶血	guang;xe;xw;ea,xw;hk;fu;mg;iq;ee; zhi;gw;aw;wv;dj;mk;yh;gc;vw; rong;dg;dk;dr;ko;er;kh;ip;dk; xue;pm;pm;pa,pm;ud,ua;ht;ta;tl;pm;	0
+党员意识	dang;xx;xe;xx,dx,ek;hk;fu;sp;ip;ee; yuan;kb;kr;kb;om;ro;do;km;kr; yi;lx;lx;xy,lx;bn,cn;yp;xh;uj;lx; shi;yv;yb;yv;cf;ic;sh;yk;yb;	0
+党员素质	dang;xx;xe;xx,dx,ek;hk;fu;sp;ip;ee; yuan;kb;kr;kb;om;ro;do;km;kr; su;fx;fx;sf,fs;af;qf;ai;gx;ax; zhi;ib;pr;bu,pb;um,rm;ho;xo;rf;pr;	0
+公寓床	gong;bs;bs;sb,bs;fp;ci;hk;wc;bv; yu;bd;by;by;ih;jb;wv;pj;gd; chuang;gm;gm;gm,mg;rw;id;xe;ys;gl;	0
+养鱼户	yang;yl;yl;ya,yd;fp;tl;gp;ud;ea; yu;da;da;da;qq;nm;wv;qg;ea; hu;du;du;dp,du;qq;is;mh;yn;du;	0
+再侵染	zai;ar;ar;aa,at;dd,dg;mb;fg;gm;ar; qin;ry;ry;ry;xl;oe;jr;wv;ry; ran;dm;dm;mg,mj;kw;ed;ke;iv;dl;	0
+写作方法	xie;by;by;by;id;bm;wf;pg;gy; zuo;rv;rv;rv;xu;os;jw;wt;rv; fang;wv;dw;dg,wd,dp,dw;ff;ys;lf;yy;wp; fa;dq;ds;dq;kp;ei;kk;if;dv;	0
+农林牧业	nong;by;dn;by,ny;ih;hv;wt;pe;dh; lin;mm;mm;mm;ww;dd;ee;ss;ll; mu;nw;nw;nw;bj;hk;qh;tr;nw; ye;la;la;aa;pd,hd;tc,xc;cy;og;aa;	0
+冬油菜	dong;wd;wd;wd;jh;hy;hw;tu;wd; you;dy;dy;dy;kp;ew;kd;im;dy; cai;cc;cm;cc;zw;td;le;ae;cl;	0
+冲片机	chong;dv;dv;dv;fp;il;wg;uk;dv; pian;pv;pv;pa,pv;ii,ur;ll,ln;ap;th;pv; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+冷冲压	leng;ds;ds;dl;fp,fh;ii;wk;uw;dv; chong;dv;dv;dv;fp;il;wg;uk;dv; ya;id;id;id,it;rh;mi,xi;xi;df;id;	0
+减速马达	jian;dk;dk;dx;fh;ir;wd;ud;dg; su;zu;zu;zu;dq;yl;xu;gk;zu; ma;va;va;aa,vh;zz;nm;nm;cn;va; da;zd;zd;zd;xq;yk,xk;mu;dp;zd;	0
+凝汽式	ning;dz;dr;dy;fe;io;wt;ux;dr; qi;dq;dq;dq;ks;en;kv;ir;dq; shi;yg;yg;gy,yg;dh,ha,ap;im;pu;aa;gg;	0
+刑事侦察	xing;kd;kd;dk;ui;mn;fp;ga;kd; shi;gy;al;aa;dp;jn;fb;gk;av; zhen;rb;rr;rv;xm;oo;jo;wh;rr; cha;bu;bx;bj;if;jf;wf;pw;gx;	0
+列车信息	lie;dd;dd;dd;fi;mn;gp;gq;dd; che;au;al;aa;tt;kq;yc;lg;aa; xin;rk;rk;ry;xo,xc;or;js;wy;rk; xi;zx;zx;xz,zx;sn;hp;oh;th;zx;	0
+制动阀	zhi;nd;pd;dg,dv;bi;hn;qp;rm;pd; dong;yl;el;ly,yl;uu;ms;bs;fc;el; fa;mg;mg;mf;oa,oh;li;ap;uw;mg;	0
+刮粪机	gua;ud;qd;du;si;hn;ap;td;qd; fen;mg;mb;mg;lf;fc;ph;oa;mb; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+加油器	jia;lk;lk;lk,kl;uo;kr;sd;lk;lk; you;dy;dy;dy;kp;ew;kd;im;dy; qi;kk;kk;kk,qk;oo;rr;dd;kk;kk;	0
+动力站	dong;yl;el;ly,yl;uu;ms;bs;fc;el; li;vp;vp;gp;uu;ks;sl;lt;vp; zhan;lv;lk;lv;bo;yr;id;uh;lk;	0
+包缝机	bao;bs;bs;gs;ut;pu;nv;qn;pv; feng;sf;sz;sf;eq;vj;iu;xt;sf; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+化工填料	hua;rb;rb;rb;xa;op;jv;wx;rb; gong;aa;aa;aa;pp;mm;ug;a,aa;aa; tian;tb;tb;tv;gf;gc;gh;ff;tb; liao;md;mu;md;ls,lh;fj;pj;ou;mu;	0
+卡他性	ka;ub;ub;bx,ub;ph;yy;yy;hh;ub; ta;ry;ry;ry;xr;od;je;wb;ry; xing;xu;xu;xu;ng,na;pm;hl;nt;xu;	0
+印染机械	yin;pe;pe;ey,pe;ub;hl;bz;qg;pe; ran;dm;dm;mg,mj;kw;ed;ke;iv;dl; ji;mj;mj;mj;wi;dn;eo;sm;lj; xie;mc;mc;mj;wa,wz,wp,wh;dt;el;sa;lg;	0
+卷烟机	juan;jv;jv;ef,je;ft;fu;hz;ud;dv; yan;hy;hd;hy;tx;fk;cm;ol;hd; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+历史书籍	li;il;il;il;ru;ms,xs;xs;dl;il; shi;kn;ln;ad,ki;oy,oh;lk;db;kq;an; shu;vd;vd;ad,vd;rh;is;ai;nn;vd; ji;vo;vo;vj,vx;nv;ha;ro;td;vo;	0
+历史教案	li;il;il;il;ru;ms,xs;xs;dl;il; shi;kn;ln;ad,ki;oy,oh;lk;db;kq;an; jiao;lw;lw;wx;gj;jk;qh;ft;uw; an;bm;bm;bm,ma;iw;jd;we;pv;gl;	0
+历史论文	li;il;il;il;ru;ms,xs;xs;dl;il; shi;kn;ln;ad,ki;oy,oh;lk;db;kq;an; lun;yl;yb;yl;ca;ip;sj;yw;yb; wen;wx;wx;wi,dd;jj;yk;vw;yy;wx;	0
+厚薄规	hou;iz;iz;iz;ra;md;xh;dj;iz; bao;cc;cc;cc,cp;zk;ti;lk;ai;cc; gui;fj;fe;fj,jf;ek,er;qu;he;fw;fj;	0
+原油分析	yuan;ix;ix;ix;rf;mf;xy;dr;ix; you;dy;dy;dy;kp;ew;kd;im;dy; fen;bd;bd;bd,db;fu,fi;ch;hp;wv;bd; xi;mj;mj;mj;wp;dl;et;sr;lj;	0
+双钢轮	shuang;yy;yy;yy;ll;ee,xe;rr;cc;yy; gang;jx;jx;jg;dy;ok;zb;qm;jx; lun;il;ib;il;ta;kp;yj;lw;ib;	0
+双面绒	shuang;yy;yy;yy;ll;ee,xe;rr;cc;yy; mian;ao;aa;aa;dd,du;ml;bm;dm;aa; rong;su;su;sr;es,ea,eh;vj,xj;in;xa;sg;	0
+反应类型	fan;iy;py;py;ul;he;xr;rc;py; ying;ga;ga;ga;rd;im;xf;yi;ga; lei;md;md;md;lx;fk;pm;od;md; xing;kt;kt;tx;ug;mg;fg;ga;kt;	0
+反应罐	fan;iy;py;py;ul;he;xr;rc;py; ying;ga;ga;ga;rd;im;xf;yi;ga; guan;fv;ff;fv;ea;og;au;rm;fa;	0
+发光粉	fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy; guang;xe;xw;ea,xw;hk;fu;mg;iq;ee; fen;mf;md;mf;li,lu;fh;pp;ow;md;	0
+发射结	fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy; she;uc;uc;cu,uc;uk;hi;zk;tm;uc; jie;sk;sk;sj;eo;vr;id;xf;sk;	0
+发热板	fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy; re;fh;fh;hv;jn;qf;uc;rv;fe; ban;my;my;mf;wl;de,xe;er;sr;ly;	0
+可焊性	ke;dk;dk;dk;jj,jo;mr;zk;sk;av; han;hg;hg;hh;ts;fj;ce;oj;hg; xing;xu;xu;xu;ng,na;pm;hl;nt;xu;	0
+号子声	hao;kk;kv;kk;or;rs;da;kg;kv; zi;la;va;aa,vh;aa;nd;hi;bb;va; sheng;tu;up;um;gp;gh;gc;fn;up;	0
+合成照	he;rk;rk;rk;eo;or;jd;wg;rk; cheng;wv;wv;gg,wg;rh;is;na;dn;vg; zhao;oh;oh;hv;vn;af;oc;jv;oe;	0
+合金刀具	he;rk;rk;rk;eo;or;jd;wg;rk; jin;rb;ra;ra,pa;ed,ef;cc;zj;qq;ra; dao;vp;vp;gp,pg;ii,ru;sh;pd;vn;vp; ju;qb;qb;ba,bq,qb;pf;bc;qh;hw;ab;	0
+吊装带	diao;kj;kj;kj;oy;rb;dr;km;kj; zhuang;ly;dy;yv;lk;lv;at;uf;dh; dai;cj;fj;jb;zy;tb;lr;gk;aj;	0
+吱吱响声	zi;kv;ky;kv;ol;re;dc;kf;ky; zi;kv;ky;kv;ol;re;dc;kf;ky; xiang;kk;kk;kx;oo;rr;dd;kt;kk; sheng;tu;up;um;gp;gh;gc;fn;up;	0
+吸入压力	xi;kj;kj;kj;oh;re;dc;ke;kj; ru;pn;pn;pd;ee,uh;oh;ju;ty;pn; ya;id;id;id,it;rh;mi,xi;xi;df;id; li;vp;vp;gp;uu;ks;sl;lt;vp;	0
+吸水机	xi;kj;kj;kj;oh;re;dc;ke;kj; shui;ln;ln;ad,uv;oo;ee;ks;ii;vn; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+吹氧管	chui;kq;kr;kq;oe;ro;de;kq;kr; yang;qy;qy;qy;sp;oq;vg;rn;qy; guan;vl;vk;vg;nd;hr;rk;tp;vg;	0
+品牌策略	pin;kk;kk;kk;oo;rr;dd;kk;kk; pai;pu;pu;pb;us;lj;an;th;pu; ce;vu;vn;vc;nh;hb;rm;tg;vn; lve;tk;tk;tg;wo;wr;qs;lt;tk;	0
+品牌设计	pin;kk;kk;kk;oo;rr;dd;kk;kk; pai;pu;pu;pb;us;lj;an;th;pu; she;yu;yy;yu;cl;ie;sr;ym;yy; ji;yu;yu;yu;cs;ij;sn;yf;yu;	0
+商务师	shang;wk;wk;wk,lk,dk;io;yr;id;um;wk; wu;wl;wl;wl;ju;hs;hs;tl;wl; shi;lj;lj;ab,aj,db,dj;py;lb;pr;jg;aj;	0
+商标纸	shang;wk;wk;wk,lk,dk;io;yr;id;um;wk; biao;mu;mx;mu;wf;df;ef;sf;lx; zhi;su;su;su;er,eh;vp;ib;xq;su;	0
+喷射性	pen;kb;kr;kb;om;ro;do;kf;kr; she;uc;uc;cu,uc;uk;hi;zk;tm;uc; xing;xu;xu;xu;ng,na;pm;hl;nt;xu;	0
+回流阀	hui;kk;kk;kk;no;wr;rd;lk;wk; liu;di;dv;di;kr;eu;ko;iy;dv; fa;mg;mg;mf;oa,oh;li;ap;uw;mg;	0
+回转台	hui;kk;kk;kk;no;wr;rd;lk;wk; zhuan;iv;iv;iv;th;ki;yi;lf;iv; tai;sk;sk;sk;po;ir;kd;ck;vk;	0
+国际护士节	guo;ky;ky;ky;na,nh;wi;ri;l,lg;wy; ji;eu;ex;eu;bf;nf;tf;bf;ex; hu;fh;fh;fh;jq;qs;um;ry;fh; shi;ua;ua;aa;gg;jm;gs;fg;ua; jie;ce;ce;ce;zb;tl;lz;ab;ce;	0
+圆筒筛	yuan;kb;kr;ky;nm;wo;ro;lk;wr; tong;vk;vk;vt;no;hr;rd;tm;vk; shai;vj;vj;vu;ny;hb;rr;tj;vj;	0
+圆跳动	yuan;kb;kr;ky;nm;wo;ro;lk;wr; tiao;zv;zd;zv;gh,gf;ro;pw;kh;zv; dong;yl;el;ly,yl;uu;ms;bs;fc;el;	0
+圆锯片	yuan;kb;kr;ky;nm;wo;ro;lk;wr; ju;jg;jk;jj;do;or;zc;qn;jk; pian;pv;pv;pa,pv;ii,ur;ll,ln;ap;th;pv;	0
+土工膜	tu;ua;ua;aa;gg;gg;gt;ff;ua; gong;aa;aa;aa;pp;mm;ug;a,aa;aa; mo;od;od;om;lx;bk;vm;ea;od;	0
+城市更新	cheng;ti;ti;ti;gh;gs;ga;fd;tg; shi;wj;wj;wj;iy;yb;zr;ym;wj; geng;an;an;ad,ag;dy,dh;mk;fb;gj;an; xin;lj;lj;jq;bp;yl;it;us;lj;	0
+培养料	pei;tk;tk;tk,tp;go;gr;gd;fu;tk; yang;yl;yl;ya,yd;fp;tl;gp;ud;ea; liao;md;mu;md;ls,lh;fj;pj;ou;mu;	0
+塑胶产品	su;nt;bt;to,tu;fg;tg;hg;ub;et; jiao;of;ox;oj;ly;bk;vb;eu;ox; chan;wi;lp,wi;dp,li,wp;bu,br,ir;yh;ix;u,ut;wi; pin;kk;kk;kk;oo;rr;dd;kk;kk;	0
+增压风机	zeng;to;to;tc;gv;ga;go;fu;to; ya;id;id;id,it;rh;mi,xi;xi;df;id; feng;jx;jx;ji;iy;hk;ob;mq;jx; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+壁纸漆	bi;ut;ut;tb,tx;qg;sg;cg;nk;ut; zhi;su;su;su;er,eh;vp;ib;xq;su; qi;du;du;dq,du;kf,ko;ee;kk;is;du;	0
+复制技术	fu;pw;pw;pw,rw,wo;ej;oe;eh;tj;pw; zhi;nd;pd;dg,dv;bi;hn;qp;rm;pd; ji;fv;fy;fv;jl;qe;uc;rf;fy; shu;md;md;md;wh;id,xd;ei;sy;ld;	0
+复卷机	fu;pw;pw;pw,rw,wo;ej;oe;eh;tj;pw; juan;jv;jv;ef,je;ft;fu;hz;ud;dv; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+复合袋	fu;pw;pw;pw,rw,wo;ej;oe;eh;tj;pw; he;rk;rk;rk;eo;or;jd;wg;rk; dai;ry;ry;yd;xk;ov;jt;wa;rh;	0
+复式票	fu;pw;pw;pw,rw,wo;ej;oe;eh;tj;pw; shi;yg;yg;gy,yg;dh,ha,ap;im;pu;aa;gg; piao;xu;xx;xu;pf;mf;vf;sf;xx;	0
+复膜机	fu;pw;pw;pw,rw,wo;ej;oe;eh;tj;pw; mo;od;od;om;lx;bk;vm;ea;od; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+大输液	da;ar;un;ad;xx;kk;md;dd;an; shu;id;id;iy;ti;kn;yp;lw;id; ye;dw;dn;dy;kh;ek;kv;iy;dy;	0
+大口井	da;ar;un;ad;xx;kk;md;dd;an; kou;la;la;aa;oo;rr;dk;kk;aa; jing;ac,el;al;aa,ep;up;tt;qj;fj;aa;	0
+大接访	da;ar;un;ad;xx;kk;md;dd;an; jie;fn;fn;fq;jy;qv;ub;ru;fn; fang;yf;yf;yf;cf;is;sl;yy;yf;	0
+天元赛	tian;ad;ad;ad;ue;mk;fm;gd;ad; yuan;aw;ee;aw,ee;uk;mu;mp;fq;ee; sai;bb;br;bb;im;jo;wo;pf;gr;	0
+夹轨器	jia;ar;an;fb,ar;dx;kt;hh;gu;an; gui;ij;ij;ij;tr;kn;yk;lv;ij; qi;kk;kk;kk,qk;oo;rr;dd;kk;kk;	0
+学生奶	xue;xz;xz;dz,zb;ha;fd;kh;ip;ez; sheng;pf;pf;na;eg;hm;ls;tg;pa; nai;nn;nn;nn;yu;vs;bv;ve;nn;	0
+安全柜	an;bn;bn;bn;iy;jv;wb;pv;gn; quan;rw;rw;rw;ea;og;jn;wg;rw; gui;mj;mj;mj;wr;ds;en;sa;lj;	0
+安全栅	an;bn;bn;bn;iy;jv;wb;pv;gn; quan;rw;rw;rw;ea;og;jn;wg;rw; zha;mc;mc;mc;wd,wj,ed;dm;ei;sm;lc;	0
+定影膜	ding;bz;br;bp;ie;jo;wt;pg;gr; ying;op;op;pj;vu;ah;oe;jy;op; mo;od;od;om;lx;bk;vm;ea;od;	0
+宽屏版	kuan;bj;be;bj,jb;ik,ir;ju,xu;we;pa;gj; ping;uk;uk;ub;qp,qz;st;cl;nu;uk; ban;py;py;pf;ul;le,xe;ar;th;py;	0
+密集架	mi;bu;be;ub,bu;ip;ju;wv;pn;gs; ji;rm;rm;mv,vm;xw;od;ue;wy;rl; jia;lm;lm;mj;uw;kd;se;lk;ll;	0
+封切机	feng;tc;tc;cg;gk;gi;gk;ff;tc; qie;qd;qd;dq,qd;ai,au;ph;rp;av;qd; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+屋顶风机	wu;ut;ut;uv;qg;sg;cy;ng;ut; ding;dy;dr;dy,yd;jm;mo;aw;sd;dr; feng;jx;jx;ji;iy;hk;ob;mq;jx; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+属性数据	shu;uy;uy;uy;qh;sb;cv;nt;uy; xing;xu;xu;xu;ng,na;pm;hl;nt;xu; shu;mw;mw;wl;lj;fk;ph;ov;mw; ju;fg;fk;fj;jo;qr;uc;rn;fk;	0
+工业统计	gong;aa;aa;aa;pp;mm;ug;a,aa;aa; ye;la;la;aa;pd,hd;tc,xc;cy;og;aa; tong;sy;se;si;ek;vu;ip;xy;se; ji;yu;yu;yu;cs;ij;sn;yf;yu;	0
+工程装饰	gong;aa;aa;aa;pp;mm;ug;a,aa;aa; cheng;hw;hw;hi;ua;hg;xn;tk;hw; zhuang;ly;dy;yv;lk;lv;at;uf;dh; shi;uj;uj;uj;gy;nb;qr;qn;uj;	0
+工艺美术家	gong;aa;aa;aa;pp;mm;ug;a,aa;aa; yi;cv;cv;cy;zr;tn;la;an;cy; mei;yd;yd;dy,yd;fx;tk;gm;ug;ed; shu;md;md;md;wh;id,xd;ei;sy;ld; jia;bu;bu;bu;ih;jo;wj;pe;gn;	0
+带锯床	dai;cj;fj;jb;zy;tb;lr;gk;aj; ju;jg;jk;jj;do;or;zc;qn;jk; chuang;gm;gm;gm,mg;rw;id;xe;ys;gl;	0
+干热岩	gan;au;au;aa;ss;mj;eg;fg;au; re;fh;fh;hv;jn;qf;uc;rv;fe; yan;uu;eu;uu;pt;ur;vm;md;sk;	0
+干燥塔	gan;au;au;aa;ss;mj;eg;fg;au; zao;hm;hm;hz;tw;fd;ce;ok;hl; ta;tk;tk;td,th;go;gr;gd;fa;tk;	0
+干腐病	gan;au;au;aa;ss;mj;eg;fg;au; fu;gr;gr;gr,rf;re;ib;xj;yw;gr; bing;bn;bb;bb;me;kb;aj;ug;bb;	0
+平台车	ping;au;au;aa,gb;ds,sf;mj;eh;gu;au; tai;sk;sk;sk;po;ir;kd;ck;vk; che;au;al;aa;tt;kq;yc;lg;aa;	0
+并条机	bing;bk;bk;bk,qc;fp,fz;tt,xt;hl;ua;ek; tiao;wm;wm;wm;jf;hd;he;ts;wx; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+广告装饰	guang;di;di,wp;dp;rr;yh;xg;yy;wp; gao;nk;nk;kn,nk;bo;hr;qd;tf;pk; zhuang;ly;dy;yv;lk;lv;at;uf;dh; shi;uj;uj;uj;gy;nb;qr;qn;uj;	0
+广告设备	guang;di;di,wp;dp;rr;yh;xg;yy;wp; gao;nk;nk;kn,nk;bo;hr;qd;tf;pk; she;yu;yy;yu;cl;ie;sr;ym;yy; bei;wt;wt;wt;jw;hw;hq;tl;wt;	0
+庭荫树	ting;gw;gz;gt;rq;ig;xu;yt;gr; yin;co;co;cy;zl;tb;lv;ab;co; shu;mc;mc;md;wk;di;ek;sc;lc;	0
+建材机械	jian;zy;zy;zy;rq,sq;nq;bu;vf;za; cai;mc;mc;mc;wu;dh;et;sf;lc; ji;mj;mj;mj;wi;dn;eo;sm;lj; xie;mc;mc;mj;wa,wz,wp,wh;dt;el;sa;lg;	0
+开炼机	kai;ac;ac;ac;dz,dp,up;mt;fl;ga;aa; lian;hd;hd;hd,hj;tf;fc,fd;cy;oa;hd; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+开门机	kai;ac;ac;ac;dz,dp,up;mt;fl;ga;aa; men;dv;dv;dg;oo;ls;am;uy;dv; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+引纸绳	yin;gl;gl;ga;rp;nl;bg;xh;ga; zhi;su;su;su;er,eh;vp;ib;xq;su; sheng;sd;sd;sd,sm;er,ee;vu;id;xk;sd;	0
+弥雾机	mi;gx;gx;ge;rf;nf;by;xq;gx; wu;yl;yl;yw;yu;ms;ts;ft;yl; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+彩印包装	cai;cp;pp;pc;hu;bh;ye;es;pp; yin;pe;pe;ey,pe;ub;hl;bz;qg;pe; bao;bs;bs;gs;ut;pu;nv;qn;pv; zhuang;ly;dy;yv;lk;lv;at;uf;dh;	0
+彩涂卷	cai;cp;pp;pc;hu;bh;ye;es;pp; tu;dm;dh;dy;kf;ed;kx;iw;dx; juan;jv;jv;ef,je;ft;fu;hz;ud;dv;	0
+彩涂板	cai;cp;pp;pc;hu;bh;ye;es;pp; tu;dm;dh;dy;kf;ed;kx;iw;dx; ban;my;my;mf;wl;de,xe;er;sr;ly;	0
+彩瓦机	cai;cp;pp;pc;hu;bh;ye;es;pp; wa;ad;ad;ad;dh;mi;rw;gn;ad; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+彩绘机	cai;cp;pp;pc;hu;bh;ye;es;pp; hui;sy;ss;sh;ep;vi;ib;xw;sv; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+彩色钢板	cai;cp;pp;pc;hu;bh;ye;es;pp; se;db;db;db;gt;nu;xm;qc;eb; gang;jx;jx;jg;dy;ok;zb;qm;jx; ban;my;my;mf;wl;de,xe;er;sr;ly;	0
+影片资料	ying;op;op;pj;vu;ah;oe;jy;op; pian;pv;pv;pa,pv;ii,ur;ll,ln;ap;th;pv; zi;db;dr;bc;fm;io;wo;uq;dr; liao;md;mu;md;ls,lh;fj;pj;ou;mu;	0
+悄悄儿	qiao;xo;xo;xx;nl;pb;hv;ni;xo; qiao;xo;xo;xx;nl;pb;hv;ni;xo; er;pv;pv;pg;kk;lu;pe;qt;pv;	0
+成才观	cheng;wv;wv;gg,wg;rh;is;na;dn;vg; cai;up;ap;ap;su,du;dh;nt;ft;ap; guan;yj;ye;jy,yj;lk,lr;eu;re;cm;yj;	0
+成熟酶	cheng;wv;wv;gg,wg;rh;is;na;dn;vg; shu;wh;wh;hu;in;yf;gc;yb;we; mei;ym;ym;ym;ph;my;yk;sg;ym;	0
+房管员	fang;hf;hf;hf;qf;hs,is;ml;yn;hf; guan;vl;vk;vg;nd;hr;rk;tp;vg; yuan;kb;kr;kb;om;ro;do;km;kr;	0
+手挽袋	shou;pf;pl;pa,ub;up;qq;us;rt;pv; wan;fe;fv;fm;jk,jr;qu;up;rq;fm; dai;ry;ry;yd;xk;ov;jt;wa;rh;	0
+手术过程	shou;pf;pl;pa,ub;up;qq;us;rt;pv; shu;md;md;md;wh;id,xd;ei;sy;ld; guo;zc;zc;zc;kq;yi;ku;fp;zc; cheng;hw;hw;hi;ua;hg;xn;tk;hw;	0
+手绘鞋	shou;pf;pl;pa,ub;up;qq;us;rt;pv; hui;sy;ss;sh;ep;vi;ib;xw;sv; xie;gt;gt;gg;vg;tg;tg;af;ct;	0
+打井队	da;fd;fd;fd;jj;qn;ua;rs;fd; jing;ac,el;al;aa,ep;up;tt;qj;fj;aa; dui;er;er;er;be;no;tj;bw;er;	0
+打桩船	da;fd;fd;fd;jj;qn;ua;rs;fd; zhuang;mt;mt;mv;wg;dg;eg;sy;lt; chuan;vk;vk;vk;to;hr;id;te;vk;	0
+扶助金	fu;ff;ff;ff;je;qo;uh;rf;ff; zhu;ql;ql;lq,ql;pu;bs;fs;eg;ql; jin;rb;ra;ra,pa;ed,ef;cc;zj;qq;ra;	0
+技术资格	ji;fv;fy;fv;jl;qe;uc;rf;fy; shu;md;md;md;wh;id,xd;ei;sy;ld; zi;db;dr;bc;fm;io;wo;uq;dr; ge;mk;mk;mg;wo;dr;es;st;lk;	0
+抓钢机	zhua;fv;fv;fv;jh;qo,xo;uy;rr;fv; gang;jx;jx;jg;dy;ok;zb;qm;jx; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+护理专科	hu;fh;fh;fh;jq;qs;um;ry;fh; li;wl;wl;wl;ag;mg;nd;gj;wl; zhuan;ts;ad;ad,fs;uh;qi;mi;fn;ad; ke;hd;hu;hd;uh,us;hj;xj;tu;hu;	0
+护理职业	hu;fh;fh;fh;jq;qs;um;ry;fh; li;wl;wl;wl;ag;mg;nd;gj;wl; zhi;ev;eb;ev;df;sc;qh;bk;eb; ye;la;la;aa;pd,hd;tc,xc;cy;og;aa;	0
+报告文学集	bao;fy;fy;fy;jl;qe;ur;rb;fy; gao;nk;nk;kn,nk;bo;hr;qd;tf;pk; wen;wx;wx;wi,dd;jj;yk;vw;yy;wx; xue;xz;xz;dz,zb;ha;fd;kh;ip;ez; ji;rm;rm;mv,vm;xw;od;ue;wy;rl;	0
+抽屉锁	chou;fy;fy;fy;jp;qw;ud;rm;fy; ti;uu;uu;uu;qr;st;ca;na;uu; suo;jb;jr;jb;dm;oo;zo;qi;jr;	0
+拆包机	chai;fi;fi;fi;jh;qy;ui;rr;fi; bao;bs;bs;gs;ut;pu;nv;qn;pv; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+拘禁罪	ju;fj;fk;fj;ji;qr;ug;rq;fk; jin;mu;mx;ul;wf;df;ef;ss;lx; zui;sf;sf;sf;au;wy;yr;ld;sf;	0
+挂瓦条	gua;ft;ft;fg;jg;qg;ug;rf;ft; wa;ad;ad;ad;dh;mi;rw;gn;ad; tiao;wm;wm;wm;jf;hd;he;ts;wx;	0
+挤压加工	ji;fq;fl;fq;jp;ql;uq;ry;fq; ya;id;id;id,it;rh;mi,xi;xi;df;id; jia;lk;lk;lk,kl;uo;kr;sd;lk;lk; gong;aa;aa;aa;pp;mm;ug;a,aa;aa;	0
+挤奶机	ji;fq;fl;fq;jp;ql;uq;ry;fq; nai;nn;nn;nn;yu;vs;bv;ve;nn; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+振动磨	zhen;fi;fn;fi;jh;qv;uf;rd;fh; dong;yl;el;ly,yl;uu;ms;bs;fc;el; mo;gu;gu;mu,um;dt,rt;ir;zm;ys;gk;	0
+振捣器	zhen;fi;fn;fi;jh;qv;uf;rd;fh; dao;fu;fe;fd;jp;qu;uv;rq;fs; qi;kk;kk;kk,qk;oo;rr;dd;kk;kk;	0
+捐资助教	juan;fo;fo;fo;jl;qb;uv;rk;fo; zi;db;dr;bc;fm;io;wo;uq;dr; zhu;ql;ql;lq,ql;pu;bs;fs;eg;ql; jiao;lw;lw;wx;gj;jk;qh;ft;uw;	0
+排列三	pai;ff;ff;ff;ju,jp;qy;ur;rd;ff; lie;dd;dd;dd;fi;mn;gp;gq;dd; san;ae;ae;aa;uu;mm;ts;dg;ae;	0
+排列五	pai;ff;ff;ff;ju,jp;qy;ur;rd;ff; lie;dd;dd;dd;fi;mn;gp;gq;dd; wu;aw;aa;aa;gg;mm;wu;gg;aa;	0
+排水器	pai;ff;ff;ff;ju,jp;qy;ur;rd;ff; shui;ln;ln;ad,uv;oo;ee;ks;ii;vn; qi;kk;kk;kk,qk;oo;rr;dd;kk;kk;	0
+排队机	pai;ff;ff;ff;ju,jp;qy;ur;rd;ff; dui;er;er;er;be;no;tj;bw;er; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+探亲流	tan;fm;fm;fm,fu;jw;qd;ue;rp;fl; qin;lm;lm;lm;bf,bw;yd;ie;us;lx; liu;di;dv;di;kr;eu;ko;iy;dv;	0
+接口方式	jie;fn;fn;fq;jy;qv;ub;ru;fn; kou;la;la;aa;oo;rr;dk;kk;aa; fang;wv;dw;dg,wd,dp,dw;ff;ys;lf;yy;wp; shi;yg;yg;gy,yg;dh,ha,ap;im;pu;aa;gg;	0
+接吻鱼	jie;fn;fn;fq;jy;qv;ub;ru;fn; wen;kw;kw;kw;oi,ou;rh;de;kq;kw; yu;da;da;da;qq;nm;wv;qg;ea;	0
+控制目标	kong;fg;fg;fk;jp;qm;uu;rp;fg; zhi;nd;pd;dg,dv;bi;hn;qp;rm;pd; mu;ke;ka;aa,om,mu;ss;bu;qm;hh;we; biao;mu;mx;mu;wf;df;ef;sf;lx;	0
+描述语言	miao;ft;ft;fm;jw;qw;uq;ra;ft; shu;zu;zu;zu;wq;yd,yc;eu;sy;zu; yu;yk;yk;yw;co;ir;sd;yg;yk; yan;wk;wk;da,dk,wk;cc,io;yr;sy;yy;wk;	0
+援助团	yuan;fy;fy;fy;jl;qe;ur;re;fy; zhu;ql;ql;lq,ql;pu;bs;fs;eg;ql; tuan;kc;kc;kc;nu;wh;rt;lf;wc;	0
+摇摆式	yao;ff;ff;ff;jp;qu,xu;ua;re;ff; bai;fq;fs;fb;jp;qi;uk;rl;fv; shi;yg;yg;gy,yg;dh,ha,ap;im;pu;aa;gg;	0
+收获机	shou;jw;vw;wj,jw;rj;vk;ih;nh;vw; huo;cq;cq;cq;zb,zh;tk;lm;aq;cq; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+收费机	shou;jw;vw;wj,jw;rj;vk;ih;nh;vw; fei;fb;fr;bf,fb;rm;lo;to;xj;fr; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+政治论文	zheng;vw;vw;wv;dj;mk;fh;gh;vw; zhi;dk;dk;dt;ko;er;kd;ic;dk; lun;yl;yb;yl;ca;ip;sj;yw;yb; wen;wx;wx;wi,dd;jj;yk;vw;yy;wx;	0
+救护队员	jiu;qw;qw;wq;dj;ik;fh;fi;qw; hu;fh;fh;fh;jq;qs;um;ry;fh; dui;er;er;er;be;no;tj;bw;er; yuan;kb;kr;kb;om;ro;do;km;kr;	0
+教学信息	jiao;lw;lw;wx;gj;jk;qh;ft;uw; xue;xz;xz;dz,zb;ha;fd;kh;ip;ez; xin;rk;rk;ry;xo,xc;or;js;wy;rk; xi;zx;zx;xz,zx;sn;hp;oh;th;zx;	0
+教学要求	jiao;lw;lw;wx;gj;jk;qh;ft;uw; xue;xz;xz;dz,zb;ha;fd;kh;ip;ez; yao;xn;xn;xn;py;mv;vb;s,sv;xn; qiu;au,ad;ad;ad;dh;ie;fi;fi;ad;	0
+教育网络	jiao;lw;lw;wx;gj;jk;qh;ft;uw; yu;wo;wo;os,wo;il;yb;bv;yc;wo; wang;kx;kx;ki;oy;bk;mb;mq;ax; luo;sk;sk;sg;er,eo;vr;is;xt;sk;	0
+数学论文	shu;mw;mw;wl;lj;fk;ph;ov;mw; xue;xz;xz;dz,zb;ha;fd;kh;ip;ez; lun;yl;yb;yl;ca;ip;sj;yw;yb; wen;wx;wx;wi,dd;jj;yk;vw;yy;wx;	0
+数控铣	shu;mw;mw;wl;lj;fk;ph;ov;mw; kong;fg;fg;fk;jp;qm;uu;rp;fg; xi;je;je;jx;dk;ou;zp;qt;je;	0
+整体面层	zheng;uv;uv;vi,vw;dr;dm;xs;gk;uv; ti;rb;rb;rb;xd;om;jf;ws;rb; mian;ao;aa;aa;dd,du;ml;bm;dm;aa; ceng;uy;us;uy;qp;si;cb;nf;uv;	0
+文化礼品	wen;wx;wx;wi,dd;jj;yk;vw;yy;wx; hua;rb;rb;rb;xa;op;jv;wx;rb; li;pv;pv;ug;hr;iu;fa;py;pv; pin;kk;kk;kk;oo;rr;dd;kk;kk;	0
+文字广告	wen;wx;wx;wi,dd;jj;yk;vw;yy;wx; zi;bz;bz;bz;ia;jd;wh;pb;gz; guang;di;di,wp;dp;rr;yh;xg;yy;wp; gao;nk;nk;kn,nk;bo;hr;qd;tf;pk;	0
+文字描述	wen;wx;wx;wi,dd;jj;yk;vw;yy;wx; zi;bz;bz;bz;ia;jd;wh;pb;gz; miao;ft;ft;fm;jw;qw;uq;ra;ft; shu;zu;zu;zu;wq;yd,yc;eu;sy;zu;	0
+文字效果	wen;wx;wx;wi,dd;jj;yk;vw;yy;wx; zi;bz;bz;bz;ia;jd;wh;pb;gz; xiao;ww;ww;wj;ij;yk;ah;uq;ww; guo;tm;ln;ad,tm;vw;wd;qe;js;an;	0
+文章生成	wen;wx;wx;wi,dd;jj;yk;vw;yy;wx; zhang;lu;lu;lz;bs,cs;yj;xn;uj;lu; sheng;pf;pf;na;eg;hm;ls;tg;pa; cheng;wv;wv;gg,wg;rh;is;na;dn;vg;	0
+断电器	duan;vj;mj;ja,jm,jv;lp;vl;pt;on;vj; dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; qi;kk;kk;kk,qk;oo;rr;dd;kk;kk;	0
+新力军	xin;lj;lj;jq;bp;yl;it;us;lj; li;vp;vp;gp;uu;ks;sl;lt;vp; jun;bi;bi;bi;it;bq;wy;pl;gi;	0
+新论断	xin;lj;lj;jq;bp;yl;it;us;lj; lun;yl;yb;yl;ca;ip;sj;yw;yb; duan;vj;mj;ja,jm,jv;lp;vl;pt;on;vj;	0
+新攻势	xin;lj;lj;jq;bp;yl;it;us;lj; gong;gw;gw;gw,wg;pj;mk;uh;at;gw; shi;fl;fl;lv;ju;qs;us;rv;fl;	0
+旅客通道	lv;fy;fn;fp;fh;yv;lt;yt;fh; ke;bk;bk;bg;io;jr;ws;pt;gk; tong;zy;zy;zy;pq;yb;ku;ce;zy; dao;zz;zz;zu;fq;yu;hu;ut;zm;	0
+旅游包	lv;fy;fn;fp;fh;yv;lt;yt;fh; you;dz;dz;dz;ka;ed;kh;iy;dz; bao;bs;bs;gs;ut;pu;nv;qn;pv;	0
+旋涡泵	xuan;fz;fr;fp;fe;yo;lt;yt;fr; wo;dn;dn;dg,dn;ke;eb;kj;ik;dn; beng;uu;uu;uu;to;me,xe;mk;di;uu;	0
+无焊缝	wu;ay;ay;ag,ay,ee;uk,ur;mu;du;fq;av; han;hg;hg;hh;ts;fj;ce;oj;hg; feng;sf;sz;sf;eq;vj;iu;xt;sf;	0
+无车日	wu;ay;ay;ag,ay,ee;uk,ur;mu;du;fq;av; che;au;al;aa;tt;kq;yc;lg;aa; ri;ka;ka;aa,or,ri;vv;aa;or;jj;wa;	0
+日灼病	ri;ka;ka;aa,or,ri;vv;aa;or;jj;wa; zhuo;hu;hu;hu;th;fi,fm;ci;oq;hu; bing;bn;bb;bb;me;kb;aj;ug;bb;	0
+日用玻璃	ri;ka;ka;aa,or,ri;vv;aa;or;jj;wa; yong;kf,ol;kl;kf;lp;bq;ty;et;pa; bo;wp;wy;wp;al;me;nr;gh;wy; li;wn;wd;wl;ah,ap;mb;nv;gy;wl;	0
+服务器资源	fu;oy;oy;oy;ll;be;vr;eb;oy; wu;wl;wl;wl;ju;hs;hs;tl;wl; qi;kk;kk;kk,qk;oo;rr;dd;kk;kk; zi;db;dr;bc;fm;io;wo;uq;dr; yuan;dx;dx;dy;kf;ef;ky;id;dx;	0
+服务室	fu;oy;oy;oy;ll;be;vr;eb;oy; wu;wl;wl;wl;ju;hs;hs;tl;wl; shi;bt;bt;bv;ig;jg;wy;pg;gt;	0
+木炭机	mu;ur;un,an;ad;ww;dd;em;ss;un; tan;uh;eh;uh;pt;uf;vc;md;sh; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+未成年工	wei;am;an;ex,ad;ee;jd;aw;fi;an; cheng;wv;wv;gg,wg;rh;is;na;dn;vg; nian;pf;pl;ra,pa;es;oq;ev;rh;pa; gong;aa;aa;aa;pp;mm;ug;a,aa;aa;	0
+本科文化	ben;ma;aa;aa,ma;wd;dm;ef;sg;aa; ke;hd;hu;hd;uh,us;hj;xj;tu;hu; wen;wx;wx;wi,dd;jj;yk;vw;yy;wx; hua;rb;rb;rb;xa;op;jv;wx;rb;	0
+本科课程	ben;ma;aa;aa,ma;wd;dm;ef;sg;aa; ke;hd;hu;hd;uh,us;hj;xj;tu;hu; ke;yg;yg;yg;cw;id;se;yj;yg; cheng;hw;hw;hi;ua;hg;xn;tk;hw;	0
+机修钳工	ji;mj;mj;mj;wi;dn;eo;sm;lj; xiu;rp;rp;rp;xu;oh;je;wh;rp; qian;jg;jg;jg;dv;om;zz;qa;jg; gong;aa;aa;aa;pp;mm;ug;a,aa;aa;	0
+机螺钉	ji;mj;mj;mj;wi;dn;eo;sm;lj; luo;ix;ix;il;ff;lf;ci;jl;ix; ding;jd;jd;jd;dj;on;za;qs;jd;	0
+杀菌锅	sha;xm;xm;mi,im;yf;kd,xd;be;qs;xx; jun;ch;ch;ch,cq;zw,zf;td;lx;al;ch; guo;jn;jn;jg,jn;de;ob;zj;qk;jn;	0
+杂色蛤	za;jm;jm;jm,mj;uf;kd;ke;vs;jx; se;db;db;db;gt;nu;xm;qc;eb; ha;ik;ik;ih;fo;lr;cd;jw;ik;	0
+杜仲茶	du;mt;mt;mt;wg;dg;eg;sf;lt; zhong;rv;rv;rv;xp;ol;jg;wk;rv; cha;cm;cm;cm;zf;td;le;aw;cx;	0
+松明子	song;mg;ms;mg;wp;di;ek;sw;lv; ming;oo;oo;oo;vl;ab;ov;je;oo; zi;la;va;aa,vh;aa;nd;hi;bb;va;	0
+松鹤图	song;mg;ms;mg;wp;di;ek;sw;lv; he;bn;dn;nv;ic;om;wx;pw;dn; tu;kd;kd;kd;nh;wy;rw;lt;wd;	0
+林木业	lin;mm;mm;mm;ww;dd;ee;ss;ll; mu;ur;un,an;ad;ww;dd;em;ss;un; ye;la;la;aa;pd,hd;tc,xc;cy;og;aa;	0
+柿子皮	shi;mj;mj;mu;wy;db;er;sy;lj; zi;la;va;aa,vh;aa;nd;hi;bb;va; pi;py;vy;ad,ay,vd,vy,ya;rl;de;rp;hc;vy;	0
+标准源	biao;mu;mx;mu;wf;df;ef;sf;lx; zhun;dv;df;dv;fa;ig;wu;uw;da; yuan;dx;dx;dy;kf;ef;ky;id;dx;	0
+核心点	he;mr;mr;mh;we,wh;do;ek;sy;lr; xin;dd;dd;dd;nn;pp;hx;ny;dd; dian;vh;lh;hv;pn;yf,xf;yc;hk;ve;	0
+树脂砂	shu;mc;mc;md;wk;di;ek;sc;lc; zhi;oo;oo;ov;lv;ba;vo;ex;oo; sha;uu;uu;uu;ti,tu;mh;mt;di;uu;	0
+棉帐篷	mian;mj;mj;mb,mj;wy;db;er;sr;lj; zhang;ji;ji;ji;yh;lo;rp;mh;ji; peng;vf;vz;vf;nq;hj;ru;tt;vf;	0
+橡胶配件	xiang;mu;mn;mx;wh;do;ew;sq;lx; jiao;of;ox;oj;ly;bk;vb;eu;ox; pei;yj;yj;yj;pt;mu;yv;sg;yj; jian;rn;rn;rn;xb;oq;jq;wr;rn;	0
+次级绕组	ci;dq;dr;dq;fe;io,mo;we;uq;dr; ji;sj;sj;sj;eh;ve;ic;xe;sj; rao;sw;sw;sy;ek;vu;ip;xa;se; zu;sq;sq;sq;eu;vm;if;xe;sq;	0
+毛驴车	mao;pv;pv;pg;ur,ua;hu;vm;tf;pv; lv;mh;mh;mh;zq;ns;nm;cy;mh; che;au;al;aa;tt;kq;yc;lg;aa;	0
+民用气	min;vv;vv;ag,kq,vg;rr;rp;dm;n,na;vv; yong;kf,ol;kl;kf;lp;bq;ty;et;pa; qi;pv;pv;py,ry;ss;on,xn;vq;rn;pv;	0
+气体设备	qi;pv;pv;py,ry;ss;on,xn;vq;rn;pv; ti;rb;rb;rb;xd;om;jf;ws;rb; she;yu;yy;yu;cl;ie;sr;ym;yy; bei;wt;wt;wt;jw;hw;hq;tl;wt;	0
+气象仪	qi;pv;pv;py,ry;ss;on,xn;vq;rn;pv; xiang;du;dn;du,pd,ua;gh;no;wx;qj;en; yi;ry;ry;ry;xy,xh;ok,xk;jb;wy;ry;	0
+氟碳漆	fu;qf;qf;qf;sp;on;vt;rn;qf; tan;uh;uh;ut;tt;mf;mc;dm;uh; qi;du;du;dq,du;kf,ko;ee;kk;is;du;	0
+水利科学	shui;ln;ln;ad,uv;oo;ee;ks;ii;vn; li;hd;hd;hd,dh;ui;hn;xp;tj;hd; ke;hd;hu;hd;uh,us;hj;xj;tu;hu; xue;xz;xz;dz,zb;ha;fd;kh;ip;ez;	0
+水家电	shui;ln;ln;ad,uv;oo;ee;ks;ii;vn; jia;bu;bu;bu;ih;jo;wj;pe;gn; dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av;	0
+水暖配件	shui;ln;ln;ad,uv;oo;ee;ks;ii;vn; nuan;oy;oy;oy;vl;ae;or;je;oy; pei;yj;yj;yj;pt;mu;yv;sg;yj; jian;rn;rn;rn;xb;oq;jq;wr;rn;	0
+水泥机械	shui;ln;ln;ad,uv;oo;ee;ks;ii;vn; ni;db;db;dn;ka;ep;kv;in;db; ji;mj;mj;mj;wi;dn;eo;sm;lj; xie;mc;mc;mj;wa,wz,wp,wh;dt;el;sa;lg;	0
+汽车塑料	qi;dq;dq;dq;ks;en;kv;ir;dq; che;au;al;aa;tt;kq;yc;lg;aa; su;nt;bt;to,tu;fg;tg;hg;ub;et; liao;md;mu;md;ls,lh;fj;pj;ou;mu;	0
+沉沙池	chen;dj;dj;dj,dr;ki;en,eu,xu;ko;ip;dj; sha;du;du;du;ku;eh;kt;ii;du; chi;dy;dy;dy;kr;ed;ke;ib;dy;	0
+沥青泵	li;dl;dl;dl;ku;es;ks;id;dl; qing;fo;fo;of,fo;al;qb;av;ge;ao; beng;uu;uu;uu;to;me,xe;mk;di;uu;	0
+泌乳期	mi;db;db;db;ku;eh;kt;in;db; ru;vv;pv;gf,fg;hr;bu;ya;eb;pv; qi;co;qo;oq,qo;vl;tb;zv;ad;qo;	0
+注塑级	zhu;dv;dv;dv;kg,ka;eg;kn;iy;dv; su;nt;bt;to,tu;fg;tg;hg;ub;et; ji;sj;sj;sj;eh;ve;ic;xe;sj;	0
+注油孔	zhu;dv;dv;dv;kg,ka;eg;kn;iy;dv; you;dy;dy;dy;kp;ew;kd;im;dy; kong;zv;zv;zg;ar;nu;ha;bn;zv;	0
+浇注料	jiao;dw;dw;dy;kk;eu;kp;ia;de; zhu;dv;dv;dv;kg,ka;eg;kn;iy;dv; liao;md;mu;md;ls,lh;fj;pj;ou;mu;	0
+测定器	ce;dd;dd;dz;ki;en;kp;im;dd; ding;bz;br;bp;ie;jo;wt;pg;gr; qi;kk;kk;kk,qk;oo;rr;dd;kk;kk;	0
+测试状态	ce;dd;dd;dz;ki;en;kp;im;dd; shi;yg;yg;yu;cp;im;su;ya;yg; zhuang;lq;dq;jq,pq,qp;lb,lh;lk;am;ud;dq; tai;tx;tx;xt;xn;kp;mh;dy;tx;	0
+测试项目	ce;dd;dd;dz;ki;en;kp;im;dd; shi;yg;yg;yu;cp;im;su;ya;yg; xiang;gy;gr;gy,yg;pm;mo;uw;ad;gr; mu;ke;ka;aa,om,mu;ss;bu;qm;hh;we;	0
+涌水量	yong;dy;dy;dy;ki,kp;eb;kt;ic;dy; shui;ln;ln;ad,uv;oo;ee;ks;ii;vn; liang;ol;ol;ol;vg;ag;od;jg;dl;	0
+混合血清	hun;db;db;dk;ka;ep;kv;ij;db; he;rk;rk;rk;eo;or;jd;wg;rk; xue;pm;pm;pa,pm;ud,ua;ht;ta;tl;pm; qing;do;do;dq;kl;eb;kv;ig;do;	0
+混合阀	hun;db;db;dk;ka;ep;kv;ij;db; he;rk;rk;rk;eo;or;jd;wg;rk; fa;mg;mg;mf;oa,oh;li;ap;uw;mg;	0
+清净剂	qing;do;do;dq;kl;eb;kv;ig;do; jing;dy;dl;dv;fp;id;wb;uq;dv; ji;qd;wd;dq;ji;yn;qp;yj;wd;	0
+渗水量	shen;dp;dp;dc;ku;eh;ke;ic;dp; shui;ln;ln;ad,uv;oo;ee;ks;ii;vn; liang;ol;ol;ol;vg;ag;od;jg;dl;	0
+游览点	you;dz;dz;dz;ka;ed;kh;iy;dz; lan;lj;le;jv;pk,pr;lu;pe;jt;aj; dian;vh;lh;hv;pn;yf,xf;yc;hk;ve;	0
+湿气流	shi;dy;dy;dx;kd;ec;kc;ij;dy; qi;pv;pv;py,ry;ss;on,xn;vq;rn;pv; liu;di;dv;di;kr;eu;ko;iy;dv;	0
+溶洞群	rong;dg;dk;dr;ko;er;kh;ip;dk; dong;dk;dk;dt;ko;er;kd;im;dk; qun;yy;yy;yj;rp,sp;sq;bg;vt;yy;	0
+滑子菇	hua;do;dg;dg;kc;eb;kf;im;do; zi;la;va;aa,vh;aa;nd;hi;bb;va; gu;cg;ck;cg;zo;tr;lc;av;ck;	0
+灰砂砖	hui;uh;uh;hu,uh;dt,st;kf;nc;do;ah; sha;uu;uu;uu;ti,tu;mh;mt;di;uu; zhuan;uv;uv;uv;th;mi;mi;df;uv;	0
+炼胶机	lian;hd;hd;hd,hj;tf;fc,fd;cy;oa;hd; jiao;of;ox;oj;ly;bk;vb;eu;ox; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+热力设备	re;fh;fh;hv;jn;qf;uc;rv;fe; li;vp;vp;gp;uu;ks;sl;lt;vp; she;yu;yy;yu;cl;ie;sr;ym;yy; bei;wt;wt;wt;jw;hw;hq;tl;wt;	0
+热挤压	re;fh;fh;hv;jn;qf;uc;rv;fe; ji;fq;fl;fq;jp;ql;uq;ry;fq; ya;id;id;id,it;rh;mi,xi;xi;df;id;	0
+热油循环	re;fh;fh;hv;jn;qf;uc;rv;fe; you;dy;dy;dy;kp;ew;kd;im;dy; xun;ro;io;xd;hs;hu;wq;tr;rm; huan;wb;wb;wb;ah,af;mf;nc;gg;wb;	0
+热能设备	re;fh;fh;hv;jn;qf;uc;rv;fe; neng;sb;sb;sb;pa;ip;kv;ce;vb; she;yu;yy;yu;cl;ie;sr;ym;yy; bei;wt;wt;wt;jw;hw;hq;tl;wt;	0
+热风幕	re;fh;fh;hv;jn;qf;uc;rv;fe; feng;jx;jx;ji;iy;hk;ob;mq;jx; mu;cj;cj;jm,cj;zy;tb;lr;aj;cj;	0
+焊接式	han;hg;hg;hh;ts;fj;ce;oj;hg; jie;fn;fn;fq;jy;qv;ub;ru;fn; shi;yg;yg;gy,yg;dh,ha,ap;im;pu;aa;gg;	0
+焙烧炉	bei;hk;hk;hk,hp;to;fr;cd;ou;hk; shao;hw;hw;hy;tk;fu;cp;oa;he; lu;hh;hh;hh;tq;fs;cm;oy;hh;	0
+焦宝石	jiao;rh;rh;hv,vh;xn;of;uc;wy;re; bao;by;by;by;ia,ih;ji;wi;pg;gy; shi;ak;ak;kp,aa,ak,pk;tt;mr;ms;dg;ak;	0
+煅烧炉	duan;hu;hy;hd;tl;fe;cr;ow;hy; shao;hw;hw;hy;tk;fu;cp;oa;he; lu;hh;hh;hh;tq;fs;cm;oy;hh;	0
+煤末子	mei;hm;hm;hm;tw;fd;ce;oa;hl; mo;am;an;ad,am;ee;dj;fe;gs;an; zi;la;va;aa,vh;aa;nd;hi;bb;va;	0
+熟不拘礼	shu;wh;wh;hu;in;yf;gc;yb;we; bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; ju;fj;fk;fj;ji;qr;ug;rq;fk; li;pv;pv;ug;hr;iu;fa;py;pv;	0
+爪蟾肽	zhao;in;pn;pd;uh;ho;ya;rh;pn; chan;ik;ik;iv,iy;fo,fc;lr;cs;jq;ik; tai;ot;ot;ot;lh;bi,xi;vi;ed;ot;	0
+片状材料	pian;pv;pv;pa,pv;ii,ur;ll,ln;ap;th;pv; zhuang;lq;dq;jq,pq,qp;lb,lh;lk;am;ud;dq; cai;mc;mc;mc;wu;dh;et;sf;lc; liao;md;mu;md;ls,lh;fj;pj;ou;mu;	0
+特效代码	te;nc;nc;ns;bk;hi;qk;tr;nc; xiao;ww;ww;wj;ij;yk;ah;uq;ww; dai;ry;ry;ry;xa,xh;op;jp;wa;rg; ma;um;um;um;tz;mm;mn;dc;um;	0
+甘菊花	gan;ca;na,aa;aa,ca;vv;tm;zg;af;aa; ju;cm;cm;cj,cm;zl;td;lp;aq;cm; hua;cb;cb;ch;za;tp;lv;aw;cb;	0
+甘露水	gan;ca;na,aa;aa,ca;vv;tm;zg;af;aa; lu;yk;yk;yl;yr,yo;mr;ts;fk;yk; shui;ln;ln;ad,uv;oo;ee;ks;ii;vn;	0
+生日花	sheng;pf;pf;na;eg;hm;ls;tg;pa; ri;ka;ka;aa,or,ri;vv;aa;or;jj;wa; hua;cb;cb;ch;za;tp;lv;aw;cb;	0
+甲醇溶液	jia;ol,tl;ll;aa,oa;vp;wl;sj;lh;aa; chun;yz;yz;yx;pa;md;yh;sg;yz; rong;dg;dk;dr;ko;er;kh;ip;dk; ye;dw;dn;dy;kh;ek;kv;iy;dy;	0
+电力通信	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; li;vp;vp;gp;uu;ks;sl;lt;vp; tong;zy;zy;zy;pq;yb;ku;ce;zy; xin;rk;rk;ry;xo,xc;or;js;wy;rk;	0
+电动滚筒	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; dong;yl;el;ly,yl;uu;ms;bs;fc;el; gun;dg;dy;dg;kh;ev,xv;kk;iu;dh; tong;vk;vk;vt;no;hr;rd;tm;vk;	0
+电子制品	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; zi;la;va;aa,vh;aa;nd;hi;bb;va; zhi;nd;pd;dg,dv;bi;hn;qp;rm;pd; pin;kk;kk;kk;oo;rr;dd;kk;kk;	0
+电子工具	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; zi;la;va;aa,vh;aa;nd;hi;bb;va; gong;aa;aa;aa;pp;mm;ug;a,aa;aa; ju;qb;qb;ba,bq,qb;pf;bc;qh;hw;ab;	0
+电子礼炮	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; zi;la;va;aa,vh;aa;nd;hi;bb;va; li;pv;pv;ug;hr;iu;fa;py;pv; pao;hb;hs;hb;tt;fu;cv;oq;hv;	0
+电工机械	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; gong;aa;aa;aa;pp;mm;ug;a,aa;aa; ji;mj;mj;mj;wi;dn;eo;sm;lj; xie;mc;mc;mj;wa,wz,wp,wh;dt;el;sa;lg;	0
+电感式	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; gan;wx;xx,wx;xx;rn,hn;ip;nh;dg;kx; shi;yg;yg;gy,yg;dh,ha,ap;im;pu;aa;gg;	0
+电机车	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; ji;mj;mj;mj;wi;dn;eo;sm;lj; che;au;al;aa;tt;kq;yc;lg;aa;	0
+电机配件	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; ji;mj;mj;mj;wi;dn;eo;sm;lj; pei;yj;yj;yj;pt;mu;yv;sg;yj; jian;rn;rn;rn;xb;oq;jq;wr;rn;	0
+电渣焊	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; zha;dd;da;di;kd;em;kf;is;dd; han;hg;hg;hh;ts;fj;ce;oj;hg;	0
+电源层	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; yuan;dx;dx;dy;kf;ef;ky;id;dx; ceng;uy;us;uy;qp;si;cb;nf;uv;	0
+电站设备	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; zhan;lv;lk;lv;bo;yr;id;uh;lk; she;yu;yy;yu;cl;ie;sr;ym;yy; bei;wt;wt;wt;jw;hw;hq;tl;wt;	0
+电缆设备	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; lan;sj;se;sl;ek,er;vu;ie;xj;sj; she;yu;yy;yu;cl;ie;sr;ym;yy; bei;wt;wt;wt;jw;hw;hq;tl;wt;	0
+电脑线	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; nao;ox;ok;ox;lp,ly;bk;vm;ey;ox; xian;sj;sj;sj;ea;vj;ip;xg;sg;	0
+电脑设计	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; nao;ox;ok;ox;lp,ly;bk;vm;ey;ox; she;yu;yy;yu;cl;ie;sr;ym;yy; ji;yu;yu;yu;cs;ij;sn;yf;yu;	0
+电解车间	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; jie;dn;dn;jn;gb;nq;xq;qe;en; che;au;al;aa;tt;kq;yc;lg;aa; jian;mo;mo;mo,om;ov;la;ao;uj;mo;	0
+电讯器材	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; xun;yu;yu;yu,yx;cs;ij;sn;yn;yu; qi;kk;kk;kk,qk;oo;rr;dd;kk;kk; cai;mc;mc;mc;wu;dh;et;sf;lc;	0
+电阻炉	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; zu;eq;eq;eq;bu;nm;tf;be;eq; lu;hh;hh;hh;tq;fs;cm;oy;hh;	0
+疏散出口	shu;vi;vv;pi,ag,vg,vi;rr;nu;to;nh;vv; san;cw;cw;wo;zj;tk;lh;ae;cw; chu;uu;vk;ck,aa;pp;uu;sm;bm;va; kou;la;la;aa;oo;rr;dk;kk;aa;	0
+病毒信息	bing;bn;bb;bb;me;kb;aj;ug;bb; du;fm;fm;fm;ah;qi;ak;gx;am; xin;rk;rk;ry;xo,xc;or;js;wy;rk; xi;zx;zx;xz,zx;sn;hp;oh;th;zx;	0
+登山节	deng;bb;va;dd;rd;nt;hz;wg;vd; shan;kl;lk;aa;pp;uu;vs;mm;aa; jie;ce;ce;ce;zb;tl;lz;ab;ce;	0
+白三叶	bai;po;po;pa,po;ss;ha;ub;rr;po; san;ae;ae;aa;uu;mm;ts;dg;ae; ye;ku;ku;ku;os;rj;dn;kf;ku;	0
+白枕鹤	bai;po;po;pa,po;ss;ha;ub;rr;po; zhen;me;mv;mg,my;wk,wr;du;ep;sp;lv; he;bn;dn;nv;ic;om;wx;pw;dn;	0
+百米桩	bai;ab;ab;ab;ds;ma;fu;dj;ab; mi;bm;dm;dd;ll;fd;pm;oy;dl; zhuang;mt;mt;mv;wg;dg;eg;sy;lt;	0
+皮革化工	pi;py;vy;ad,ay,vd,vy,ya;rl;de;rp;hc;vy; ge;cu;nl;aa,ca;vs;tj;tg;af;ca; hua;rb;rb;rb;xa;op;jv;wx;rb; gong;aa;aa;aa;pp;mm;ug;a,aa;aa;	0
+皮革机械	pi;py;vy;ad,ay,vd,vy,ya;rl;de;rp;hc;vy; ge;cu;nl;aa,ca;vs;tj;tg;af;ca; ji;mj;mj;mj;wi;dn;eo;sm;lj; xie;mc;mc;mj;wa,wz,wp,wh;dt;el;sa;lg;	0
+相溶性	xiang;mo;mo;mo;ws;du;eq;sh;lm; rong;dg;dk;dr;ko;er;kh;ip;dk; xing;xu;xu;xu;ng,na;pm;hl;nt;xu;	0
+真空设备	zhen;ub;ub;uj;sf;jc;nh;fh;ub; kong;bg;bg;xg,bg;ip;jm;eu;pw;gg; she;yu;yy;yu;cl;ie;sr;ym;yy; bei;wt;wt;wt;jw;hw;hq;tl;wt;	0
+督察室	du;uo;uo;ou;ps;yu;yq;hi;um; cha;bu;bx;bj;if;jf;wf;pw;gx; shi;bt;bt;bv;ig;jg;wy;pg;gt;	0
+石材制品	shi;ak;ak;kp,aa,ak,pk;tt;mr;ms;dg;ak; cai;mc;mc;mc;wu;dh;et;sf;lc; zhi;nd;pd;dg,dv;bi;hn;qp;rm;pd; pin;kk;kk;kk;oo;rr;dd;kk;kk;	0
+硅微粉	gui;ut;ut;ug;tg;mg;mg;df;ut; wei;rj;iw;xw;hj;hk;wh;tm;rw; fen;mf;md;mf;li,lu;fh;pp;ow;md;	0
+磁电式	ci;uy;uy;uz;tp;mi;mi;du;us; dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; shi;yg;yg;gy,yg;dh,ha,ap;im;pu;aa;gg;	0
+禁飞令	jin;mu;mx;ul;wf;df;ef;ss;lx; fei;vd;vd;yd;rh;no,xo;cf;nu;vd; ling;rs;rs;rs;ep,eh;oi;jk;wy;rv;	0
+科学教案	ke;hd;hu;hd;uh,us;hj;xj;tu;hu; xue;xz;xz;dz,zb;ha;fd;kh;ip;ez; jiao;lw;lw;wx;gj;jk;qh;ft;uw; an;bm;bm;bm,ma;iw;jd;we;pv;gl;	0
+空气幕	kong;bg;bg;xg,bg;ip;jm;eu;pw;gg; qi;pv;pv;py,ry;ss;on,xn;vq;rn;pv; mu;cj;cj;jm,cj;zy;tb;lr;aj;cj;	0
+空间信息	kong;bg;bg;xg,bg;ip;jm;eu;pw;gg; jian;mo;mo;mo,om;ov;la;ao;uj;mo; xin;rk;rk;ry;xo,xc;or;js;wy;rk; xi;zx;zx;xz,zx;sn;hp;oh;th;zx;	0
+空间组成	kong;bg;bg;xg,bg;ip;jm;eu;pw;gg; jian;mo;mo;mo,om;ov;la;ao;uj;mo; zu;sq;sq;sq;eu;vm;if;xe;sq; cheng;wv;wv;gg,wg;rh;is;na;dn;vg;	0
+立功喜报	li;wb;wa;da;bb;yt;il;uu;wa; gong;gl;gl;gl,lg;pu;ms;us;al;gl; xi;tk;uk;uk;go;gr;hd;fk;uk; bao;fy;fy;fy;jl;qe;ur;rb;fy;	0
+站台雨棚	zhan;lv;lk;lv;bo;yr;id;uh;lk; tai;sk;sk;sk;po;ir;kd;ck;vk; yu;ad;ad;ad;yy;my;tv;fg;ad; peng;mo;mo;mp;wl;db;ev;se;lo;	0
+策略管理	ce;vu;vn;vc;nh;hb;rm;tg;vn; lve;tk;tk;tg;wo;wr;qs;lt;tk; guan;vl;vk;vg;nd;hr;rk;tp;vg; li;wl;wl;wl;ag;mg;nd;gj;wl;	0
+管理卡	guan;vl;vk;vg;nd;hr;rk;tp;vg; li;wl;wl;wl;ag;mg;nd;gj;wl; ka;ub;ub;bx,ub;ph;yy;yy;hh;ub;	0
+管理对象	guan;vl;vk;vg;nd;hr;rk;tp;vg; li;wl;wl;wl;ag;mg;nd;gj;wl; dui;yc;yc;cy,yc;lk;ei;rk;cf;yc; xiang;du;dn;du,pd,ua;gh;no;wx;qj;en;	0
+管道配件	guan;vl;vk;vg;nd;hr;rk;tp;vg; dao;zz;zz;zu;fq;yu;hu;ut;zm; pei;yj;yj;yj;pt;mu;yv;sg;yj; jian;rn;rn;rn;xb;oq;jq;wr;rn;	0
+类型信息	lei;md;md;md;lx;fk;pm;od;md; xing;kt;kt;tx;ug;mg;fg;ga;kt; xin;rk;rk;ry;xo,xc;or;js;wy;rk; xi;zx;zx;xz,zx;sn;hp;oh;th;zx;	0
+粉末涂料	fen;mf;md;mf;li,lu;fh;pp;ow;md; mo;am;an;ad,am;ee;dj;fe;gs;an; tu;dm;dh;dy;kf;ed;kx;iw;dx; liao;md;mu;md;ls,lh;fj;pj;ou;mu;	0
+粗滤器	cu;mq;mq;mq;lu;fm;pf;oe;mq; lv;dx;dx;dl;kn;ep,xp;kh;ih;dx; qi;kk;kk;kk,qk;oo;rr;dd;kk;kk;	0
+粮油机械	liang;ml;ml;ml;lh;fv;pi;oy;mh; you;dy;dy;dy;kp;ew;kd;im;dy; ji;mj;mj;mj;wi;dn;eo;sm;lj; xie;mc;mc;mj;wa,wz,wp,wh;dt;el;sa;lg;	0
+纺织器材	fang;sf;sf;sf;ef;vs;il;xy;sf; zhi;sv;sb;sv;ef;vc;ih;xk;sb; qi;kk;kk;kk,qk;oo;rr;dd;kk;kk; cai;mc;mc;mc;wu;dh;et;sf;lc;	0
+线号机	xian;sj;sj;sj;ea;vj;ip;xg;sg; hao;kk;kv;kk;or;rs;da;kg;kv; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+组分分析	zu;sq;sq;sq;eu;vm;if;xe;sq; fen;bd;bd;bd,db;fu,fi;ch;hp;wv;bd; fen;bd;bd;bd,db;fu,fi;ch;hp;wv;bd; xi;mj;mj;mj;wp;dl;et;sr;lj;	0
+结构限制	jie;sk;sk;sj;eo;vr;id;xf;sk; gou;mg;ms;mg;wp;di,xi;ek;sq;lv; xian;eg;eg;eg;bh;nv;ti;bv;eh; zhi;nd;pd;dg,dv;bi;hn;qp;rm;pd;	0
+绝对运动	jue;sb;sb;ss;et;vu;im;xq;sb; dui;yc;yc;cy,yc;lk;ei;rk;cf;yc; yun;zy;zs;zy;uq;yi;bu;fc;zv; dong;yl;el;ly,yl;uu;ms;bs;fc;el;	0
+缓释肥料	huan;sy;sy;sy;el;ve;ir;xe;sy; shi;cf;pl;pf,bf;hp,up;hq;tu;to;pa; fei;ob;ob;ob;lt;bu;vm;ec;ob; liao;md;mu;md;ls,lh;fj;pj;ou;mu;	0
+耐火泥	nai;ec;ec;ce;ek;mi;lk;dm;ec; huo;br,rb;dr;dd;tt;ff;ch;oo;dr; ni;db;db;dn;ka;ep;kv;in;db;	0
+耐磨钢	nai;ec;ec;ce;ek;mi;lk;dm;ec; mo;gu;gu;mu,um;dt,rt;ir;zm;ys;gk; gang;jx;jx;jg;dy;ok;zb;qm;jx;	0
+聚光器	ju;eu;en;ed,ey,qd,yq;dh;so;qk;bc;en; guang;xe;xw;ea,xw;hk;fu;mg;iq;ee; qi;kk;kk;kk,qk;oo;rr;dd;kk;kk;	0
+胶粘带	jiao;of;ox;oj;ly;bk;vb;eu;ox; zhan;mv;mk;mv;lo;fr;pd;oh;mk; dai;cj;fj;jb;zy;tb;lr;gk;aj;	0
+膨胀节	peng;op;op;op;lu;bh;ve;ef;op; zhang;oi;oi;oi;lh;bo;vp;et;oi; jie;ce;ce;ce;zb;tl;lz;ab;ce;	0
+自熄性	zi;po;po;pa,po;ss;hu;oi;th;pm; xi;hx;hx;hx;tn;fp;ch;ot;hx; xing;xu;xu;xu;ng,na;pm;hl;nt;xu;	0
+艺术专科	yi;cv;cv;cy;zr;tn;la;an;cy; shu;md;md;md;wh;id,xd;ei;sy;ld; zhuan;ts;ad;ad,fs;uh;qi;mi;fn;ad; ke;hd;hu;hd;uh,us;hj;xj;tu;hu;	0
+艺术瓷	yi;cv;cv;cy;zr;tn;la;an;cy; shu;md;md;md;wh;id,xd;ei;sy;ld; ci;dw;dw;wc;fh;in,mn;wr;uq;dw;	0
+节气表	jie;ce;ce;ce;zb;tl;lz;ab;ce; qi;pv;pv;py,ry;ss;on,xn;vq;rn;pv; biao;fy;fy;fy;ah;qv;at;ge;ah;	0
+苦荞麦	ku;cg;ck;cg;zo;tr;lc;ad;ck; qiao;cl;cl;cq;zp;tl;lp;at;cq; mai;fw;fw;fw;aj;qe;ah;gt;aw;	0
+苦麻菜	ku;cg;ck;cg;zo;tr;lc;ad;ck; ma;gm;gm;gl;dd,rw;id,ic;zm;ys;gl; cai;cc;cm;cc;zw;td;le;ae;cl;	0
+英语教材	ying;cy;cy;cy;zx,ze;tk;lm;am;cy; yu;yk;yk;yw;co;ir;sd;yg;yk; jiao;lw;lw;wx;gj;jk;qh;ft;uw; cai;mc;mc;mc;wu;dh;et;sf;lc;	0
+英语论文	ying;cy;cy;cy;zx,ze;tk;lm;am;cy; yu;yk;yk;yw;co;ir;sd;yg;yk; lun;yl;yb;yl;ca;ip;sj;yw;yb; wen;wx;wx;wi,dd;jj;yk;vw;yy;wx;	0
+药包材	yao;cu;cu;cy;zh;ti;li;ax;cu; bao;bs;bs;gs;ut;pu;nv;qn;pv; cai;mc;mc;mc;wu;dh;et;sf;lc;	0
+荷兰菊	he;ck;ck;ch;zj,zo;tr;lz;aw;ck; lan;bs;bs;bs,qe;fu;tm;ht;uf;es; ju;cm;cm;cj,cm;zl;td;lp;aq;cm;	0
+莲座期	lian;ci;cz;cl;zq;tq;lu;al;ci; zuo;gr;gt;gz;rg;ig;xg;yw;gt; qi;co;qo;oq,qo;vl;tb;zv;ad;qo;	0
+营养枝	ying;ck;ck;cl;zo;tr;ld;ap;ck; yang;yl;yl;ya,yd;fp;tl;gp;ud;ea; zhi;mv;my;mv;wl;de;ec;sf;ly;	0
+葡萄节	pu;cf;cf;cp;zh;tb;ln;aq;cf; tao;cf;cf;cf,ct;zp;tu;la;aq;cf; jie;ce;ce;ce;zb;tl;lz;ab;ce;	0
+薄壁菌	bao;cc;cc;cc,cp;zk;ti;lk;ai;cc; bi;ut;ut;tb,tx;qg;sg;cg;nk;ut; jun;ch;ch;ch,cq;zw,zf;td;lx;al;ch;	0
+薄片形	bao;cc;cc;cc,cp;zk;ti;lk;ai;cc; pian;pv;pv;pa,pv;ii,ur;ll,ln;ap;th;pv; xing;kp;kp;pk;uu;mh;fe;ga;kp;	0
+薄膜袋	bao;cc;cc;cc,cp;zk;ti;lk;ai;cc; mo;od;od;om;lx;bk;vm;ea;od; dai;ry;ry;yd;xk;ov;jt;wa;rh;	0
+薄隔板	bao;cc;cc;cc,cp;zk;ti;lk;ai;cc; ge;eg;el;eg;bp;nb;tn;bg;ea; ban;my;my;mf;wl;de,xe;er;sr;ly;	0
+血枯病	xue;pm;pm;pa,pm;ud,ua;ht;ta;tl;pm; ku;mg;mk;mg;wo;dr;ec;sd;lk; bing;bn;bb;bb;me;kb;aj;ug;bb;	0
+血浆车	xue;pm;pm;pa,pm;ud,ua;ht;ta;tl;pm; jiang;lu;du;ux;lo;le;ak;uq;du; che;au;al;aa;tt;kq;yc;lg;aa;	0
+血统工人	xue;pm;pm;pa,pm;ud,ua;ht;ta;tl;pm; tong;sy;se;si;ek;vu;ip;xy;se; gong;aa;aa;aa;pp;mm;ug;a,aa;aa; ren;pn;pn;pd;ee;oo;jr;w,ww;pn;	0
+裁剪机	cai;gy;uy;gy,yg;sk,ha,sh,gh;jv;nt;fa;hg; jian;bd,db;bd;dq;fu,fi;th;hp;ue;ed; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+装饰玻璃	zhuang;ly;dy;yv;lk;lv;at;uf;dh; shi;uj;uj;uj;gy;nb;qr;qn;uj; bo;wp;wy;wp;al;me;nr;gh;wy; li;wn;wd;wl;ah,ap;mb;nv;gy;wl;	0
+解酒茶	jie;dn;dn;jn;gb;nq;xq;qe;en; jiu;dy;dy;dy;kd;ew;ky;is;dy; cha;cm;cm;cm;zf;td;le;aw;cx;	0
+计算环境	ji;yu;yu;yu;cs;ij;sn;yf;yu; suan;vc;vc;vc;np,nz;ht;rl;th;va; huan;wb;wb;wb;ah,af;mf;nc;gg;wb; jing;te;te;tj;gk;gu;gp;fu;te;	0
+计算资源	ji;yu;yu;yu;cs;ij;sn;yf;yu; suan;vc;vc;vc;np,nz;ht;rl;th;va; zi;db;dr;bc;fm;io;wo;uq;dr; yuan;dx;dx;dy;kf;ef;ky;id;dx;	0
+认股证	ren;yr;yr;yr;ce;io;sj;yw;yr; gu;ou;oy;ou;ll;be;vr;em;oy; zheng;yv;yv;yv;cr;im;ss;yg;yv;	0
+记录时间	ji;yj;yj;yj;ct;iu;sv;yn;yj; lu;eu;eu;au,ua,vu;so,sf;ne;bk;vi;vu; shi;oc;oc;oc;vk;ai;ok;jf;oc; jian;mo;mo;mo,om;ov;la;ao;uj;mo;	0
+设备设计	she;yu;yy;yu;cl;ie;sr;ym;yy; bei;wt;wt;wt;jw;hw;hq;tl;wt; she;yu;yy;yu;cl;ie;sr;ym;yy; ji;yu;yu;yu;cs;ij;sn;yf;yu;	0
+访问信息	fang;yf;yf;yf;cf;is;sl;yy;yf; wen;mk;mk;km,mk;oo;lr;ad;uk;mk; xin;rk;rk;ry;xo,xc;or;js;wy;rk; xi;zx;zx;xz,zx;sn;hp;oh;th;zx;	0
+课程管理	ke;yg;yg;yg;cw;id;se;yj;yg; cheng;hw;hw;hi;ua;hg;xn;tk;hw; guan;vl;vk;vg;nd;hr;rk;tp;vg; li;wl;wl;wl;ag;mg;nd;gj;wl;	0
+购买过程	gou;bg;ks;bg;mp;bi;ok;mq;bv; mai;ad;vd;at,vt;rx;nk;am;nu;vd; guo;zc;zc;zc;kq;yi;ku;fp;zc; cheng;hw;hw;hi;ua;hg;xn;tk;hw;	0
+贯流式	guan;mb;gr,mr,vr;bm,mb;rm;wo;ko;xf;vr; liu;di;dv;di;kr;eu;ko;iy;dv; shi;yg;yg;gy,yg;dh,ha,ap;im;pu;aa;gg;	0
+贵宾票	gui;vb;vr;ba,vb;fm;lo;co;kh;vr; bin;bb;bb;bb;if;jc;wh;pr;gb; piao;xu;xx;xu;pf;mf;vf;sf;xx;	0
+资助款	zi;db;dr;bc;fm;io;wo;uq;dr; zhu;ql;ql;lq,ql;pu;bs;fs;eg;ql; kuan;tq;ur;qu;ge;go;ge;ff;ur;	0
+跳舞草	tiao;zv;zd;zv;gh,gf;ro;pw;kh;zv; wu;pf;pl;rf,pa,xf;ep;oq;ev;rl;pa; cao;cu;cu;cz;zs;tj;ln;aj;cu;	0
+跳跳床	tiao;zv;zd;zv;gh,gf;ro;pw;kh;zv; tiao;zv;zd;zv;gh,gf;ro;pw;kh;zv; chuang;gm;gm;gm,mg;rw;id;xe;ys;gl;	0
+车票价	che;au;al;aa;tt;kq;yc;lg;aa; piao;xu;xx;xu;pf;mf;vf;sf;xx; jia;rj;rl;rj;xp;ol;jp;ww;rj;	0
+车载台	che;au;al;aa;tt;kq;yc;lg;aa; zai;gi;ui;gi,ig;st,ha,sh,gh,gt;jq;ny;fa;ig; tai;sk;sk;sk;po;ir;kd;ck;vk;	0
+轮纹病	lun;il;ib;il;ta;kp;yj;lw;ib; wen;sw;sw;sw;ej;vk;iv;xy;sx; bing;bn;bb;bb;me;kb;aj;ug;bb;	0
+输送泵	shu;id;id;iy;ti;kn;yp;lw;id; song;zt;zt;zg;fq;yk;hu;ud;zd; beng;uu;uu;uu;to;me,xe;mk;di;uu;	0
+达克罗	da;zd;zd;zd;xq;yk,xk;mu;dp;zd; ke;ux,ge;ue;eg,ux;sk;ju;cp;dq;ue; luo;sx;sx;sx;af;wi;yl;lq;sx;	0
+连接结构	lian;zi;zi;zi;tq;yq;yu;lp;zi; jie;fn;fn;fq;jy;qv;ub;ru;fn; jie;sk;sk;sj;eo;vr;id;xf;sk; gou;mg;ms;mg;wp;di,xi;ek;sq;lv;	0
+速测仪	su;zu;zu;zu;dq;yl;xu;gk;zu; ce;dd;dd;dz;ki;en;kp;im;dd; yi;ry;ry;ry;xy,xh;ok,xk;jb;wy;ry;	0
+速生柳	su;zu;zu;zu;dq;yl;xu;gk;zu; sheng;pf;pf;na;eg;hm;ls;tg;pa; liu;me;me;mm;wb;dl;eb;sq;le;	0
+道路灯	dao;zz;zz;zu;fq;yu;hu;ut;zm; lu;zk;zk;zg;go;rr;ps;kh;zk; deng;hd;hd;hd;tj;fn;ca;os;hd;	0
+配线箱	pei;yj;yj;yj;pt;mu;yv;sg;yj; xian;sj;sj;sj;ea;vj;ip;xg;sg; xiang;vo;vo;vx;ns;hu;rq;ts;vm;	0
+采购师	cai;vm;pm;mv,vm;hw;bd;ye;es;pl; gou;bg;ks;bg;mp;bi;ok;mq;bv; shi;lj;lj;ab,aj,db,dj;py;lb;pr;jg;aj;	0
+金属产品	jin;rb;ra;ra,pa;ed,ef;cc;zj;qq;ra; shu;uy;uy;uy;qh;sb;cv;nt;uy; chan;wi;lp,wi;dp,li,wp;bu,br,ir;yh;ix;u,ut;wi; pin;kk;kk;kk;oo;rr;dd;kk;kk;	0
+金星奖	jin;rb;ra;ra,pa;ed,ef;cc;zj;qq;ra; xing;ou;ou;ou;vg,va;am;ol;jt;ou; jiang;ld;dd;dx;lx;lk;am;uq;dd;	0
+金色花	jin;rb;ra;ra,pa;ed,ef;cc;zj;qq;ra; se;db;db;db;gt;nu;xm;qc;eb; hua;cb;cb;ch;za;tp;lv;aw;cb;	0
+金针虫	jin;rb;ra;ra,pa;ed,ef;cc;zj;qq;ra; zhen;ju;ju;ju;ds;oj,xj;zn;qf;ju; chong;vd;vd;ad,vd;ff;li;cc;jh;vd;	0
+金银木	jin;rb;ra;ra,pa;ed,ef;cc;zj;qq;ra; yin;jg;jg;jg;dh;ov;zi;qv;jh; mu;ur;un,an;ad;ww;dd;em;ss;un;	0
+针刺毡	zhen;ju;ju;ju;ds;oj,xj;zn;qf;ju; ci;ud;ad;dc;di;dn;ep;gm;ad; zhan;mv;mk;mv;uo;hr;vd;tf;mk;	0
+针织纱	zhen;ju;ju;ju;ds;oj,xj;zn;qf;ju; zhi;sv;sb;sv;ef;vc;ih;xk;sb; sha;su;su;su;eu;vh;it;xi;su;	0
+钻井工程	zuan;jv;jk;jv;do;or;zd;qh;jk; jing;ac,el;al;aa,ep;up;tt;qj;fj;aa; gong;aa;aa;aa;pp;mm;ug;a,aa;aa; cheng;hw;hw;hi;ua;hg;xn;tk;hw;	0
+钻铣床	zuan;jv;jk;jv;do;or;zd;qh;jk; xi;je;je;jx;dk;ou;zp;qt;je; chuang;gm;gm;gm,mg;rw;id;xe;ys;gl;	0
+钾血症	jia;jj;jj;jj;dp;ol;zs;ql;jj; xue;pm;pm;pa,pm;ud,ua;ht;ta;tl;pm; zheng;bv;bv;bv;mr;km;as;ug;bv;	0
+铜板纸	tong;jk;jk;jt;do;or;zd;qm;jk; ban;my;my;mf;wl;de,xe;er;sr;ly; zhi;su;su;su;er,eh;vp;ib;xq;su;	0
+铣刨机	xi;je;je;jx;dk;ou;zp;qt;je; pao;bd;bd;db;ui;pn;np;qn;bd; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+银粉漆	yin;jg;jg;jg;dh;ov;zi;qv;jh; fen;mf;md;mf;li,lu;fh;pp;ow;md; qi;du;du;dq,du;kf,ko;ee;kk;is;du;	0
+铸锻件	zhu;jc;jc;ju;dk;oi;zk;qd;jc; duan;ju;jy;jd;dl;oe;zr;qw;jy; jian;rn;rn;rn;xb;oq;jq;wr;rn;	0
+销货单	xiao;jo;jo;jx;dl;ob;zv;qi;jo; huo;rb;rr;bh;xm;oo;jo;wx;rr; dan;bu;bl;ba,bd;fs;cj;hn;uj;ea;	0
+锦纶丝	jin;jj;jj;jb,jj;dy;ob;zr;qr;jj; lun;sl;sb;sl;ea;vp;ij;xw;sb; si;sa;va;aa;ee,rd;vm;ii;xx;ss;	0
+镂空雕	lou;jn;jn;jl;dy;ov;zb;qo;jn; kong;bg;bg;xg,bg;ip;jm;eu;pw;gg; diao;kv;kf;vv;oa,ua;bg;mu;mf;va;	0
+防火剂	fang;ef;ef;ef;bf;ns;tl;by;ef; huo;br,rb;dr;dd;tt;ff;ch;oo;dr; ji;qd;wd;dq;ji;yn;qp;yj;wd;	0
+防火堤	fang;ef;ef;ef;bf;ns;tl;by;ef; huo;br,rb;dr;dd;tt;ff;ch;oo;dr; di;tz;tr;tu;ge;go;gt;fj;tr;	0
+防火层	fang;ef;ef;ef;bf;ns;tl;by;ef; huo;br,rb;dr;dd;tt;ff;ch;oo;dr; ceng;uy;us;uy;qp;si;cb;nf;uv;	0
+防爆设备	fang;ef;ef;ef;bf;ns;tl;by;ef; bao;hu;hu;hb;to,tf;fe;ck;oj;hu; she;yu;yy;yu;cl;ie;sr;ym;yy; bei;wt;wt;wt;jw;hw;hq;tl;wt;	0
+阻力点	zu;eq;eq;eq;bu;nm;tf;be;eq; li;vp;vp;gp;uu;ks;sl;lt;vp; dian;vh;lh;hv;pn;yf,xf;yc;hk;ve;	0
+除铁器	chu;em;eh;ey;bf;nd;tx;bw;ex; tie;jf;ju;ju;de;oo;zh;qr;ju; qi;kk;kk;kk,qk;oo;rr;dd;kk;kk;	0
+陶瓷封装	tao;ef;ef;ef,et;bp;nu;ta;bq;ef; ci;dw;dw;wc;fh;in,mn;wr;uq;dw; feng;tc;tc;cg;gk;gi;gk;ff;tc; zhuang;ly;dy;yv;lk;lv;at;uf;dh;	0
+陶瓷球	tao;ef;ef;ef,et;bp;nu;ta;bq;ef; ci;dw;dw;wc;fh;in,mn;wr;uq;dw; qiu;wq;wq;wq;ah;me;ni;gf;wq;	0
+隆胸术	long;eu;eu;eu;ba,bg;nm;tl;bt;eu; xiong;ox;ok;ox;lp,ly;bk;vm;eq;ox; shu;md;md;md;wh;id,xd;ei;sy;ld;	0
+障碍灯	zhang;eu;eu;ev;bs;nj;tn;bu;eu; ai;uc;uc;uc;tk;mi;mk;dj;uc; deng;hd;hd;hd;tj;fn;ca;os;hd;	0
+难民所	nan;yv;yf;yv;la;eg;ru;cw;ya; min;vv;vv;ag,kq,vg;rr;rp;dm;n,na;vv; suo;hj;pj;hj,jh;up;hl;mt;rn;pj;	0
+集气站	ji;rm;rm;mv,vm;xw;od;ue;wy;rl; qi;pv;pv;py,ry;ss;on,xn;vq;rn;pv; zhan;lv;lk;lv;bo;yr;id;uh;lk;	0
+雷击火	lei;yt;yt;yt;yw;mw;tq;fl;yt; ji;fk;ak;aa,eu,fk;up;qu;um;fm;aa; huo;br,rb;dr;dd;tt;ff;ch;oo;dr;	0
+零时许	ling;ys;ys;yl;yp,yh;mi;tk;fw;yv; shi;oc;oc;oc;vk;ai;ok;jf;oc; xu;yw;yw;yw;cs;ij;sn;yt;yu;	0
+青釉瓷器	qing;fo;fo;of,fo;al;qb;av;ge;ao; you;cy;py;py,by;hp,up;bw,hw;td;to;py; ci;dw;dw;wc;fh;in,mn;wr;uq;dw; qi;kk;kk;kk,qk;oo;rr;dd;kk;kk;	0
+项目风险	xiang;gy;gr;gy,yg;pm;mo;uw;ad;gr; mu;ke;ka;aa,om,mu;ss;bu;qm;hh;we; feng;jx;jx;ji;iy;hk;ob;mq;jx; xian;eq;ea;ea,eq;bd;nm;tf;bw;ea;	0
+风景树	feng;jx;jx;ji;iy;hk;ob;mq;jx; jing;ox;ox;oj;vf;af;oy;jy;ox; shu;mc;mc;md;wk;di;ek;sc;lc;	0
+风格特征	feng;jx;jx;ji;iy;hk;ob;mq;jx; ge;mk;mk;mg;wo;dr;es;st;lk; te;nc;nc;ns;bk;hi;qk;tr;nc; zheng;rv;iv;xv;hr;hm;ws;tg;rv;	0
+饮料机械	yin;uq;ur;uq;ge;no;qe;qn;ur; liao;md;mu;md;ls,lh;fj;pj;ou;mu; ji;mj;mj;mj;wi;dn;eo;sm;lj; xie;mc;mc;mj;wa,wz,wp,wh;dt;el;sa;lg;	0
+饱和器	bao;ub;us;ub;gt;nu;qv;qn;uv; he;hk;hk;hk;uo;hr;xd;t,tk;hk; qi;kk;kk;kk,qk;oo;rr;dd;kk;kk;	0
+高压硅堆	gao;wk;wk;wk;io;yr;gg;ym;wk; ya;id;id;id,it;rh;mi,xi;xi;df;id; gui;ut;ut;ug;tg;mg;mg;df;ut; dui;tv;tf;tv;ga;gg;gu;fw;ta;	0
+鬼子姜	gui;ps;ps;pd,ps;ss,up;hi;ag;rq;pv; zi;la;va;aa,vh;aa;nd;hi;bb;va; jiang;yn;yn;ny,yn;fy;tv;gb;ug;en;	0
+麻花钻	ma;gm;gm;gl;dd,rw;id,ic;zm;ys;gl; hua;cb;cb;ch;za;tp;lv;aw;cb; zuan;jv;jk;jv;do;or;zd;qh;jk;	0
+黄水疮	huang;cb;cb;ad,cb;zf;tc;nh;am;cb; shui;ln;ln;ad,uv;oo;ee;ks;ii;vn; chuang;bv;bv;bc;mt;ku;az;uw;bv;	0
+黄金梨	huang;cb;cb;ad,cb;zf;tc;nh;am;cb; jin;rb;ra;ra,pa;ed,ef;cc;zj;qq;ra; li;hm;hm;ml;uw;hd,xd;xe;tj;hl;	0
+黄金槐	huang;cb;cb;ad,cb;zf;tc;nh;am;cb; jin;rb;ra;ra,pa;ed,ef;cc;zj;qq;ra; huai;mg;mg;mg;ws,wp;di;ea;sr;lv;	0
+
+# 2026-12-05 新增：腾讯词库清理（技术词及常见站点 141 词）
+专业厂	zhuan;ts;ad;ad,fs;uh;qi;mi;fn;ad; ye;la;la;aa;pd,hd;tc,xc;cy;og;aa; chang;ap;ap;ap;rr;mh;xc;dg;ap;	0
+专用箱	zhuan;ts;ad;ad,fs;uh;qi;mi;fn;ad; yong;kf,ol;kl;kf;lp;bq;ty;et;pa; xiang;vo;vo;vx;ns;hu;rq;ts;vm;	0
+中文舞曲	zhong;kl;ll;aa,ka;op;ll;dg;k,kh;aa; wen;wx;wx;wi,dd;jj;yk;vw;yy;wx; wu;pf;pl;rf,pa,xf;ep;oq;ev;rl;pa; qu;kc;la;aa,oa;pd,vp;tw,xw;yq;ma;aa;	0
+中青班	zhong;kl;ll;aa,ka;op;ll;dg;k,kh;aa; qing;fo;fo;of,fo;al;qb;av;ge;ao; ban;wl;ww;dw,ww;au,aa;mg;nn;gy;ww;	0
+互联网内容	hu;ah;aa;aa,ea,ev;dd;mm;fb;gx;aa; lian;et;et;eg;dx;sk;qm;bu;ed; wang;kx;kx;ki;oy;bk;mb;mq;ax; nei;kr;ld;ad,kr;oe;ob,xb;mj;mw;ad; rong;bg;bk;bg;io;jr;wh;pw;gk;	0
+产加销	chan;wi;lp,wi;dp,li,wp;bu,br,ir;yh;ix;u,ut;wi; jia;lk;lk;lk,kl;uo;kr;sd;lk;lk; xiao;jo;jo;jx;dl;ob;zv;qi;jo;	0
+人像卡	ren;pn;pn;pd;ee;oo;jr;w,ww;pn; xiang;ru;rn;rx;xh;oo;jw;wq;rx; ka;ub;ub;bx,ub;ph;yy;yy;hh;ub;	0
+促销服	cu;rz;rr;rz;xg;oo;jp;wk;rr; xiao;jo;jo;jx;dl;ob;zv;qi;jo; fu;oy;oy;oy;ll;be;vr;eb;oy;	0
+分析测试	fen;bd;bd;bd,db;fu,fi;ch;hp;wv;bd; xi;mj;mj;mj;wp;dl;et;sr;lj; ce;dd;dd;dz;ki;en;kp;im;dd; shi;yg;yg;yu;cp;im;su;ya;yg;	0
+创意作品	chuang;rd;rd;dc;ei;on;jp;wb;rd; yi;lx;lx;xy,lx;bn,cn;yp;xh;uj;lx; zuo;rv;rv;rv;xu;os;jw;wt;rv; pin;kk;kk;kk;oo;rr;dd;kk;kk;	0
+功能属性	gong;gl;gl;gl,lg;pu;ms;us;al;gl; neng;sb;sb;sb;pa;ip;kv;ce;vb; shu;uy;uy;uy;qh;sb;cv;nt;uy; xing;xu;xu;xu;ng,na;pm;hl;nt;xu;	0
+双学双比	shuang;yy;yy;yy;ll;ee,xe;rr;cc;yy; xue;xz;xz;dz,zb;ha;fd;kh;ip;ez; shuang;yy;yy;yy;ll;ee,xe;rr;cc;yy; bi;bb;bb;bb;aa;pp;vv;xx;bb;	0
+周边产品	zhou;kk;kk;kj,kk;oo,uo;br;md;mf;pk; bian;zl;zl;zl;uq;ys;su;lp;zl; chan;wi;lp,wi;dp,li,wp;bu,br,ir;yh;ix;u,ut;wi; pin;kk;kk;kk;oo;rr;dd;kk;kk;	0
+唐山陶瓷	tang;gk;gk;gk;ro;ir;xd;yv;gk; shan;kl;lk;aa;pp;uu;vs;mm;aa; tao;ef;ef;ef,et;bp;nu;ta;bq;ef; ci;dw;dw;wc;fh;in,mn;wr;uq;dw;	0
+商业空间	shang;wk;wk;wk,lk,dk;io;yr;id;um;wk; ye;la;la;aa;pd,hd;tc,xc;cy;og;aa; kong;bg;bg;xg,bg;ip;jm;eu;pw;gg; jian;mo;mo;mo,om;ov;la;ao;uj;mo;	0
+图标工具	tu;kd;kd;kd;nh;wy;rw;lt;wd; biao;mu;mx;mu;wf;df;ef;sf;lx; gong;aa;aa;aa;pp;mm;ug;a,aa;aa; ju;qb;qb;ba,bq,qb;pf;bc;qh;hw;ab;	0
+塑料市场	su;nt;bt;to,tu;fg;tg;hg;ub;et; liao;md;mu;md;ls,lh;fj;pj;ou;mu; shi;wj;wj;wj;iy;yb;zr;ym;wj; chang;tp;tp;ty;gu;gh;ge;fn;tp;	0
+外汇新闻	wai;xb;xb;xb;fh;ny;ly;qh;xb; hui;dk;dk;dk;kr;es;kn;ia;dk; xin;lj;lj;jq;bp;yl;it;us;lj; wen;me;me;em,me;ou;lj;aq;ub;me;	0
+外资来源	wai;xb;xb;xb;fh;ny;ly;qh;xb; zi;db;dr;bc;fm;io;wo;uq;dr; lai;am;an;am,wb;uf,ef,dl;dt;ah;go;an; yuan;dx;dx;dy;kf;ef;ky;id;dx;	0
+女性手机	nv;va;va;aa,vh;yy;vv;bn;vv;va; xing;xu;xu;xu;ng,na;pm;hl;nt;xu; shou;pf;pl;pa,ub;up;qq;us;rt;pv; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+学习性	xue;xz;xz;dz,zb;ha;fd;kh;ip;ez; xi;vd;vd;ga;dd;sm;zx;nu;vd; xing;xu;xu;xu;ng,na;pm;hl;nt;xu;	0
+寒露风	han;bd;bd;bd;ih;jy;ww;pf;gd; lu;yk;yk;yl;yr,yo;mr;ts;fk;yk; feng;jx;jx;ji;iy;hk;ob;mq;jx;	0
+尼龙管	ni;ub;ub;ub;qa;sp;cv;nx;ub; long;yp;ud;ad;sh,dh;ip;tl;dx;ab; guan;vl;vk;vg;nd;hr;rk;tp;vg;	0
+巡更机	xun;zv;zv;zi;rq,tq;yv;ou;vp;zv; geng;an;an;ad,ag;dy,dh;mk;fb;gj;an; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+建交国	jian;zy;zy;zy;rq,sq;nq;bu;vf;za; jiao;wf;wx;li,wf,df;iy;yk;ab;uq;wx; guo;ky;ky;ky;na,nh;wi;ri;l,lg;wy;	0
+心腹爪牙	xin;dd;dd;dd;nn;pp;hx;ny;dd; fu;ow;ow;of;lj;be;vh;et;ow; zhao;in;pn;pd;uh;ho;ya;rh;pn; ya;gp,ac;ap;ap;du;mh;ly;ah;ap;	0
+慢走丝	man;xy;xy;xm;nl;pe;hr;nj;xy; zou;tz;tr;tv;qq,ge;go;pz;fh;tr; si;sa;va;aa;ee,rd;vm;ii;xx;ss;	0
+收市报	shou;jw;vw;wj,jw;rj;vk;ih;nh;vw; shi;wj;wj;wj;iy;yb;zr;ym;wj; bao;fy;fy;fy;jl;qe;ur;rb;fy;	0
+机要处	ji;mj;mj;mj;wi;dn;eo;sm;lj; yao;xn;xn;xn;py;mv;vb;s,sv;xn; chu;wb;wb;wb;jh,uh;ho,hy,xy;hy;th;wb;	0
+条幅机	tiao;wm;wm;wm;jf;hd;he;ts;wx; fu;jt;jt;jf,jt;yw;lw;rq;mh;jt; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+汽车精品	qi;dq;dq;dq;ks;en;kv;ir;dq; che;au;al;aa;tt;kq;yc;lg;aa; jing;mo;mo;mq;ll;fb;pv;og;mo; pin;kk;kk;kk;oo;rr;dd;kk;kk;	0
+沈阳房产	shen;de;dv;dg,dy;kk,kr;eu;kp;ip;dv; yang;eo;eo;eo;bv;na;to;bj;eo; fang;hf;hf;hf;qf;hs,is;ml;yn;hf; chan;wi;lp,wi;dp,li,wp;bu,br,ir;yh;ix;u,ut;wi;	0
+消防船	xiao;do;do;dx;kl;eb;kv;ii;do; fang;ef;ef;ef;bf;ns;tl;by;ef; chuan;vk;vk;vk;to;hr;id;te;vk;	0
+涤纶纱	di;dm;dm;dt;kf;ed;ke;it;dx; lun;sl;sb;sl;ea;vp;ij;xw;sb; sha;su;su;su;eu;vh;it;xi;su;	0
+环境设备	huan;wb;wb;wb;ah,af;mf;nc;gg;wb; jing;te;te;tj;gk;gu;gp;fu;te; she;yu;yy;yu;cl;ie;sr;ym;yy; bei;wt;wt;wt;jw;hw;hq;tl;wt;	0
+环湖赛	huan;wb;wb;wb;ah,af;mf;nc;gg;wb; hu;do;do;dh;kl;eb;kv;id;do; sai;bb;br;bb;im;jo;wo;pf;gr;	0
+玻璃产品	bo;wp;wy;wp;al;me;nr;gh;wy; li;wn;wd;wl;ah,ap;mb;nv;gy;wl; chan;wi;lp,wi;dp,li,wp;bu,br,ir;yh;ix;u,ut;wi; pin;kk;kk;kk;oo;rr;dd;kk;kk;	0
+玻璃设备	bo;wp;wy;wp;al;me;nr;gh;wy; li;wn;wd;wl;ah,ap;mb;nv;gy;wl; she;yu;yy;yu;cl;ie;sr;ym;yy; bei;wt;wt;wt;jw;hw;hq;tl;wt;	0
+电子型	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; zi;la;va;aa,vh;aa;nd;hi;bb;va; xing;kt;kt;tx;ug;mg;fg;ga;kt;	0
+监狱检察	jian;lm;lm;mv;pd,pa;lt;pa;jt;am; yu;qq;qq;qq;bb,bh;kk;mm;qt;qq; jian;mq;ma;ma,mq;wd;dm;ef;sw;la; cha;bu;bx;bj;if;jf;wf;pw;gx;	0
+直罗镇战役	zhi;uq;uq;aa,uq;sd,su;jm;nf;fh;ua; luo;sx;sx;sx;af;wi;yl;lq;sx; zhen;jb;jb;jv;df;oc;zh;qf;jb; zhan;vg;lg;gv;pa,ph;yi;yp;hk;vg; yi;ru;iy;xu;hl;he;wr;tm;ry;	0
+礼品玩具	li;pv;pv;ug;hr;iu;fa;py;pv; pin;kk;kk;kk;oo;rr;dd;kk;kk; wan;wy;we;wy;ak;mu;np;gf;we; ju;qb;qb;ba,bq,qb;pf;bc;qh;hw;ab;	0
+礼赠品	li;pv;pv;ug;hr;iu;fa;py;pv; zeng;bo;ko;bc;mv;ba;oo;mu;bo; pin;kk;kk;kk;oo;rr;dd;kk;kk;	0
+职业服	zhi;ev;eb;ev;df;sc;qh;bk;eb; ye;la;la;aa;pd,hd;tc,xc;cy;og;aa; fu;oy;oy;oy;ll;be;vr;eb;oy;	0
+肤轻松	fu;of;of;of;le;bo;vh;ef;of; qing;ij;ig;ig;tp;km;yu;lc;ig; song;mg;ms;mg;wp;di;ek;sw;lv;	0
+舞蹈节	wu;pf;pl;rf,pa,xf;ep;oq;ev;rl;pa; dao;zj;zj;zj,zy;gs;rx;pp;kh;zj; jie;ce;ce;ce;zb;tl;lz;ab;ce;	0
+英文舞曲	ying;cy;cy;cy;zx,ze;tk;lm;am;cy; wen;wx;wx;wi,dd;jj;yk;vw;yy;wx; wu;pf;pl;rf,pa,xf;ep;oq;ev;rl;pa; qu;kc;la;aa,oa;pd,vp;tw,xw;yq;ma;aa;	0
+蒋氏家族	jiang;cc;cc;cj;zk;ti;lk;au;cc; shi;pv;pv;pg;uh,ur,rh;hp;bs;qa;pv; jia;bu;bu;bu;ih;jo;wj;pe;gn; zu;fu;fu;fu;fx;yk;lo;yt;fd;	0
+观赏鸽	guan;yj;ye;jy,yj;lk,lr;eu;re;cm;yj; shang;xb;xr;bk,dk,xy;hm;fo;so;ip;er; ge;rn;rn;nh;ec;om;jx;wg;rn;	0
+计算机领域	ji;yu;yu;yu;cs;ij;sn;yf;yu; suan;vc;vc;vc;np,nz;ht;rl;th;va; ji;mj;mj;mj;wi;dn;eo;sm;lj; ling;ry;rr;yl;em;oo;jw;wy;rr; yu;ta;ta;th;gd,gh,ga;gm;gf;fa;tg;	0
+语文版	yu;yk;yk;yw;co;ir;sd;yg;yk; wen;wx;wx;wi,dd;jj;yk;vw;yy;wx; ban;py;py;pf;ul;le,xe;ar;th;py;	0
+贫困帽子	pin;fb;br;bf;fm;co;ho;wv;br; kun;km;km;km;nw;wd,xd;re;ls;wl; mao;jo;jo;jm;ys;lu;rq;mh;jm; zi;la;va;aa,vh;aa;nd;hi;bb;va;	0
+轻生女	qing;ij;ig;ig;tp;km;yu;lc;ig; sheng;pf;pf;na;eg;hm;ls;tg;pa; nv;va;va;aa,vh;yy;vv;bn;vv;va;	0
+防务展	fang;ef;ef;ef;bf;ns;tl;by;ef; wu;wl;wl;wl;ju;hs;hs;tl;wl; zhan;uy;un;uy;qh;sv;ct;na;uh;	0
+预聚物	yu;yy;sr;yy;pm;no;iw;cb;vr; ju;eu;en;ed,ey,qd,yq;dh;so;qk;bc;en; wu;nw;nw;nw;bi,bu;hh;qe;tr;nw;	0
+领导品牌	ling;ry;rr;yl;em;oo;jw;wy;rr; dao;sc;sc;cs,sc;tk;ri;vk;nf;vc; pin;kk;kk;kk;oo;rr;dd;kk;kk; pai;pu;pu;pb;us;lj;an;th;pu;	0
+高档礼品	gao;wk;wk;wk;io;yr;gg;ym;wk; dang;me;me;md;ws;dm;eb;si;ld; li;pv;pv;ug;hr;iu;fa;py;pv; pin;kk;kk;kk;oo;rr;dd;kk;kk;	0
+鸽子花	ge;rn;rn;nh;ec;om;jx;wg;rn; zi;la;va;aa,vh;aa;nd;hi;bb;va; hua;cb;cb;ch;za;tp;lv;aw;cb;	0
+龙血玄黄	long;yp;ud;ad;sh,dh;ip;tl;dx;ab; xue;pm;pm;pa,pm;ud,ua;ht;ta;tl;pm; xuan;wy;wy;wy;ip;yi;zi;yx;ws; huang;cb;cb;ad,cb;zf;tc;nh;am;cb;	0
+龙血凤髓	long;yp;ud;ad;sh,dh;ip;tl;dx;ab; xue;pm;pm;pa,pm;ud,ua;ht;ta;tl;pm; feng;jy;jy;jy;il;he;or;mc;jy; sui;go;gz;gs,gz;cq;bb;fu;me;go;	0
+血风肉雨	xue;pm;pm;pa,pm;ud,ua;ht;ta;tl;pm; feng;jx;jx;ji;iy;hk;ob;mq;jx; rou;nr;nr;ad,kr;oe;oo;mj;mw;nr; yu;ad;ad;ad;yy;my;tv;fg;ad;	0
+天同星	tian;ad;ad;ad;ue;mk;fm;gd;ad; tong;kk;kk;kk;oo;br;md;m,mg;ak; xing;ou;ou;ou;vg,va;am;ol;jt;ou;	0
+大福晋	da;ar;un;ad;xx;kk;md;dd;an; fu;pt;pt;uf,ut;hw;iw;fq;py;pt; jin;yo;yo;oy,yo;dv;ma;fo;go;yo;	0
+热力管网	re;fh;fh;hv;jn;qf;uc;rv;fe; li;vp;vp;gp;uu;ks;sl;lt;vp; guan;vl;vk;vg;nd;hr;rk;tp;vg; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+供暖管网	gong;rg;rb;rg;xf;oc;jh;wa;rb; nuan;oy;oy;oy;vl;ae;or;je;oy; guan;vl;vk;vg;nd;hr;rk;tp;vg; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+蜂窝移动通信网	feng;if;if;if;fa;lj;ca;jt;if; wo;bn;bn;xn,xg,bn,bg;ie;jb;ej;pw;gn; yi;hx;hx;hd;uf;hn;xl;tq;hx; dong;yl;el;ly,yl;uu;ms;bs;fc;el; tong;zy;zy;zy;pq;yb;ku;ce;zy; xin;rk;rk;ry;xo,xc;or;js;wy;rk; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+初效过滤网	chu;pd;pd;yd;hu,hi;lh;tp;pu;pd; xiao;ww;ww;wj;ij;yk;ah;uq;ww; guo;zc;zc;zc;kq;yi;ku;fp;zc; lv;dx;dx;dl;kn;ep,xp;kh;ih;dx; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+边坡防护网	bian;zl;zl;zl;uq;ys;su;lp;zl; po;tp;ty;tp;gl;ge;gr;fh;ty; fang;ef;ef;ef;bf;ns;tl;by;ef; hu;fh;fh;fh;jq;qs;um;ry;fh; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+千兆位以太网	qian;pu;pu;pa;ss;hj;lq;tf;pu; zhao;ed;ed;ed,dd;uh,kh,kf,uf,ff;lo;pw;iq;ed; wei;rl;rl;rl;xb;ot;ji;wu;rl; yi;lr;vr;rd,ry;re;vo;vj;c,ny;vr; tai;dd;dd;dd;xh;ki;mi;dy;dd; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+智能微网	zhi;uo;uo;ov;ev;oa;oo;td;uo; neng;sb;sb;sb;pa;ip;kv;ce;vb; wei;rj;iw;xw;hj;hk;wh;tm;rw; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+智能微电网	zhi;uo;uo;ov;ev;oa;oo;td;uo; neng;sb;sb;sb;pa;ip;kv;ce;vb; wei;rj;iw;xw;hj;hk;wh;tm;rw; dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+二次滤网	er;aa;aa;aa;uu;mm;me;fg;aa; ci;dq;dr;dq;fe;io,mo;we;uq;dr; lv;dx;dx;dl;kn;ep,xp;kh;ih;dx; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+二次管网	er;aa;aa;aa;uu;mm;me;fg;aa; ci;dq;dr;dq;fe;io,mo;we;uq;dr; guan;vl;vk;vg;nd;hr;rk;tp;vg; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+消防管网	xiao;do;do;dx;kl;eb;kv;ii;do; fang;ef;ef;ef;bf;ns;tl;by;ef; guan;vl;vk;vg;nd;hr;rk;tp;vg; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+综合管网	zong;su;sx;sz;ef;vf;if;xp;sx; he;rk;rk;rk;eo;or;jd;wg;rk; guan;vl;vk;vg;nd;hr;rk;tp;vg; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+输水管网	shu;id;id;iy;ti;kn;yp;lw;id; shui;ln;ln;ad,uv;oo;ee;ks;ii;vn; guan;vl;vk;vg;nd;hr;rk;tp;vg; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+雨污管网	yu;ad;ad;ad;yy;my;tv;fg;ad; wu;dk;dk;dk;kr;es;ka;if;dk; guan;vl;vk;vg;nd;hr;rk;tp;vg; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+集中供热管网	ji;rm;rm;mv,vm;xw;od;ue;wy;rl; zhong;kl;ll;aa,ka;op;ll;dg;k,kh;aa; gong;rg;rb;rg;xf;oc;jh;wa;rb; re;fh;fh;hv;jn;qf;uc;rv;fe; guan;vl;vk;vg;nd;hr;rk;tp;vg; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+市政供水管网	shi;wj;wj;wj;iy;yb;zr;ym;wj; zheng;vw;vw;wv;dj;mk;fh;gh;vw; gong;rg;rb;rg;xf;oc;jh;wa;rb; shui;ln;ln;ad,uv;oo;ee;ks;ii;vn; guan;vl;vk;vg;nd;hr;rk;tp;vg; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+老旧管网	lao;lb;lb;bl,lb;ga;jp;ql;ft;ub; jiu;lo;lo;ao;pv;la;go;hj;ao; guan;vl;vk;vg;nd;hr;rk;tp;vg; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+截污管网	jie;gv;uf;gv,ug,vg;sa,ha,sh,gh;jg;nu;fa;ag; wu;dk;dk;dk;kr;es;ka;if;dk; guan;vl;vk;vg;nd;hr;rk;tp;vg; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+庭院管网	ting;gw;gz;gt;rq;ig;xu;yt;gr; yuan;ey;ee;ew;bk;nu;tp;bp;ee; guan;vl;vk;vg;nd;hr;rk;tp;vg; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+区域路网	qu;kx;kx;ki;dr;sk;nb;aq;kx; yu;ta;ta;th;gd,gh,ga;gm;gf;fa;tg; lu;zk;zk;zg;go;rr;ps;kh;zk; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+支路网	zhi;uy;uy;uy;sl;je;ci;fc;uy; lu;zk;zk;zg;go;rr;ps;kh;zk; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+主干路网	zhu;wt;dw;dw;ig,ha;yg;in;y,yg;wt; gan;au;au;aa;ss;mj;eg;fg;au; lu;zk;zk;zg;go;rr;ps;kh;zk; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+主管网	zhu;wt;dw;dw;ig,ha;yg;in;y,yg;wt; guan;vl;vk;vg;nd;hr;rk;tp;vg; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+干线路网	gan;au;au;aa;ss;mj;eg;fg;au; xian;sj;sj;sj;ea;vj;ip;xg;sg; lu;zk;zk;zg;go;rr;ps;kh;zk; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+全路网	quan;rw;rw;rw;ea;og;jn;wg;rw; lu;zk;zk;zg;go;rr;ps;kh;zk; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+农村路网	nong;by;dn;by,ny;ih;hv;wt;pe;dh; cun;mc;mc;mc;wk;di;ek;sf;lc; lu;zk;zk;zg;go;rr;ps;kh;zk; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+周边路网	zhou;kk;kk;kj,kk;oo,uo;br;md;mf;pk; bian;zl;zl;zl;uq;ys;su;lp;zl; lu;zk;zk;zg;go;rr;ps;kh;zk; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+城区路网	cheng;ti;ti;ti;gh;gs;ga;fd;tg; qu;kx;kx;ki;dr;sk;nb;aq;kx; lu;zk;zk;zg;go;rr;ps;kh;zk; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+片区路网	pian;pv;pv;pa,pv;ii,ur;ll,ln;ap;th;pv; qu;kx;kx;ki;dr;sk;nb;aq;kx; lu;zk;zk;zg;go;rr;ps;kh;zk; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+骨干路网	gu;go;lo;go,ob,og;cc;bb;fg;me;ao; gan;au;au;aa;ss;mj;eg;fg;au; lu;zk;zk;zg;go;rr;ps;kh;zk; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+骨架路网	gu;go;lo;go,ob,og;cc;bb;fg;me;ao; jia;lm;lm;mj;uw;kd;se;lk;ll; lu;zk;zk;zg;go;rr;ps;kh;zk; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+城际铁路网	cheng;ti;ti;ti;gh;gs;ga;fd;tg; ji;eu;ex;eu;bf;nf;tf;bf;ex; tie;jf;ju;ju;de;oo;zh;qr;ju; lu;zk;zk;zg;go;rr;ps;kh;zk; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+快速铁路网	kuai;xg;xg;xd,xg;nx,ne;pk;hj;nn;xn; su;zu;zu;zu;dq;yl;xu;gk;zu; tie;jf;ju;ju;de;oo;zh;qr;ju; lu;zk;zk;zg;go;rr;ps;kh;zk; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+体育围网	ti;rb;rb;rb;xd;om;jf;ws;rb; yu;wo;wo;os,wo;il;yb;bv;yc;wo; wei;kw;kw;kw;np;ws;rg;lf;ww; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+球场围网	qiu;wq;wq;wq;ah;me;ni;gf;wq; chang;tp;tp;ty;gu;gh;ge;fn;tp; wei;kw;kw;kw;np;ws;rg;lf;ww; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+篮球场围网	lan;vm;vm;vj;nd,na;ht;ra;tj;vm; qiu;wq;wq;wq;ah;me;ni;gf;wq; chang;tp;tp;ty;gu;gh;ge;fn;tp; wei;kw;kw;kw;np;ws;rg;lf;ww; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+足球场围网	zu;kz;kr;kv;gg;ro;pu;kh;kr; qiu;wq;wq;wq;ah;me;ni;gf;wq; chang;tp;tp;ty;gu;gh;ge;fn;tp; wei;kw;kw;kw;np;ws;rg;lf;ww; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+网球场围网	wang;kx;kx;ki;oy;bk;mb;mq;ax; qiu;wq;wq;wq;ah;me;ni;gf;wq; chang;tp;tp;ty;gu;gh;ge;fn;tp; wei;kw;kw;kw;np;ws;rg;lf;ww; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+羽毛球场围网	yu;xx;xx;xx;dd;sm;zv;nn;xx; mao;pv;pv;pg;ur,ua;hu;vm;tf;pv; qiu;wq;wq;wq;ah;me;ni;gf;wq; chang;tp;tp;ty;gu;gh;ge;fn;tp; wei;kw;kw;kw;np;ws;rg;lf;ww; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+排球场围网	pai;ff;ff;ff;ju,jp;qy;ur;rd;ff; qiu;wq;wq;wq;ah;me;ni;gf;wq; chang;tp;tp;ty;gu;gh;ge;fn;tp; wei;kw;kw;kw;np;ws;rg;lf;ww; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+运动场围网	yun;zy;zs;zy;uq;yi;bu;fc;zv; dong;yl;el;ly,yl;uu;ms;bs;fc;el; chang;tp;tp;ty;gu;gh;ge;fn;tp; wei;kw;kw;kw;np;ws;rg;lf;ww; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+钢丝绳网	gang;jx;jx;jg;dy;ok;zb;qm;jx; si;sa;va;aa;ee,rd;vm;ii;xx;ss; sheng;sd;sd;sd,sm;er,ee;vu;id;xk;sd; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+不锈钢丝网	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; xiu;jn;jn;jx;du;os;zv;qt;jn; gang;jx;jx;jg;dy;ok;zb;qm;jx; si;sa;va;aa;ee,rd;vm;ii;xx;ss; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+不锈钢筛网	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; xiu;jn;jn;jx;du;os;zv;qt;jn; gang;jx;jx;jg;dy;ok;zb;qm;jx; shai;vj;vj;vu;ny;hb;rr;tj;vj; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+不锈钢绳网	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; xiu;jn;jn;jx;du;os;zv;qt;jn; gang;jx;jx;jg;dy;ok;zb;qm;jx; sheng;sd;sd;sd,sm;er,ee;vu;id;xk;sd; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+金属筛网	jin;rb;ra;ra,pa;ed,ef;cc;zj;qq;ra; shu;uy;uy;uy;qh;sb;cv;nt;uy; shai;vj;vj;vu;ny;hb;rr;tj;vj; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+锰钢筛网	meng;jm;jm;jm;dd,da;ot;za;qb;jm; gang;jx;jx;jg;dy;ok;zb;qm;jx; shai;vj;vj;vu;ny;hb;rr;tj;vj; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+镀锌钢丝网	du;jy;jy;jd;dl;oe;zr;qy;jy; xin;jx;ju;jx;ds;oj;zn;qu;ju; gang;jx;jx;jg;dy;ok;zb;qm;jx; si;sa;va;aa;ee,rd;vm;ii;xx;ss; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+焊接钢丝网	han;hg;hg;hh;ts;fj;ce;oj;hg; jie;fn;fn;fq;jy;qv;ub;ru;fn; gang;jx;jx;jg;dy;ok;zb;qm;jx; si;sa;va;aa;ee,rd;vm;ii;xx;ss; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+外墙钢丝网	wai;xb;xb;xb;fh;ny;ly;qh;xb; qiang;tk;tk;th;go,gd;gw;gd;ff;tk; gang;jx;jx;jg;dy;ok;zb;qm;jx; si;sa;va;aa;ee,rd;vm;ii;xx;ss; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+防裂钢丝网	fang;ef;ef;ef;bf;ns;tl;by;ef; lie;dy;dy;yl;fk;mv;gt;gq;dh; gang;jx;jx;jg;dy;ok;zb;qm;jx; si;sa;va;aa;ee,rd;vm;ii;xx;ss; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+振动筛网	zhen;fi;fn;fi;jh;qv;uf;rd;fh; dong;yl;el;ly,yl;uu;ms;bs;fc;el; shai;vj;vj;vu;ny;hb;rr;tj;vj; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+振动筛筛网	zhen;fi;fn;fi;jh;qv;uf;rd;fh; dong;yl;el;ly,yl;uu;ms;bs;fc;el; shai;vj;vj;vu;ny;hb;rr;tj;vj; shai;vj;vj;vu;ny;hb;rr;tj;vj; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+气液过滤网	qi;pv;pv;py,ry;ss;on,xn;vq;rn;pv; ye;dw;dn;dy;kh;ek;kv;iy;dy; guo;zc;zc;zc;kq;yi;ku;fp;zc; lv;dx;dx;dl;kn;ep,xp;kh;ih;dx; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+汽液过滤网	qi;dq;dq;dq;ks;en;kv;ir;dq; ye;dw;dn;dy;kh;ek;kv;iy;dy; guo;zc;zc;zc;kq;yi;ku;fp;zc; lv;dx;dx;dl;kn;ep,xp;kh;ih;dx; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+血液滤网	xue;pm;pm;pa,pm;ud,ua;ht;ta;tl;pm; ye;dw;dn;dy;kh;ek;kv;iy;dy; lv;dx;dx;dl;kn;ep,xp;kh;ih;dx; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+矿筛网	kuang;ug;ug;ug;tr;mi;mx;dy;ug; shai;vj;vj;vu;ny;hb;rr;tj;vj; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+柔性防护网	rou;mm;sm;mm;pw;nd;ie;cb;vl; xing;xu;xu;xu;ng,na;pm;hl;nt;xu; fang;ef;ef;ef;bf;ns;tl;by;ef; hu;fh;fh;fh;jq;qs;um;ry;fh; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+主动防护网	zhu;wt;dw;dw;ig,ha;yg;in;y,yg;wt; dong;yl;el;ly,yl;uu;ms;bs;fc;el; fang;ef;ef;ef;bf;ns;tl;by;ef; hu;fh;fh;fh;jq;qs;um;ry;fh; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+被动防护网	bei;pp;py;yp;hl;le;tr;pu;py; dong;yl;el;ly,yl;uu;ms;bs;fc;el; fang;ef;ef;ef;bf;ns;tl;by;ef; hu;fh;fh;fh;jq;qs;um;ry;fh; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+主动边坡防护网	zhu;wt;dw;dw;ig,ha;yg;in;y,yg;wt; dong;yl;el;ly,yl;uu;ms;bs;fc;el; bian;zl;zl;zl;uq;ys;su;lp;zl; po;tp;ty;tp;gl;ge;gr;fh;ty; fang;ef;ef;ef;bf;ns;tl;by;ef; hu;fh;fh;fh;jq;qs;um;ry;fh; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+被动边坡防护网	bei;pp;py;yp;hl;le;tr;pu;py; dong;yl;el;ly,yl;uu;ms;bs;fc;el; bian;zl;zl;zl;uq;ys;su;lp;zl; po;tp;ty;tp;gl;ge;gr;fh;ty; fang;ef;ef;ef;bf;ns;tl;by;ef; hu;fh;fh;fh;jq;qs;um;ry;fh; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+菱形边坡防护网	ling;cw;cw;cl,cw;zj;te;lh;af;cw; xing;kp;kp;pk;uu;mh;fe;ga;kp; bian;zl;zl;zl;uq;ys;su;lp;zl; po;tp;ty;tp;gl;ge;gr;fh;ty; fang;ef;ef;ef;bf;ns;tl;by;ef; hu;fh;fh;fh;jq;qs;um;ry;fh; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+爬架防护网	pa;vb;vb;vb;ut;hu;ym;rh;vb; jia;lm;lm;mj;uw;kd;se;lk;ll; fang;ef;ef;ef;bf;ns;tl;by;ef; hu;fh;fh;fh;jq;qs;um;ry;fh; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+电梯物联网	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; ti;md;mp;md;wu;dh;et;su;ld; wu;nw;nw;nw;bi,bu;hh;qe;tr;nw; lian;et;et;eg;dx;sk;qm;bu;ed; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+消防物联网	xiao;do;do;dx;kl;eb;kv;ii;do; fang;ef;ef;ef;bf;ns;tl;by;ef; wu;nw;nw;nw;bi,bu;hh;qe;tr;nw; lian;et;et;eg;dx;sk;qm;bu;ed; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+智慧消防物联网	zhi;uo;uo;ov;ev;oa;oo;td;uo; hui;fx;fx;xh,fx;an;qp;ah;dh;fx; xiao;do;do;dx;kl;eb;kv;ii;do; fang;ef;ef;ef;bf;ns;tl;by;ef; wu;nw;nw;nw;bi,bu;hh;qe;tr;nw; lian;et;et;eg;dx;sk;qm;bu;ed; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+配电物联网	pei;yj;yj;yj;pt;mu;yv;sg;yj; dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; wu;nw;nw;nw;bi,bu;hh;qe;tr;nw; lian;et;et;eg;dx;sk;qm;bu;ed; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+天基物联网	tian;ad;ad;ad;ue;mk;fm;gd;ad; ji;ct;qt;tq,qt;vg;tg;zg;ad;qt; wu;nw;nw;nw;bi,bu;hh;qe;tr;nw; lian;et;et;eg;dx;sk;qm;bu;ed; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+供应链物联网	gong;rg;rb;rg;xf;oc;jh;wa;rb; ying;ga;ga;ga;rd;im;xf;yi;ga; lian;ji;jz;jl;dq;oq;zu;ql;ji; wu;nw;nw;nw;bi,bu;hh;qe;tr;nw; lian;et;et;eg;dx;sk;qm;bu;ed; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+党建网	dang;xx;xe;xx,dx,ek;hk;fu;sp;ip;ee; jian;zy;zy;zy;rq,sq;nq;bu;vf;za; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+红网	hong;sg;sg;sg;ep;vm;iu;xa;sg; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+鲁网	lu;yo;ao;yo;qv;na;wo;qg;eo; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+水母网	shui;ln;ln;ad,uv;oo;ee;ks;ii;vn; mu;md;vd;ad,vd;rh;wi;km;xg;vd; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+北京日报网	bei;lb;lb;ap,bj;la;lp;av;ux;ab; jing;wx;wx;wx;if;yf;gy;yi;wx; ri;ka;ka;aa,or,ri;vv;aa;or;jj;wa; bao;fy;fy;fy;jl;qe;ur;rb;fy; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+工博会	gong;aa;aa;aa;pp;mm;ug;a,aa;aa; bo;uc;uc;uc,uf;sk;ji;nk;fg;uc; hui;ry;rs;ry;ep;oi;jb;wf;rv;	0
+陶博会	tao;ef;ef;ef,et;bp;nu;ta;bq;ef; bo;uc;uc;uc,uf;sk;ji;nk;fg;uc; hui;ry;rs;ry;ep;oi;jb;wf;rv;	0
+体博会	ti;rb;rb;rb;xd;om;jf;ws;rb; bo;uc;uc;uc,uf;sk;ji;nk;fg;uc; hui;ry;rs;ry;ep;oi;jb;wf;rv;	0
 曲彤	qu;kc;la;aa,oa;pd,vp;tw,xw;yq;ma;aa; tong;dp;dp;pd;ou,uu;bh;me;my;dp;	0
 刘明远	liu;wd;wd;dw,wd;ji;yn;vp;yj;wd; ming;oo;oo;oo;vl;ab;ov;je;oo; yuan;zy;ze;zy;uq;yu;mu;fq;ze;	0
 王义为	wang;at;at;aa;aa;mg;nw;gg;at; yi;dx;dx;di,id;hy,yh;ik,xk;ib;yq;dx; wei;ld;dd;dd;hh,uu;ii;ii;o,yl;dd;	0
