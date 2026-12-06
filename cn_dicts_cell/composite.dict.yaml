@@ -622678,3 +622678,54 @@ sort: by_weight
 水下安装	shui;ln;ln;ad,uv;oo;ee;ks;ii;vn; xia;ab;ab;ab,ad;dh;my;fy;gh;ab; an;bn;bn;bn;iy;jv;wb;pv;gn; zhuang;ly;dy;yv;lk;lv;at;uf;dh;	0
 王家老	wang;at;at;aa;aa;mg;nw;gg;at; jia;bu;bu;bu;ih;jo;wj;pe;gn; lao;lb;lb;bl,lb;ga;jp;ql;ft;ub;	0
 秋冬少	qiu;hh;hh;hh;ut;hf;xc;to;hh; dong;wd;wd;wd;jh;hy;hw;tu;wd; shao;xp;xp;xp;pu;fh;yt;it;ap;	0
+
+# 2026-12-06 新增：腾讯词库分词校验词（短语 46 词）
+上拉低	shang;ba;la;aa,ba;pd,pu;ym;yf;h,hh;aa; la;fl;fl;fl;jb;qt;ui;ru;fl; di;ru;rd;rd;xh;om,oi;ji;wq;rd;	0
+上拉宽	shang;ba;la;aa,ba;pd,pu;ym;yf;h,hh;aa; la;fl;fl;fl;jb;qt;ui;ru;fl; kuan;bj;be;bj,jb;ik,ir;ju,xu;we;pa;gj;	0
+不大点	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; da;ar;un;ad;xx;kk;md;dd;an; dian;vh;lh;hv;pn;yf,xf;yc;hk;ve;	0
+不少圈	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; shao;xp;xp;xp;pu;fh;yt;it;ap; quan;kv;kv;kj;nt;wu;rz;lu;wv;	0
+不言谢	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; yan;wk;wk;da,dk,wk;cc,io;yr;sy;yy;wk; xie;yc;yc;yu;ck;ii;sk;yt;yc;	0
+两人会	liang;ar;ad;ad;de;mb;ml;gm;ad; ren;pn;pn;pd;ee;oo;jr;w,ww;pn; hui;ry;rs;ry;ep;oi;jb;wf;rv;	0
+两人用	liang;ar;ad;ad;de;mb;ml;gm;ad; ren;pn;pn;pd;ee;oo;jr;w,ww;pn; yong;kf,ol;kl;kf;lp;bq;ty;et;pa;	0
+两人过	liang;ar;ad;ad;de;mb;ml;gm;ad; ren;pn;pn;pd;ee;oo;jr;w,ww;pn; guo;zc;zc;zc;kq;yi;ku;fp;zc;	0
+个人所有	ge;rl;rl;ra,pa;ep;ol,xl;jg;wh;ra; ren;pn;pn;pd;ee;oo;jr;w,ww;pn; suo;hj;pj;hj,jh;up;hl;mt;rn;pj; you;uo;uo;ou,uo;sl,dl;kb;nv;e,de;ao;	0
+中一骑	zhong;kl;ll;aa,ka;op;ll;dg;k,kh;aa; yi;aa;aa;aa;dd;mm;fi;g,gg;aa; qi;mk;mk;mq;zj,zo;nr;nz;cd;mk;	0
+交流学习	jiao;wf;wx;li,wf,df;iy;yk;ab;uq;wx; liu;di;dv;di;kr;eu;ko;iy;dv; xue;xz;xz;dz,zb;ha;fd;kh;ip;ez; xi;vd;vd;ga;dd;sm;zx;nu;vd;	0
+你会取	ni;rx;rx;re;xf;of;jy;wq;rx; hui;ry;rs;ry;ep;oi;jb;wf;rv; qu;ey;ey;ey,ye;dl;se;qr;bc;ey;	0
+便大获	bian;rg;rg;rg;xy;ok;jb;wg;rg; da;ar;un;ad;xx;kk;md;dd;an; huo;cq;cq;cq;zb,zh;tk;lm;aq;cq;	0
+修真之	xiu;rp;rp;rp;xu;oh;je;wh;rp; zhen;ub;ub;uj;sf;jc;nh;fh;ub; zhi;dn;dn;dd;hh;io;ri;pp;dn;	0
+准备会	zhun;dv;df;dv;fa;ig;wu;uw;da; bei;wt;wt;wt;jw;hw;hq;tl;wt; hui;ry;rs;ry;ep;oi;jb;wf;rv;	0
+利用业务	li;hd;hd;hd,dh;ui;hn;xp;tj;hd; yong;kf,ol;kl;kf;lp;bq;ty;et;pa; ye;la;la;aa;pd,hd;tc,xc;cy;og;aa; wu;wl;wl;wl;ju;hs;hs;tl;wl;	0
+利用人体	li;hd;hd;hd,dh;ui;hn;xp;tj;hd; yong;kf,ol;kl;kf;lp;bq;ty;et;pa; ren;pn;pn;pd;ee;oo;jr;w,ww;pn; ti;rb;rb;rb;xd;om;jf;ws;rb;	0
+利用设备	li;hd;hd;hd,dh;ui;hn;xp;tj;hd; yong;kf,ol;kl;kf;lp;bq;ty;et;pa; she;yu;yy;yu;cl;ie;sr;ym;yy; bei;wt;wt;wt;jw;hw;hq;tl;wt;	0
+利用软件	li;hd;hd;hd,dh;ui;hn;xp;tj;hd; yong;kf,ol;kl;kf;lp;bq;ty;et;pa; ruan;iq;ir;iq;te;ko;ye;lq;ir; jian;rn;rn;rn;xb;oq;jq;wr;rn;	0
+各大房	ge;wk;wk;wk;jo;hr;sg;tk;wk; da;ar;un;ad;xx;kk;md;dd;an; fang;hf;hf;hf;qf;hs,is;ml;yn;hf;	0
+商有量	shang;wk;wk;wk,lk,dk;io;yr;id;um;wk; you;uo;uo;ou,uo;sl,dl;kb;nv;e,de;ao; liang;ol;ol;ol;vg;ag;od;jg;dl;	0
+多人点	duo;xx;xx;xx;ff;ni;ll;qq;xx; ren;pn;pn;pd;ee;oo;jr;w,ww;pn; dian;vh;lh;hv;pn;yf,xf;yc;hk;ve;	0
+大吐槽	da;ar;un;ad;xx;kk;md;dd;an; tu;kt;kt;kt;og;rg;dg;kf;kt; cao;mo;mo;mc;wv;da;eo;sg;lo;	0
+太多太多	tai;dd;dd;dd;xh;ki;mi;dy;dd; duo;xx;xx;xx;ff;ni;ll;qq;xx; tai;dd;dd;dd;xh;ki;mi;dy;dd; duo;xx;xx;xx;ff;ni;ll;qq;xx;	0
+安装简单	an;bn;bn;bn;iy;jv;wb;pv;gn; zhuang;ly;dy;yv;lk;lv;at;uf;dh; jian;vo;vo;vj;nv;ha;ro;tu;vo; dan;bu;bl;ba,bd;fs;cj;hn;uj;ea;	0
+定义新	ding;bz;br;bp;ie;jo;wt;pg;gr; yi;dx;dx;di,id;hy,yh;ik,xk;ib;yq;dx; xin;lj;lj;jq;bp;yl;it;us;lj;	0
+拜仁官	bai;uf;uf;pa,ua,uf;ua;hj;ua;rd;pf; ren;re;re;re;xu;om;jm;wf;re; guan;bl;bk;bg,bk;id;jr;wk;pn;ga;	0
+持续保持	chi;fc;fc;fs;jk;qi;uk;rf;fc; xu;sd;sd;sm;ex;vk;im;xf;sd; bao;rm;rm;rd;xw;od;je;wk;rl; chi;fc;fc;fs;jk;qi;uk;rf;fc;	0
+排量车	pai;ff;ff;ff;ju,jp;qy;ur;rd;ff; liang;ol;ol;ol;vg;ag;od;jg;dl; che;au;al;aa;tt;kq;yc;lg;aa;	0
+方便管理	fang;wv;dw;dg,wd,dp,dw;ff;ys;lf;yy;wp; bian;rg;rg;rg;xy;ok;jb;wg;rg; guan;vl;vk;vg;nd;hr;rk;tp;vg; li;wl;wl;wl;ag;mg;nd;gj;wl;	0
+方向不同	fang;wv;dw;dg,wd,dp,dw;ff;ys;lf;yy;wp; xiang;pk;pk;pk;uo;hr;td;tm;pk; bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; tong;kk;kk;kk;oo;br;md;m,mg;ak;	0
+更高时	geng;an;an;ad,ag;dy,dh;mk;fb;gj;an; gao;wk;wk;wk;io;yr;gg;ym;wk; shi;oc;oc;oc;vk;ai;ok;jf;oc;	0
+根据上述	gen;mg;mg;mg;wh;dv;ei;sv;lh; ju;fg;fk;fj;jo;qr;uc;rn;fk; shang;ba;la;aa,ba;pd,pu;ym;yf;h,hh;aa; shu;zu;zu;zu;wq;yd,yc;eu;sy;zu;	0
+检查一下	jian;mq;ma;ma,mq;wd;dm;ef;sw;la; cha;md;ma;md;wd;dm;ef;sj;ld; yi;aa;aa;aa;dd;mm;fi;g,gg;aa; xia;ab;ab;ab,ad;dh;my;fy;gh;ab;	0
+死里整	si;db;db;db;ff;mp;gv;gq;db; li;tt;la;aa,tt;vg;wg;dl;jf;aa; zheng;uv;uv;vi,vw;dr;dm;xs;gk;uv;	0
+看日升	kan;uo;uo;ou,uo;us;hu;uq;rh;pm; ri;ka;ka;aa,or,ri;vv;aa;or;jj;wa; sheng;pc;pc;pc;uz,up;ht;tl;ta;pa;	0
+真爱才	zhen;ub;ub;uj;sf;jc;nh;fh;ub; ai;vy;py;vy;hl;be;yr;ep;py; cai;up;ap;ap;su,du;dh;nt;ft;ap;	0
+网红中	wang;kx;kx;ki;oy;bk;mb;mq;ax; hong;sg;sg;sg;ep;vm;iu;xa;sg; zhong;kl;ll;aa,ka;op;ll;dg;k,kh;aa;	0
+老不尊	lao;lb;lb;bl,lb;ga;jp;ql;ft;ub; bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; zun;bc;bc;cq,qc;fk;ti;hk;us;ec;	0
+自左至	zi;po;po;pa,po;ss;hu;oi;th;pm; zuo;ug;ug;gu,ug;sp,dp;km;nu;da;ag; zhi;gt;at;tv,vt;dg;mg;yi;gc;at;	0
+装逼会	zhuang;ly;dy;yv;lk;lv;at;uf;dh; bi;zt;zt;zf,zt;dq;yw;fu;gk;zt; hui;ry;rs;ry;ep;oi;jb;wf;rv;	0
+过多后	guo;zc;zc;zc;kq;yi;ku;fp;zc; duo;xx;xx;xx;ff;ni;ll;qq;xx; hou;ik;pk;pk;uo;hr;xd;rg;pk;	0
+那个游戏	na;ve;ve;el;rb;sl;at;vf;ve; ge;rl;rl;ra,pa;ep;ol,xl;jg;wh;ra; you;dz;dz;dz;ka;ed;kh;iy;dz; xi;yg;yg;yg;la,lh;ei;rp;ca;yg;	0
+那太难	na;ve;ve;el;rb;sl;at;vf;ve; tai;dd;dd;dd;xh;ki;mi;dy;dd; nan;yv;yf;yv;la;eg;ru;cw;ya;	0
+馆之宝	guan;ul;uk;ug;gd;nr;qk;qn;ug; zhi;dn;dn;dd;hh;io;ri;pp;dn; bao;by;by;by;ia,ih;ji;wi;pg;gy;	0
+西边雨	xi;ak,wk;aa;aa;pp;mw;vx;sg;aa; bian;zl;zl;zl;uq;ys;su;lp;zl; yu;ad;ad;ad;yy;my;tv;fg;ad;	0
+
+# 2026-12-06 新增：知乎热榜缺词动作搭配（1 词）
+唠个闲嗑	lao;kl;kl;kl;ou;rs;ds;ka;kl; ge;rl;rl;ra,pa;ep;ol,xl;jg;wh;ra; xian;mm;mm;mm;ow;ld;ae;us;ml; ke;km;km;kh,km;od,oa;rt;da;kf;km;	0
