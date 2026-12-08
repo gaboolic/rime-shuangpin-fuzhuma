@@ -151876,6 +151876,9 @@ use_preset_vocabulary: false
 黑色马铃薯皮	hei;lh;lh;ad,ha;nn;wf;ph;lf;ae; se;db;db;db;gt;nu;xm;qc;eb; ma;va;va;aa,vh;zz;nm;nm;cn;va; ling;js;js;jl;dh,dp;oi;zk;qw;jv; shu;co;co;cu;zv;ta;lo;al;co; pi;py;vy;ad,ay,vd,vy,ya;rl;de;rp;hc;vy;	0
 黑色马铃薯皮方块	hei;lh;lh;ad,ha;nn;wf;ph;lf;ae; se;db;db;db;gt;nu;xm;qc;eb; ma;va;va;aa,vh;zz;nm;nm;cn;va; ling;js;js;jl;dh,dp;oi;zk;qw;jv; shu;co;co;cu;zv;ta;lo;al;co; pi;py;vy;ad,ay,vd,vy,ya;rl;de;rp;hc;vy; fang;wv;dw;dg,wd,dp,dw;ff;ys;lf;yy;wp; kuai;tg;tg;td,tg;ge,gx;gk;gj;fn;tn;	0
 龙息攻击	long;yp;ud;ad;sh,dh;ip;tl;dx;ab; xi;zx;zx;xz,zx;sn;hp;oh;th;zx; gong;gw;gw;gw,wg;pj;mk;uh;at;gw; ji;fk;ak;aa,eu,fk;up;qu;um;fm;aa;	0
+
+# 2026-12-08 新增：知乎热榜缺词游戏角色名（1 词）
+云果	yun;ag,es;es;es,se;up;mi;by;fc;ev; guo;tm;ln;ad,tm;vw;wd;qe;js;an;	0
 龙渊	long;yp;ud;ad;sh,dh;ip;tl;dx;ab; yuan;dl;dl;da,dm;kp;el;kp;it;da;	27
 黑铁头盔	hei;lh;lh;ad,ha;nn;wf;ph;lf;ae; tie;jf;ju;ju;de;oo;zh;qr;ju; tou;dd;dd;dd;hx;yk,xk;wm;ud;dd; kui;um;um;mh;sd,sa,da;kt;na;do;hm;	0
 神圣印记	shen;pu;pu;uu;hp;il;fg;py;pu; sheng;yt;yt;ty,yt;lg;eg;rg;cf;yt; yin;pe;pe;ey,pe;ub;hl;bz;qg;pe; ji;yj;yj;yj;ct;iu;sv;yn;yj;	0
