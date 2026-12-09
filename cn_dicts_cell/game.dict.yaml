@@ -151879,6 +151879,95 @@ use_preset_vocabulary: false
 
 # 2026-12-08 新增：知乎热榜缺词游戏角色名（1 词）
 云果	yun;ag,es;es;es,se;up;mi;by;fc;ev; guo;tm;ln;ad,tm;vw;wd;qe;js;an;	0
+
+# 2026-12-08 新增：高热度游戏名（87 词）
+燕云十六声	yan;ch;nh,ah;ch,hb;vn;tf;lc;au;ce; yun;ag,es;es;es,se;up;mi;by;fc;ev; shi;al;al;aa;ss;jj;ns;fg;aa; liu;wb;wb;wb,dd,db;if;yc;al;uy;wb; sheng;tu;up;um;gp;gh;gc;fn;up;	0
+明日方舟终末地	ming;oo;oo;oo;vl;ab;ov;je;oo; ri;ka;ka;aa,or,ri;vv;aa;or;jj;wa; fang;wv;dw;dg,wd,dp,dw;ff;ys;lf;yy;wp; zhou;pd;pd;pd;tt;hi;io;te;pd; zhong;sd;sd;sd;eh;vy;iw;xt;sd; mo;am;an;ad,am;ee;dj;fe;gs;an; di;ty;ty;ty;gr,ga;gd;ge;f,fb;ty;	0
+三角洲行动	san;ae;ae;aa;uu;mm;ts;dg;ae; jiao;dy;dy;dy;gp;ng,nq;xt;qe;ey; zhou;dv;dv,dl;dv;kp;el;ko;iy;dv; xing;rd;ii;xd,xi;hj,hp;hn;px;tf;rd; dong;yl;el;ly,yl;uu;ms;bs;fc;el;	0
+漫威争锋	man;dy;dy;dm;kl;ee;kr;ij;dy; wei;wn;xn,ad,wn;gn,ng,wn;rh;iv;nb;dg;ng; zheng;dy;dl;dy;gp;nd;xb;qv;ev; feng;jf;jf;jf;da;oj;za;qt;jf;	0
+无限暖暖	wu;ay;ay;ag,ay,ee;uk,ur;mu;du;fq;av; xian;eg;eg;eg;bh;nv;ti;bv;eh; nuan;oy;oy;oy;vl;ae;or;je;oy; nuan;oy;oy;oy;vl;ae;or;je;oy;	0
+金铲铲之战	jin;rb;ra;ra,pa;ed,ef;cc;zj;qq;ra; chan;ji;ji;ji;du,dr;oh;zx;qu;ji; chan;ji;ji;ji;du,dr;oh;zx;qu;ji; zhi;dn;dn;dd;hh;io;ri;pp;dn; zhan;vg;lg;gv;pa,ph;yi;yp;hk;vg;	0
+逆水寒手游	ni;zn;zp;zn;fq;yu;hu;ub;zp; shui;ln;ln;ad,uv;oo;ee;ks;ii;vn; han;bd;bd;bd;ih;jy;ww;pf;gd; shou;pf;pl;pa,ub;up;qq;us;rt;pv; you;dz;dz;dz;ka;ed;kh;iy;dz;	0
+新月同行	xin;lj;lj;jq;bp;yl;it;us;lj; yue;ke;ka;oy,pa,yt;ll;bb;vy;ee;pe; tong;kk;kk;kk;oo;br;md;m,mg;ak; xing;rd;ii;xd,xi;hj,hp;hn;px;tf;rd;	0
+七日世界	qi;av;av;ag;aa;ju;rq;ag;av; ri;ka;ka;aa,or,ri;vv;aa;or;jj;wa; shi;cv;av;ca,cv,aa;vr;pt;la;an;av; jie;tj;tl;tj;wp;wl;qp;lw;tj;	0
+心动小镇	xin;dd;dd;dd;nn;pp;hx;ny;dd; dong;yl;el;ly,yl;uu;ms;bs;fc;el; xiao;lb;ld;ad;pf;nc;yx;ih;vd; zhen;jb;jb;jv;df;oc;zh;qf;jb;	0
+解限机	jie;dn;dn;jn;gb;nq;xq;qe;en; xian;eg;eg;eg;bh;nv;ti;bv;eh; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+明末渊虚之羽	ming;oo;oo;oo;vl;ab;ov;je;oo; mo;am;an;ad,am;ee;dj;fe;gs;an; yuan;dl;dl;da,dm;kp;el;kp;it;da; xu;hy;hy;hy;pd;yc;zc;ha;ay; zhi;dn;dn;dd;hh;io;ri;pp;dn; yu;xx;xx;xx;dd;sm;zv;nn;xx;	0
+黑神话钟馗	hei;lh;lh;ad,ha;nn;wf;ph;lf;ae; shen;pu;pu;uu;hp;il;fg;py;pu; hua;yu;yk;yu;co;ir;sa;yt;yk; zhong;jv;jv;jv;dp;ol;zg;qk;jv; kui;jz;jz;ju;us;ku;ko;vu;jm;	0
+归唐	gui;le;le;ax,dx;ps;lm;pb;jv;aa; tang;gk;gk;gk;ro;ir;xd;yv;gk;	0
+异环	yi;sc;sc;cs,sc;tp,tz;rt,st;vl;na;va; huan;wb;wb;wb;ah,af;mf;nc;gg;wb;	0
+虚环	xu;hy;hy;hy;pd;yc;zc;ha;ay; huan;wb;wb;wb;ah,af;mf;nc;gg;wb;	0
+洛克王国世界	luo;dk;dk;dg;ko;er;ks;it;dk; ke;ux,ge;ue;eg,ux;sk;ju;cp;dq;ue; wang;at;at;aa;aa;mg;nw;gg;at; guo;ky;ky;ky;na,nh;wi;ri;l,lg;wy; shi;cv;av;ca,cv,aa;vr;pt;la;an;av; jie;tj;tl;tj;wp;wl;qp;lw;tj;	0
+无限机兵	wu;ay;ay;ag,ay,ee;uk,ur;mu;du;fq;av; xian;eg;eg;eg;bh;nv;ti;bv;eh; ji;mj;mj;mj;wi;dn;eo;sm;lj; bing;qb;qb;qb;uf;oc;th;rg;qb;	0
+苏丹的游戏	su;cb;cb;cb;zf;tc;lh;al;cb; dan;kd;pa;pd;ua,ud,uz,od,oz;by;mz;my;pa; de;bu;bu,ib;bu;sh;hi,xx;ui;r,rq;bu; you;dz;dz;dz;ka;ed;kh;iy;dz; xi;yg;yg;yg;la,lh;ei;rp;ca;yg;	0
+昭和米国物语	zhao;ok;ok;ov;vo;ar;od;jv;ok; he;hk;hk;hk;uo;hr;xd;t,tk;hk; mi;bm;dm;dd;ll;fd;pm;oy;dl; guo;ky;ky;ky;na,nh;wi;ri;l,lg;wy; wu;nw;nw;nw;bi,bu;hh;qe;tr;nw; yu;yk;yk;yw;co;ir;sd;yg;yk;	0
+百面千相	bai;ab;ab;ab;ds;ma;fu;dj;ab; mian;ao;aa;aa;dd,du;ml;bm;dm;aa; qian;pu;pu;pa;ss;hj;lq;tf;pu; xiang;mo;mo;mo;ws;du;eq;sh;lm;	0
+王者荣耀世界	wang;at;at;aa;aa;mg;nw;gg;at; zhe;lo;lo;lo,ol;gv;ja;qo;ft;uo; rong;cm;cm;cm,mb;zw;td,xd;le;ap;cl; yao;gv;xf;gd,gv;ha;fg;mu;iq;ea; shi;cv;av;ca,cv,aa;vr;pt;la;an;av; jie;tj;tl;tj;wp;wl;qp;lw;tj;	0
+王者荣耀国际服	wang;at;at;aa;aa;mg;nw;gg;at; zhe;lo;lo;lo,ol;gv;ja;qo;ft;uo; rong;cm;cm;cm,mb;zw;td,xd;le;ap;cl; yao;gv;xf;gd,gv;ha;fg;mu;iq;ea; guo;ky;ky;ky;na,nh;wi;ri;l,lg;wy; ji;eu;ex;eu;bf;nf;tf;bf;ex; fu;oy;oy;oy;ll;be;vr;eb;oy;	0
+无尽冬日	wu;ay;ay;ag,ay,ee;uk,ur;mu;du;fq;av; jin;id;id;id;qh;sy;cw;ny;id; dong;wd;wd;wd;jh;hy;hw;tu;wd; ri;ka;ka;aa,or,ri;vv;aa;or;jj;wa;	0
+大侠立志传	da;ar;un;ad;xx;kk;md;dd;an; xia;rj;rj;rj;xx;ot;jh;wg;rj; li;wb;wa;da;bb;yt;il;uu;wa; zhi;tx;ux;ux,xu;gn;gp;gh;fn;ux; chuan;rv;rv;rv;xh;oi;ji;wf;rv;	0
+逸剑风云决	yi;zt;zd;zt;gq;yi;wu;qk;zt; jian;qd,rd;rd;da,dq;ei;on;jp;wg;rd; feng;jx;jx;ji;iy;hk;ob;mq;jx; yun;ag,es;es;es,se;up;mi;by;fc;ev; jue;dg;dg;dd,dg;fx,fe;ik;wj;un;dn;	0
+剑与远征启程	jian;qd,rd;rd;da,dq;ei;on;jp;wg;rd; yu;va;aa;aa;dd;ym;ff;gn;aa; yuan;zy;ze;zy;uq;yu;mu;fq;ze; zheng;rv;iv;xv;hr;hm;ws;tg;rv; qi;hk;hk;hk,kh;qo;hr,ir,xr;md;yn;hk; cheng;hw;hw;hi;ua;hg;xn;tk;hw;	0
+无尽的拉格朗日	wu;ay;ay;ag,ay,ee;uk,ur;mu;du;fq;av; jin;id;id;id;qh;sy;cw;ny;id; de;bu;bu,ib;bu;sh;hi,xx;ui;r,rq;bu; la;fl;fl;fl;jb;qt;ui;ru;fl; ge;mk;mk;mg;wo;dr;es;st;lk; lang;lo;do;ol;hl;ib;iv;yv;do; ri;ka;ka;aa,or,ri;vv;aa;or;jj;wa;	0
+世界弹射物语	shi;cv;av;ca,cv,aa;vr;pt;la;an;av; jie;tj;tl;tj;wp;wl;qp;lw;tj; tan;gu;gl;gd;rs;nj;bn;xu;gd; she;uc;uc;cu,uc;uk;hi;zk;tm;uc; wu;nw;nw;nw;bi,bu;hh;qe;tr;nw; yu;yk;yk;yw;co;ir;sd;yg;yk;	0
+第七史诗	di;vd;vp;vp;nu;hh;rt;tx;vp; qi;av;av;ag;aa;ju;rq;ag;av; shi;kn;ln;ad,ki;oy,oh;lk;db;kq;an; shi;yc;yc;ys;ck;ii;sk;yf;yc;	0
+战双	zhan;vg;lg;gv;pa,ph;yi;yp;hk;vg; shuang;yy;yy;yy;ll;ee,xe;rr;cc;yy;	0
+公主连结	gong;bs;bs;sb,bs;fp;ci;hk;wc;bv; zhu;wt;dw;dw;ig,ha;yg;in;y,yg;wt; lian;zi;zi;zi;tq;yq;yu;lp;zi; jie;sk;sk;sj;eo;vr;id;xf;sk;	0
+东方归言录	dong;ax;ad;ad,qx;df,af;kd;ry;ai;ad; fang;wv;dw;dg,wd,dp,dw;ff;ys;lf;yy;wp; gui;le;le;ax,dx;ps;lm;pb;jv;aa; yan;wk;wk;da,dk,wk;cc,io;yr;sy;yy;wk; lu;eu;eu;au,ua,vu;so,sf;ne;bk;vi;vu;	0
+模拟城市我是市长	mo;md;md;mm;wx;dk;em;sa;ld; ni;fr;fr;fy;je;qo;uj;rn;fr; cheng;ti;ti;ti;gh;gs;ga;fd;tg; shi;wj;wj;wj;iy;yb;zr;ym;wj; wo;ga;pd;pd,pp;ah,ud,ha,ua,uh;hi,zz;tp;q,tr;pg; shi;oz;or;op,ov;ve;ao;ot;j,jg;or; shi;wj;wj;wj;iy;yb;zr;ym;wj; zhang;pn;pn;pd;uh;po;pc;ta;pn;	0
+双点校园	shuang;yy;yy;yy;ll;ee,xe;rr;cc;yy; dian;vh;lh;hv;pn;yf,xf;yc;hk;ve; xiao;mf;mx;mj;wy;dk;eb;su;lx; yuan;ky;ke;ky;nk;wu;rp;lf;we;	0
+圣兽之王	sheng;yt;yt;ty,yt;lg;eg;rg;cf;yt; shou;bk;bk;ka,bk;fo;cr;hd;ul;ek; zhi;dn;dn;dd;hh;io;ri;pp;dn; wang;at;at;aa;aa;mg;nw;gg;at;	0
+真三国无双起源	zhen;ub;ub;uj;sf;jc;nh;fh;ub; san;ae;ae;aa;uu;mm;ts;dg;ae; guo;ky;ky;ky;na,nh;wi;ri;l,lg;wy; wu;ay;ay;ag,ay,ee;uk,ur;mu;du;fq;av; shuang;yy;yy;yy;ll;ee,xe;rr;cc;yy; qi;tj;tj;zj;qt,gt;gu;pv;fh;tj; yuan;dx;dx;dy;kf;ef;ky;id;dx;	0
+全面战争战锤	quan;rw;rw;rw;ea;og;jn;wg;rw; mian;ao;aa;aa;dd,du;ml;bm;dm;aa; zhan;vg;lg;gv;pa,ph;yi;yp;hk;vg; zheng;dy;dl;dy;gp;nd;xb;qv;ev; zhan;vg;lg;gv;pa,ph;yi;yp;hk;vg; chui;jt;ji;ji;dg;om;zg;qt;ji;	0
+战锤全面战争	zhan;vg;lg;gv;pa,ph;yi;yp;hk;vg; chui;jt;ji;ji;dg;om;zg;qt;ji; quan;rw;rw;rw;ea;og;jn;wg;rw; mian;ao;aa;aa;dd,du;ml;bm;dm;aa; zhan;vg;lg;gv;pa,ph;yi;yp;hk;vg; zheng;dy;dl;dy;gp;nd;xb;qv;ev;	0
+马力欧赛车	ma;va;va;aa,vh;zz;nm;nm;cn;va; li;vp;vp;gp;uu;ks;sl;lt;vp; ou;qq;kr;qq;de;so;ne;aq;kr; sai;bb;br;bb;im;jo;wo;pf;gr; che;au;al;aa;tt;kq;yc;lg;aa;	0
+超级马力欧奥德赛	chao;tk;tk;zv;go,qo;gr;pd;fh;tk; ji;sj;sj;sj;eh;ve;ic;xe;sj; ma;va;va;aa,vh;zz;nm;nm;cn;va; li;vp;vp;gp;uu;ks;sl;lt;vp; ou;qq;kr;qq;de;so;ne;aq;kr; ao;pd;pd;dm,pd;ux;hk,xk;tm;tm;pd; de;rx;ix;xx;hn;hp;wh;tf;rx; sai;bb;br;bb;im;jo;wo;pf;gr;	0
+超级马力欧兄弟惊奇	chao;tk;tk;zv;go,qo;gr;pd;fh;tk; ji;sj;sj;sj;eh;ve;ic;xe;sj; ma;va;va;aa,vh;zz;nm;nm;cn;va; li;vp;vp;gp;uu;ks;sl;lt;vp; ou;qq;kr;qq;de;so;ne;aq;kr; xiong;ke;ke;ke;ok;ru;dp;kq;ke; di;bd;bp;bp;fu;ch;ht;ux;ep; jing;xx;xx;xj;nf;pf;hy;ny;xx; qi;dk;dk;dk;xj,xo;kr;mz;ds;dk;	0
+纸片马力欧	zhi;su;su;su;er,eh;vp;ib;xq;su; pian;pv;pv;pa,pv;ii,ur;ll,ln;ap;th;pv; ma;va;va;aa,vh;zz;nm;nm;cn;va; li;vp;vp;gp;uu;ks;sl;lt;vp; ou;qq;kr;qq;de;so;ne;aq;kr;	0
+路易吉鬼屋	lu;zk;zk;zg;go;rr;ps;kh;zk; yi;ow;ow;ow;vi,vu;ah;oe;jq;ow; ji;tk;uk;ku,uk;go;gr;gd;fk;uk; gui;ps;ps;pd,ps;ss,up;hi;ag;rq;pv; wu;ut;ut;uv;qg;sg;cy;ng;ut;	0
+星之卡比探索发现	xing;ou;ou;ou;vg,va;am;ol;jt;ou; zhi;dn;dn;dd;hh;io;ri;pp;dn; ka;ub;ub;bx,ub;ph;yy;yy;hh;ub; bi;bb;bb;bb;aa;pp;vv;xx;bb; tan;fm;fm;fm,fu;jw;qd;ue;rp;fl; suo;ux;ux;sb,us;sf;jf;ni;fp;ux; fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy; xian;wj;we;wj;ak,ar;mu;ne;gm;wj;	0
+银河战士生存恐惧	yin;jg;jg;jg;dh;ov;zi;qv;jh; he;dk;dk;dk;kj,ko;er;kz;is;dk; zhan;vg;lg;gv;pa,ph;yi;yp;hk;vg; shi;ua;ua;aa;gg;jm;gs;fg;ua; sheng;pf;pf;na;eg;hm;ls;tg;pa; cun;uz;uz;uz,za;sa,da;kd;nh;dh;az; kong;gx;gx;xg;pn;mp,xp;uh;am;gx; ju;xb;xb;xj;nf;pc;hh;nh;xb;	0
+宝可梦朱紫	bao;by;by;by;ia,ih;ji;wi;pg;gy; ke;dk;dk;dk;jj,jo;mr;zk;sk;av; meng;mx;mx;mx,xl;wf;di;el;ss;lx; zhu;pw;pw,nn;pw;ee;hd;ta;ri;pw; zi;vx;vx;sc;rf;yf;si;hx;vx;	0
+宝可梦传说阿尔宙斯	bao;by;by;by;ia,ih;ji;wi;pg;gy; ke;dk;dk;dk;jj,jo;mr;zk;sk;av; meng;mx;mx;mx,xl;wf;di;el;ss;lx; chuan;rv;rv;rv;xh;oi;ji;wf;rv; shuo;yx;ye;yd;ck;iu;sp;yu;ye; a;ek;ek;ek;bj,bo;nr;tz;bs;ek; er;dx;dx;dx,xd;gf;nf;xy;qi;ex; zhou;by;by;by;ip;jw;wd;pm;gy; si;cj;qj;jq,qj;vp;tl;zt;ad;qj;	0
+双影奇境	shuang;yy;yy;yy;ll;ee,xe;rr;cc;yy; ying;op;op;pj;vu;ah;oe;jy;op; qi;dk;dk;dk;xj,xo;kr;mz;ds;dk; jing;te;te;tj;gk;gu;gp;fu;te;	0
+深岩银河	shen;dm;dm;dm;kw;ed;ke;ip;dl; yan;uu;eu;uu;pt;ur;vm;md;sk; yin;jg;jg;jg;dh;ov;zi;qv;jh; he;dk;dk;dk;kj,ko;er;kz;is;dk;	0
+怪物猎人荒野	guai;xt;xt;xu;ng;pg;hg;nc;xt; wu;nw;nw;nw;bi,bu;hh;qe;tr;nw; lie;qo;qo;qx;bv;ka;mo;qt;qo; ren;pn;pn;pd;ee;oo;jr;w,ww;pn; huang;ci;cv;ci;zr;tu;lo;ay;cv; ye;ly;ll;ly,yl;vp;wn;di;jf;ly;	0
+艾尔登法环黄金树幽影	ai;cx;cx;ci;zy;tk,xk;lb;aq;cx; er;dx;dx;dx,xd;gf;nf;xy;qi;ex; deng;bb;va;dd;rd;nt;hz;wg;vd; fa;dq;ds;dq;kp;ei;kk;if;dv; huan;wb;wb;wb;ah,af;mf;nc;gg;wb; huang;cb;cb;ad,cb;zf;tc;nh;am;cb; jin;rb;ra;ra,pa;ed,ef;cc;zj;qq;ra; shu;mc;mc;md;wk;di;ek;sc;lc; you;uy;ey;uy;pp;ui;vi;xx;ss; ying;op;op;pj;vu;ah;oe;jy;op;	0
+艾尔登法环黑夜君临	ai;cx;cx;ci;zy;tk,xk;lb;aq;cx; er;dx;dx;dx,xd;gf;nf;xy;qi;ex; deng;bb;va;dd;rd;nt;hz;wg;vd; fa;dq;ds;dq;kp;ei;kk;if;dv; huan;wb;wb;wb;ah,af;mf;nc;gg;wb; hei;lh;lh;ad,ha;nn;wf;ph;lf;ae; ye;ww;wn;wd,ww;ih;yk;zv;yw;wn; jun;yk;yk;ky;ro,so;sr;bd;vt;yk; lin;lk;la;ao,do;pd;la;po;jt;aa;	0
+只狼影逝二度	zhi;kb;kb;kb;of;rc;dh;kw;kb; lang;ql;ql;ql;bh;kv;mi;qt;qh; ying;op;op;pj;vu;ah;oe;jy;op; shi;zj;zj;zv;jq;yl;uu;rr;zj; er;aa;aa;aa;uu;mm;me;fg;aa; du;gy;gy;gy;rl;ie;xr;ya;gy;	0
+恶魔之魂重制版	e;yx;yx;xy;dn;mp;fh;go;yx; mo;gg;gg;gm,mg;ds,rs,rp,dp;ii;za;ys;gv; zhi;dn;dn;dd;hh;io;ri;pp;dn; hun;yg;eg;gy,yg;us,up;mi;ba;fc;ev; zhong;ql;pa;pa,ql;sg;hg;ld;tg;pa; zhi;nd;pd;dg,dv;bi;hn;qp;rm;pd; ban;py;py;pf;ul;le,xe;ar;th;py;	0
+卧龙苍天陨落	wo;ib;ib;bi,ib;dh;sy;qy;ah;kb; long;yp;ud;ad;sh,dh;ip;tl;dx;ab; cang;cv;cv;cc;zt;tu;lz;aw;cv; tian;ad;ad;ad;ue;mk;fm;gd;ad; yun;eb;er;ey;bm;no;to;bk;er; luo;ck;ck;cl;zo;tr;ls;ai;ck;	0
+匹诺曹的谎言	pi;ke;ke;ke;dr;sc;np;aq;ke; nuo;yk;yk;yr;co;ir;sd;ya;yk; cao;co;ao;oc,co;dv,zv;ta;fo;gm;ao; de;bu;bu,ib;bu;sh;hi,xx;ui;r,rq;bu; huang;yi;yv;yh;cr;iu;so;ya;yh; yan;wk;wk;da,dk,wk;cc,io;yr;sy;yy;wk;	0
+堕落之主	duo;et;et;td,ty;bg;ng,xg;tg;bd;et; luo;ck;ck;cl;zo;tr;ls;ai;ck; zhi;dn;dn;dd;hh;io;ri;pp;dn; zhu;wt;dw;dw;ig,ha;yg;in;y,yg;wt;	0
+地平线零之曙光	di;ty;ty;ty;gr,ga;gd;ge;f,fb;ty; ping;au;au;aa,gb;ds,sf;mj;eh;gu;au; xian;sj;sj;sj;ea;vj;ip;xg;sg; ling;ys;ys;yl;yp,yh;mi;tk;fw;yv; zhi;dn;dn;dd;hh;io;ri;pp;dn; shu;oo;oo;ou;vv;aa;oo;jl;oo; guang;xe;xw;ea,xw;hk;fu;mg;iq;ee;	0
+地平线西之绝境	di;ty;ty;ty;gr,ga;gd;ge;f,fb;ty; ping;au;au;aa,gb;ds,sf;mj;eh;gu;au; xian;sj;sj;sj;ea;vj;ip;xg;sg; xi;ak,wk;aa;aa;pp;mw;vx;sg;aa; zhi;dn;dn;dd;hh;io;ri;pp;dn; jue;sb;sb;ss;et;vu;im;xq;sb; jing;te;te;tj;gk;gu;gp;fu;te;	0
+刺客信条影	ci;ud;ad;dc;di;dn;ep;gm;ad; ke;bk;bk;bg;io;jr;ws;pt;gk; xin;rk;rk;ry;xo,xc;or;js;wy;rk; tiao;wm;wm;wm;jf;hd;he;ts;wx; ying;op;op;pj;vu;ah;oe;jy;op;	0
+刺客信条幻景	ci;ud;ad;dc;di;dn;ep;gm;ad; ke;bk;bk;bg;io;jr;ws;pt;gk; xin;rk;rk;ry;xo,xc;or;js;wy;rk; tiao;wm;wm;wm;jf;hd;he;ts;wx; huan;yv;yv;yg;rr;vs,xs;ia;xn;sv; jing;ox;ox;oj;vf;af;oy;jy;ox;	0
+蜘蛛侠迈尔斯	zhi;ik;ik;iv;fo;lr;cd;jt;ik; zhu;iw;iv;iv;fe;ld;ca;jr;iv; xia;rj;rj;rj;xx;ot;jh;wg;rj; mai;zw;zw;zw;dq;ys;fu;dn;zw; er;dx;dx;dx,xd;gf;nf;xy;qi;ex; si;cj;qj;jq,qj;vp;tl;zt;ad;qj;	0
+战神诸神黄昏	zhan;vg;lg;gv;pa,ph;yi;yp;hk;vg; shen;pu;pu;uu;hp;il;fg;py;pu; zhu;yo;yo;yv;cv;ia;so;yf;yo; shen;pu;pu;uu;hp;il;fg;py;pu; huang;cb;cb;ad,cb;zf;tc;nh;am;cb; hun;uo;uo;ou;uv;ha;bo;qa;uo;	0
+幽灵行动荒野	you;uy;ey;uy;pp;ui;vi;xx;ss; ling;eh;eh;hx,xh;st;sf;bc;vo;vh; xing;rd;ii;xd,xi;hj,hp;hn;px;tf;rd; dong;yl;el;ly,yl;uu;ms;bs;fc;el; huang;ci;cv;ci;zr;tu;lo;ay;cv; ye;ly;ll;ly,yl;vp;wn;di;jf;ly;	0
+波斯王子失落的王冠	bo;dp;dy;dp;kl;ee;kr;ih;dy; si;cj;qj;jq,qj;vp;tl;zt;ad;qj; wang;at;at;aa;aa;mg;nw;gg;at; zi;la;va;aa,vh;aa;nd;hi;bb;va; shi;pf;pf;pf;ee;ho;th;rw;pf; luo;ck;ck;cl;zo;tr;ls;ai;ck; de;bu;bu,ib;bu;sh;hi,xx;ui;r,rq;bu; wang;at;at;aa;aa;mg;nw;gg;at; guan;bc;bc;bc;ik;bi;wk;pf;gc;	0
+星球大战绝地幸存者	xing;ou;ou;ou;vg,va;am;ol;jt;ou; qiu;wq;wq;wq;ah;me;ni;gf;wq; da;ar;un;ad;xx;kk;md;dd;an; zhan;vg;lg;gv;pa,ph;yi;yp;hk;vg; jue;sb;sb;ss;et;vu;im;xq;sb; di;ty;ty;ty;gr,ga;gd;ge;f,fb;ty; xing;tg;tg;tu,ty;gs;gj;gg;fu;tu; cun;uz;uz;uz,za;sa,da;kd;nh;dh;az; zhe;lo;lo;lo,ol;gv;ja;qo;ft;uo;	0
+星球大战亡命之徒	xing;ou;ou;ou;vg,va;am;ol;jt;ou; qiu;wq;wq;wq;ah;me;ni;gf;wq; da;ar;un;ad;xx;kk;md;dd;an; zhan;vg;lg;gv;pa,ph;yi;yp;hk;vg; wang;wv;wv;da,dv;ir;yv;fw;yn;wv; ming;re;re;re;eb;ol;jz;wg;re; zhi;dn;dn;dd;hh;io;ri;pp;dn; tu;rz;ir;xz;hq,he;ho;wp;tf;rr;	0
+地铁离去	di;ty;ty;ty;gr,ga;gd;ge;f,fb;ty; tie;jf;ju;ju;de;oo;zh;qr;ju; li;wn;wd;ws,wl;ih,ip;yb;zv;yb;wd; qu;ts;ts;ts;gp;gi;gk;fc;tv;	0
+原子之心	yuan;ix;ix;ix;rf;mf;xy;dr;ix; zi;la;va;aa,vh;aa;nd;hi;bb;va; zhi;dn;dn;dd;hh;io;ri;pp;dn; xin;dd;dd;dd;nn;pp;hx;ny;dd;	0
+死亡空间重制版	si;db;db;db;ff;mp;gv;gq;db; wang;wv;wv;da,dv;ir;yv;fw;yn;wv; kong;bg;bg;xg,bg;ip;jm;eu;pw;gg; jian;mo;mo;mo,om;ov;la;ao;uj;mo; zhong;ql;pa;pa,ql;sg;hg;ld;tg;pa; zhi;nd;pd;dg,dv;bi;hn;qp;rm;pd; ban;py;py;pf;ul;le,xe;ar;th;py;	0
+木卫四协议	mu;ur;un,an;ad;ww;dd;em;ss;un; wei;ea;va,ea;ea,ga;bd,rd;sm;zf;bg;ea; si;ke;ke;aa,ke;nk;wc;ys;lh;we; xie;ub;ub;ub;sf;jc;nh;fl;ub; yi;yy;yy;yy;ch,cy;ik;sb;yy;yy;	0
+瘟疫传说安魂曲	wen;bm;bm;bm,bw;md,ma;kt;aa;uj;bm; yi;bu;by;bu;ml;ke;ar;um;by; chuan;rv;rv;rv;xh;oi;ji;wf;rv; shuo;yx;ye;yd;ck;iu;sp;yu;ye; an;bn;bn;bn;iy;jv;wb;pv;gn; hun;yg;eg;gy,yg;us,up;mi;ba;fc;ev; qu;kc;la;aa,oa;pd,vp;tw,xw;yq;ma;aa;	0
+霍格沃茨之遗	huo;yv;yf;yv;ya;mg;tu;fw;ya; ge;mk;mk;mg;wo;dr;es;st;lk; wo;dy;dy;dy;kx;ek;km;it;dy; ci;cq;cr;cc;ze;to;le;au;cr; zhi;dn;dn;dd;hh;io;ri;pp;dn; yi;zb;zr;zg;fq;yo,xo;cu;kh;zr;	0
+哈利波特魔法觉醒	ha;kk;kk;kh;oo;rr;dd;kw;kk; li;hd;hd;hd,dh;ui;hn;xp;tj;hd; bo;dp;dy;dp;kl;ee;kr;ih;dy; te;nc;nc;ns;bk;hi;qk;tr;nc; mo;gg;gg;gm,mg;ds,rs,rp,dp;ii;za;ys;gv; fa;dq;ds;dq;kp;ei;kk;if;dv; jue;xj;xe;dj,jb;hk,hr;fu;ke;ip;ej; xing;yu;yu;yx;pa,pg;mm;yl;sg;yu;	0
+了不起的修仙模拟器	liao;al;vl;aa,vu;rp;nn;rl;b,bn;vv; bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; qi;tj;tj;zj;qt,gt;gu;pv;fh;tj; de;bu;bu,ib;bu;sh;hi,xx;ui;r,rq;bu; xiu;rp;rp;rp;xu;oh;je;wh;rp; xian;ru;re;ru;xp;ou;jv;wm;rs; mo;md;md;mm;wx;dk;em;sa;ld; ni;fr;fr;fy;je;qo;uj;rn;fr; qi;kk;kk;kk,qk;oo;rr;dd;kk;kk;	0
+美洲卡车模拟	mei;yd;yd;dy,yd;fx;tk;gm;ug;ed; zhou;dv;dv,dl;dv;kp;el;ko;iy;dv; ka;ub;ub;bx,ub;ph;yy;yy;hh;ub; che;au;al;aa;tt;kq;yc;lg;aa; mo;md;md;mm;wx;dk;em;sa;ld; ni;fr;fr;fy;je;qo;uj;rn;fr;	0
+尘埃拉力赛	chen;xt;xt;tx,xt;pg;fg,xg;yg;if;at; ai;tu;tu;tu,ty;gx;gk;go;fc;td; la;fl;fl;fl;jb;qt;ui;ru;fl; li;vp;vp;gp;uu;ks;sl;lt;vp; sai;bb;br;bb;im;jo;wo;pf;gr;	0
+我的世界地下城	wo;ga;pd;pd,pp;ah,ud,ha,ua,uh;hi,zz;tp;q,tr;pg; de;bu;bu,ib;bu;sh;hi,xx;ui;r,rq;bu; shi;cv;av;ca,cv,aa;vr;pt;la;an;av; jie;tj;tl;tj;wp;wl;qp;lw;tj; di;ty;ty;ty;gr,ga;gd;ge;f,fb;ty; xia;ab;ab;ab,ad;dh;my;fy;gh;ab; cheng;ti;ti;ti;gh;gs;ga;fd;tg;	0
+重力眩晕	zhong;ql;pa;pa,ql;sg;hg;ld;tg;pa; li;vp;vp;gp;uu;ks;sl;lt;vp; xuan;ox;oy;ox;sp;bi;qi;hy;ms; yun;oi;oi;oj;vt;aq;oy;jp;oi;	0
+空洞骑士丝之歌	kong;bg;bg;xg,bg;ip;jm;eu;pw;gg; dong;dk;dk;dt;ko;er;kd;im;dk; qi;mk;mk;mq;zj,zo;nr;nz;cd;mk; shi;ua;ua;aa;gg;jm;gs;fg;ua; si;sa;va;aa;ee,rd;vm;ii;xx;ss; zhi;dn;dn;dd;hh;io;ri;pp;dn; ge;kq;dr;qg;je;mo;ze;sk;gr;	0
+失落之魂	shi;pf;pf;pf;ee;ho;th;rw;pf; luo;ck;ck;cl;zo;tr;ls;ai;ck; zhi;dn;dn;dd;hh;io;ri;pp;dn; hun;yg;eg;gy,yg;us,up;mi;ba;fc;ev;	0
+湮灭之潮	yan;dt;dt;dt,dy;kg;eg;kg;is;dt; mie;ah;ah;ah;dt;mf,xf;fc;go;ah; zhi;dn;dn;dd;hh;io;ri;pp;dn; chao;do;do;di;kl;eb;kv;if;do;	0
+无畏契约手游	wu;ay;ay;ag,ay,ee;uk,ur;mu;du;fq;av; wei;ty;tn;ty;wh;wv;qt;lg;th; qi;fd;fd;dd;ax;qk;am;dh;fd; yue;su;su;su;eh;vi;ii;xq;su; shou;pf;pl;pa,ub;up;qq;us;rt;pv; you;dz;dz;dz;ka;ed;kh;iy;dz;	0
+永劫无间手游	yong;du;dn;dd;hh;ie;ik;yn;dn; jie;ql;tl;lq;gu;gs,xs;gs;fc;tl; wu;ay;ay;ag,ay,ee;uk,ur;mu;du;fq;av; jian;mo;mo;mo,om;ov;la;ao;uj;mo; shou;pf;pl;pa,ub;up;qq;us;rt;pv; you;dz;dz;dz;ka;ed;kh;iy;dz;	0
+如鸢	ru;nk;nk;nk;yo;vr;bd;vk;nk; yuan;yn;yn;ny,yn;dc,ac;im;px;aq;gn;	0
+归龙潮	gui;le;le;ax,dx;ps;lm;pb;jv;aa; long;yp;ud;ad;sh,dh;ip;tl;dx;ab; chao;do;do;di;kl;eb;kv;if;do;	0
 龙渊	long;yp;ud;ad;sh,dh;ip;tl;dx;ab; yuan;dl;dl;da,dm;kp;el;kp;it;da;	27
 黑铁头盔	hei;lh;lh;ad,ha;nn;wf;ph;lf;ae; tie;jf;ju;ju;de;oo;zh;qr;ju; tou;dd;dd;dd;hx;yk,xk;wm;ud;dd; kui;um;um;mh;sd,sa,da;kt;na;do;hm;	0
 神圣印记	shen;pu;pu;uu;hp;il;fg;py;pu; sheng;yt;yt;ty,yt;lg;eg;rg;cf;yt; yin;pe;pe;ey,pe;ub;hl;bz;qg;pe; ji;yj;yj;yj;ct;iu;sv;yn;yj;	0
