@@ -1,0 +1,3 @@
+# 取自小鹤音形 Rime 版的随心码（`flypy_sys.txt` 的第 8468–8469 行）
+辨	bmld
+辫	bmls
