@@ -317,6 +317,7 @@ def build_dict_data():
         repo_file('program', 'flypydz.yaml'),
         repo_file('program', 'flypydz_g.yaml'),
         repo_file('program', '野鹤.txt'),
+        repo_file('program', '鹤形随心码.txt'),
     ])
     dict_data['zrm'] = get_zrm_aux_code_map([
         repo_file('program', 'moran.chars.dict.yaml'),
