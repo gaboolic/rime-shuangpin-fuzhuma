@@ -2042,7 +2042,7 @@ use_preset_vocabulary: false
 浑如此	hun;di;di;dj;kt;eq;ky;ip;di; ru;nk;nk;nk;yo;vr;bd;vk;nk; ci;vb;vb;vb;ra;yp;sv;hx;vb;	1
 浑似阿莲双枕畔	hun;di;di;dj;kt;eq;ky;ip;di; si;rr;rr;ry;xe;oo;jj;wn;rr; a;ek;ek;ek;bj,bo;nr;tz;bs;ek; lian;ci;cz;cl;zq;tq;lu;al;ci; shuang;yy;yy;yy;ll;ee,xe;rr;cc;yy; zhen;me;mv;mg,my;wk,wr;du;ep;sp;lv; pan;tb;tb;tb;wp,ws;wq;qu;lu;tb;	0
 浑未办	hun;di;di;dj;kt;eq;ky;ip;di; wei;am;an;ex,ad;ee;jd;aw;fi;an; ban;lb;ld;lb;uf;kc;sh;lw;ld;	0
-浑未辨	hun;di;di;dj;kt;eq;ky;ip;di; wei;am;an;ex,ad;ee;jd;aw;fi;an; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu;	0
+浑未辨	hun;di;di;dj;kt;eq;ky;ip;di; wei;am;an;ex,ad;ee;jd;aw;fi;an; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu;	0
 或记之以问一道士	huo;ga;ga;gk;ad,ha,ah,dh;im;pf;ak;ag; ji;yj;yj;yj;ct;iu;sv;yn;yj; zhi;dn;dn;dd;hh;io;ri;pp;dn; yi;lr;vr;rd,ry;re;vo;vj;c,ny;vr; wen;mk;mk;km,mk;oo;lr;ad;uk;mk; yi;aa;aa;aa;dd;mm;fi;g,gg;aa; dao;zz;zz;zu;fq;yu;hu;ut;zm; shi;ua;ua;aa;gg;jm;gs;fg;ua;	0
 髻边觑	ji;ek;ak;ij;do;sr;pd;de;ik; bian;zl;zl;zl;uq;ys;su;lp;zl; qu;hj;he;jx;pk,pr;yu;ze;ha;xj;	0
 荠菜花繁胡蝶乱	ji;cq;cl;cq;zp;tl;lq;ay;cq; cai;cc;cm;cc;zw;td;le;ae;cl; hua;cb;cb;ch;za;tp;lv;aw;cb; fan;px;px;sm;ef;of;ei;tx;mx; hu;go;uo;og;sl;jb;cv;de;uo; die;im;im;im,iy;fw;ld;ce;ja;il; luan;uv;qv;ug;sr;hu;aa;td;qv;	0
@@ -7032,7 +7032,7 @@ use_preset_vocabulary: false
 不保四体	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; bao;rm;rm;rd;xw;od;je;wk;rl; si;ke;ke;aa,ke;nk;wc;ys;lh;we; ti;rb;rb;rb;xd;om;jf;ws;rb;	0
 不必问君平	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; bi;xp;dd;dd,xp;nu;ph;ht;nt;dd; wen;mk;mk;km,mk;oo;lr;ad;uk;mk; jun;yk;yk;ky;ro,so;sr;bd;vt;yk; ping;au;au;aa,gb;ds,sf;mj;eh;gu;au;	0
 不辩牛马	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; bian;xy;lu;xx,yx;bc,bs;yj;nn;uy;lu; niu;pu;pl;pa;bb;hq;qn;rh;pa; ma;va;va;aa,vh;zz;nm;nm;cn;va;	0
-不辨仙源何处寻	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; xian;ru;re;ru;xp;ou;jv;wm;rs; yuan;dx;dx;dy;kf;ef;ky;id;dx; he;rk;rk;rk;xj,xo;or;jz;ws;rk; chu;wb;wb;wb;jh,uh;ho,hy,xy;hy;th;wb; xun;ec;ec;cx,xc;sk;si;bk;vf;vc;	0
+不辨仙源何处寻	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; xian;ru;re;ru;xp;ou;jv;wm;rs; yuan;dx;dx;dy;kf;ef;ky;id;dx; he;rk;rk;rk;xj,xo;or;jz;ws;rk; chu;wb;wb;wb;jh,uh;ho,hy,xy;hy;th;wb; xun;ec;ec;cx,xc;sk;si;bk;vf;vc;	0
 不薄今人爱古人	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; bo;cc;cc;cc,cp;zk;ti;lk;ai;cc; jin;rv;rv;ra,rv;er;on;ja;wy;rv; ren;pn;pn;pd;ee;oo;jr;w,ww;pn; ai;vy;py;vy;hl;be;yr;ep;py; gu;uk;uk;uk;so;jr;cg;dg;uk; ren;pn;pn;pd;ee;oo;jr;w,ww;pn;	1
 不薄今人爱古人	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; bao;cc;cc;cc,cp;zk;ti;lk;ai;cc; jin;rv;rv;ra,rv;er;on;ja;wy;rv; ren;pn;pn;pd;ee;oo;jr;w,ww;pn; ai;vy;py;vy;hl;be;yr;ep;py; gu;uk;uk;uk;so;jr;cg;dg;uk; ren;pn;pn;pd;ee;oo;jr;w,ww;pn;	1
 步步娇	bu;vu;vp;vx;ru;yh;ss;hi;vp; bu;vu;vp;vx;ru;yh;ss;hi;vp; jiao;nl;nl;nq;yp;vl;bp;vt;nq;	3
@@ -10383,7 +10383,7 @@ use_preset_vocabulary: false
 获罪于天	huo;cq;cq;cq;zb,zh;tk;lm;aq;cq; zui;sf;sf;sf;au;wy;yr;ld;sf; yu;au;al;aa;ss;md;fn;gf;av; tian;ad;ad;ad;ue;mk;fm;gd;ad;	5
 激昂丹墀下	ji;dw;dw;dj,dw;kj;ek;kh;ir;dw; ang;oe;oe;oe;vb;al;oz;jq;oe; dan;kd;pa;pd;ua,ud,uz,od,oz;by;mz;my;pa; chi;tn;tn;tx;gb;gq;gq;fn;tn; xia;ab;ab;ab,ad;dh;my;fy;gh;ab;	0
 基本传统	ji;ct;qt;tq,qt;vg;tg;zg;ad;qt; ben;ma;aa;aa,ma;wd;dm;ef;sg;aa; chuan;rv;rv;rv;xh;oi;ji;wf;rv; tong;sy;se;si;ek;vu;ip;xy;se;	0
-既辨	ji;gw;gv;gg,gw;sk,rk,sr,rr;au;id;vc;vv; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu;	1
+既辨	ji;gw;gv;gg,gw;sk,rk,sr,rr;au;id;vc;vv; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu;	1
 羁泊欲穷年	ji;sm;sm;sm;az;wm;yn;la;sm; bo;db;db;db;ks;ea;ku;ir;db; yu;gq;br;gq,qg;fe;co;he;ww;br; qiong;bl;bl;xl,bl;iu;js;es;pw;gl; nian;pf;pl;ra,pa;es;oq;ev;rh;pa;	1
 骥不称其力	ji;mg;mb;mg,mj;zf;nc;nh;cu;mb; bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; cheng;hx;hx;he;uf;hf;xy;tq;hx; qi;cb;qb;ba,ad,hb;vf;tc;zh;ad;ab; li;vp;vp;gp;uu;ks;sl;lt;vp;	0
 既不能令	ji;gw;gv;gg,gw;sk,rk,sr,rr;au;id;vc;vv; bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; neng;sb;sb;sb;pa;ip;kv;ce;vb; ling;rs;rs;rs;ep,eh;oi;jk;wy;rv;	0
@@ -11976,7 +11976,7 @@ use_preset_vocabulary: false
 刘崇龟	liu;wd;wd;dw,wd;ji;yn;vp;yj;wd; chong;uu;ex;uz;pf;uf;vf;mp;sx; gui;dd;dv;dd;gr;nu;wg;qj;ev;	0
 柳初新	liu;me;me;mm;wb;dl;eb;sq;le; chu;pd;pd;yd;hu,hi;lh;tp;pu;pd; xin;lj;lj;jq;bp;yl;it;us;lj;	0
 流传汉地曲转奇	liu;di;dv;di;kr;eu;ko;iy;dv; chuan;rv;rv;rv;xh;oi;ji;wf;rv; han;dy;dy;dy;kl;ee;kr;ic;dy; di;ty;ty;ty;gr,ga;gd;ge;f,fb;ty; qu;kc;la;aa,oa;pd,vp;tw,xw;yq;ma;aa; zhuan;iv;iv;iv;th;ki;yi;lf;iv; qi;dk;dk;dk;xj,xo;kr;mz;ds;dk;	0
-刘大辨	liu;wd;wd;dw,wd;ji;yn;vp;yj;wd; da;ar;un;ad;xx;kk;md;dd;an; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu;	0
+刘大辨	liu;wd;wd;dw,wd;ji;yn;vp;yj;wd; da;ar;un;ad;xx;kk;md;dd;an; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu;	0
 刘道昌	liu;wd;wd;dw,wd;ji;yn;vp;yj;wd; dao;zz;zz;zu;fq;yu;hu;ut;zm; chang;oo;oo;oo;vv;aa;oo;jj;oo;	0
 刘得仁	liu;wd;wd;dw,wd;ji;yn;vp;yj;wd; de;rc;ic;xc;hk;hi;wk;tj;rc; ren;re;re;re;xu;om;jm;wf;re;	0
 刘洞	liu;wd;wd;dw,wd;ji;yn;vp;yj;wd; dong;dk;dk;dt;ko;er;kd;im;dk;	0
@@ -18680,7 +18680,7 @@ use_preset_vocabulary: false
 有时遭孔穴	you;uo;uo;ou,uo;sl,dl;kb;nv;e,de;ao; shi;oc;oc;oc;vk;ai;ok;jf;oc; zao;zo;zo;zc;dq;ya;fu;gm;zo; kong;zv;zv;zg;ar;nu;ha;bn;zv; xue;bb;bb;bb;if;jc;ex;pw;gb;	0
 有室之用	you;uo;uo;ou,uo;sl,dl;kb;nv;e,de;ao; shi;bt;bt;bv;ig;jg;wy;pg;gt; zhi;dn;dn;dd;hh;io;ri;pp;dn; yong;kf,ol;kl;kf;lp;bq;ty;et;pa;	13
 右手举	you;uk;uk;ku,uk;so,do;kr;nd;dk;ak; shou;pf;pl;pa,ub;up;qq;us;rt;pv; ju;xf;xl;df,xf;hp;fq;ku;iw;ea;	7
-有手莫辫猛虎须	you;uo;uo;ou,uo;sl,dl;kb;nv;e,de;ao; shou;pf;pl;pa,ub;up;qq;us;rt;pv; mo;cd;cd;cd,ct;zx;tk;lm;aj;cd; bian;xs;lu;sx,xx;be,bs;yj;nn;ux;lu; meng;qm;qm;qm;bd,ba;kt;ma;qt;qm; hu;hj;hj;hj;pi;yn,yu;zh;ha;aj; xu;py;pr;py,yp;um;ho;ew;ed;pr;	0
+有手莫辫猛虎须	you;uo;uo;ou,uo;sl,dl;kb;nv;e,de;ao; shou;pf;pl;pa,ub;up;qq;us;rt;pv; mo;cd;cd;cd,ct;zx;tk;lm;aj;cd; bian;xs;lu,ls;sx,xx;be,bs;yj;nn;ux;lu; meng;qm;qm;qm;bd,ba;kt;ma;qt;qm; hu;hj;hj;hj;pi;yn,yu;zh;ha;aj; xu;py;pr;py,yp;um;ho;ew;ed;pr;	0
 幽树晚多花	you;uy;ey;uy;pp;ui;vi;xx;ss; shu;mc;mc;md;wk;di;ek;sc;lc; wan;oe;ov;om;vr,vk;au;op;jq;om; duo;xx;xx;xx;ff;ni;ll;qq;xx; hua;cb;cb;ch;za;tp;lv;aw;cb;	0
 有水一池	you;uo;uo;ou,uo;sl,dl;kb;nv;e,de;ao; shui;ln;ln;ad,uv;oo;ee;ks;ii;vn; yi;aa;aa;aa;dd;mm;fi;g,gg;aa; chi;dy;dy;dy;kr;ed;ke;ib;dy;	0
 由水之就下	you;ol,lt;la;aa,ao;vp;lw;dy;mh;aa; shui;ln;ln;ad,uv;oo;ee;ks;ii;vn; zhi;dn;dn;dd;hh;io;ri;pp;dn; jiu;wy;wy;yj;ih;yu;go;yi;wy; xia;ab;ab;ab,ad;dh;my;fy;gh;ab;	0
@@ -20491,7 +20491,7 @@ use_preset_vocabulary: false
 必正立执绥	bi;xp;dd;dd,xp;nu;ph;ht;nt;dd; zheng;av;av;av;dr;mm;fs;gh;av; li;wb;wa;da;bb;yt;il;uu;wa; zhi;fw;fw;fw;jh;qi;ui;rv;fw; sui;sn;sn;st;ey;vv;ib;xe;sn;	0
 必作	bi;xp;dd;dd,xp;nu;ph;ht;nt;dd; zuo;rv;rv;rv;xu;os;jw;wt;rv;	11
 便便言	bian;rg;rg;rg;xy;ok;jb;wg;rg; bian;rg;rg;rg;xy;ok;jb;wg;rg; yan;wk;wk;da,dk,wk;cc,io;yr;sy;yy;wk;	0
-辨惑	bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; huo;gx;gx;xh;an,hn,dn;ip;ph;ak;hx;	4
+辨惑	bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; huo;gx;gx;xh;an,hn,dn;ip;ph;ak;hx;	4
 卞庄子之勇	bian;wb;dx;dx;ih;yy;zy;yh;wb; zhuang;gt;gt;gt;rg;ig;xg;yf;gt; zi;la;va;aa,vh;aa;nd;hi;bb;va; zhi;dn;dn;dd;hh;io;ri;pp;dn; yong;sl;sl;ly;pu;ns;ks;ce;vl;	0
 宾退	bin;bb;bb;bb;if;jc;wh;pr;gb; tui;zg;zg;zg;sq,rq;yv;iu;ve;zh;	0
 病间	bing;bn;bb;bb;me;kb;aj;ug;bb; jian;mo;mo;mo,om;ov;la;ao;uj;mo;	3
@@ -21869,7 +21869,7 @@ use_preset_vocabulary: false
 子在齐	zi;la;va;aa,vh;aa;nd;hi;bb;va; zai;ut;ut;ta,ut;dg,sg;kg;ng;d,dh;at; qi;wl;wl;wa,wp;jp;yl;qq;yj;wa;	1
 子张对曰	zi;la;va;aa,vh;aa;nd;hi;bb;va; zhang;gi;gi;gi;rh;no;bp;xt;gi; dui;yc;yc;cy,yc;lk;ei;rk;cf;yc; yue;ka;ka;aa,oy,yt;vv;aa,xa;or;jh;wa;	0
 子张问	zi;la;va;aa,vh;aa;nd;hi;bb;va; zhang;gi;gi;gi;rh;no;bp;xt;gi; wen;mk;mk;km,mk;oo;lr;ad;uk;mk;	2
-子张问崇德辨惑	zi;la;va;aa,vh;aa;nd;hi;bb;va; zhang;gi;gi;gi;rh;no;bp;xt;gi; wen;mk;mk;km,mk;oo;lr;ad;uk;mk; chong;uu;ex;uz;pf;uf;vf;mp;sx; de;rx;ix;xx;hn;hp;wh;tf;rx; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; huo;gx;gx;xh;an,hn,dn;ip;ph;ak;hx;	0
+子张问崇德辨惑	zi;la;va;aa,vh;aa;nd;hi;bb;va; zhang;gi;gi;gi;rh;no;bp;xt;gi; wen;mk;mk;km,mk;oo;lr;ad;uk;mk; chong;uu;ex;uz;pf;uf;vf;mp;sx; de;rx;ix;xx;hn;hp;wh;tf;rx; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; huo;gx;gx;xh;an,hn,dn;ip;ph;ak;hx;	0
 子张问明	zi;la;va;aa,vh;aa;nd;hi;bb;va; zhang;gi;gi;gi;rh;no;bp;xt;gi; wen;mk;mk;km,mk;oo;lr;ad;uk;mk; ming;oo;oo;oo;vl;ab;ov;je;oo;	0
 子张问善人之道	zi;la;va;aa,vh;aa;nd;hi;bb;va; zhang;gi;gi;gi;rh;no;bp;xt;gi; wen;mk;mk;km,mk;oo;lr;ad;uk;mk; shan;yk;yk;yk,ka,kq;fo;tr;gd;ud;ek; ren;pn;pn;pd;ee;oo;jr;w,ww;pn; zhi;dn;dn;dd;hh;io;ri;pp;dn; dao;zz;zz;zu;fq;yu;hu;ut;zm;	1
 子张问于孔子曰	zi;la;va;aa,vh;aa;nd;hi;bb;va; zhang;gi;gi;gi;rh;no;bp;xt;gi; wen;mk;mk;km,mk;oo;lr;ad;uk;mk; yu;au;al;aa;ss;md;fn;gf;av; kong;zv;zv;zg;ar;nu;ha;bn;zv; zi;la;va;aa,vh;aa;nd;hi;bb;va; yue;ka;ka;aa,oy,yt;vv;aa,xa;or;jh;wa;	1
@@ -22282,7 +22282,7 @@ use_preset_vocabulary: false
 不比而周	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; bi;bb;bb;bb;aa;pp;vv;xx;bb; er;al;al;aa;ee;ml;le;dm;aa; zhou;kk;kk;kj,kk;oo,uo;br;md;mf;pk;	0
 不避高下	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; bi;zx;zu;zb,zx;qq;yj;cu;nk;zu; gao;wk;wk;wk;io;yr;gg;ym;wk; xia;ab;ab;ab,ad;dh;my;fy;gh;ab;	0
 不比则不利也	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; bi;bb;bb;bb;aa;pp;vv;xx;bb; ze;bd;kd;bd,db;mi;bn;op;mj;bd; bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; li;hd;hd;hd,dh;ui;hn;xp;tj;hd; ye;vv;vv;gg;rr;pd;ey;bn;vv;	0
-不辨花丛那辨香	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; hua;cb;cb;ch;za;tp;lv;aw;cb; cong;ra;ra;ac,ra;ed;om;jf;ww;ra; na;ve;ve;el;rb;sl;at;vf;ve; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; xiang;ho;ho;ho;uv;ha;xo;tj;ho;	0
+不辨花丛那辨香	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; hua;cb;cb;ch;za;tp;lv;aw;cb; cong;ra;ra;ac,ra;ed;om;jf;ww;ra; na;ve;ve;el;rb;sl;at;vf;ve; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; xiang;ho;ho;ho;uv;ha;xo;tj;ho;	0
 布帛长短同	bu;uj;uj;ju,uj;sy,dy;kb;nr;dm;aj; bo;bj;bj;bj,jb;sy;hb;ur;rm;bj; chang;pn;pn;pd;uh;po;pc;ta;pn; duan;ub;ua;ud;ed;ot;oz;td;ud; tong;kk;kk;kk;oo;br;md;m,mg;ak;	0
 不藏怒焉	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; cang;ci;ci;cg,ci;zh;ts;lq;ad;cg; nu;nx;nx;xn;yn;vp;bh;vc;nx; yan;vh;vh;vh;dn;mf;fc;gh;ve;	0
 不藏是非美恶	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; cang;ci;ci;cg,ci;zh;ts;lq;ad;cg; shi;oz;or;op,ov;ve;ao;ot;j,jg;or; fei;ls;la;aa;pu,up;ly;rf;dj;aa; mei;yd;yd;dy,yd;fx;tk;gm;ug;ed; e;yx;yx;xy;dn;mp;fh;go;yx;	0
@@ -24678,7 +24678,7 @@ use_preset_vocabulary: false
 感激东风	gan;wx;xx,wx;xx;rn,hn;ip;nh;dg;kx; ji;dw;dw;dj,dw;kj;ek;kh;ir;dw; dong;ax;ad;ad,qx;df,af;kd;ry;ai;ad; feng;jx;jx;ji;iy;hk;ob;mq;jx;	0
 干惟画肉不画骨	gan;au;au;aa;ss;mj;eg;fg;au; wei;xv;xf;xv;na;pg;hu;nw;xa; hua;at;ak;ak;dp;mw;fm;gl;aa; rou;nr;nr;ad,kr;oe;oo;mj;mw;nr; bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; hua;at;ak;ak;dp;mw;fm;gl;aa; gu;go;lo;go,ob,og;cc;bb;fg;me;ao;	0
 敢问不见诸侯	gan;ew;vw;we,aw,vw;rj;mk,nk;ah;nb;vw; wen;mk;mk;km,mk;oo;lr;ad;uk;mk; bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; jian;ke;ke;ag,ek,ke;pk,pr;bu;ej;mq;av; zhu;yo;yo;yv;cv;ia;so;yf;yo; hou;ru;ru;ru;xx;ok;jo;wn;rd;	0
-敢问崇德修慝辨惑	gan;ew;vw;we,aw,vw;rj;mk,nk;ah;nb;vw; wen;mk;mk;km,mk;oo;lr;ad;uk;mk; chong;uu;ex;uz;pf;uf;vf;mp;sx; de;rx;ix;xx;hn;hp;wh;tf;rx; xiu;rp;rp;rp;xu;oh;je;wh;rp; te;kx;kx;xn;dn;sp;nh;aa;kx; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; huo;gx;gx;xh;an,hn,dn;ip;ph;ak;hx;	0
+敢问崇德修慝辨惑	gan;ew;vw;we,aw,vw;rj;mk,nk;ah;nb;vw; wen;mk;mk;km,mk;oo;lr;ad;uk;mk; chong;uu;ex;uz;pf;uf;vf;mp;sx; de;rx;ix;xx;hn;hp;wh;tf;rx; xiu;rp;rp;rp;xu;oh;je;wh;rp; te;kx;kx;xn;dn;sp;nh;aa;kx; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; huo;gx;gx;xh;an,hn,dn;ip;ph;ak;hx;	0
 敢问夫子恶乎长	gan;ew;vw;we,aw,vw;rj;mk,nk;ah;nb;vw; wen;mk;mk;km,mk;oo;lr;ad;uk;mk; fu;er;an;ad,er;ee;qo;hf;fw;an; zi;la;va;aa,vh;aa;nd;hi;bb;va; e;yx;yx;xy;dn;mp;fh;go;yx; hu;pl;pl;pa;up;hd;tn;tu;pv; chang;pn;pn;pd;uh;po;pc;ta;pn;	0
 敢问夫子之动心	gan;ew;vw;we,aw,vw;rj;mk,nk;ah;nb;vw; wen;mk;mk;km,mk;oo;lr;ad;uk;mk; fu;er;an;ad,er;ee;qo;hf;fw;an; zi;la;va;aa,vh;aa;nd;hi;bb;va; zhi;dn;dn;dd;hh;io;ri;pp;dn; dong;yl;el;ly,yl;uu;ms;bs;fc;el; xin;dd;dd;dd;nn;pp;hx;ny;dd;	0
 敢问瞽瞍之非臣如何	gan;ew;vw;we,aw,vw;rj;mk,nk;ah;nb;vw; wen;mk;mk;km,mk;oo;lr;ad;uk;mk; gu;to;uo;og;gs;gu;hq;fk;um; sou;oy;oy;os,oy;sl;be;qr;hv;my; zhi;dn;dn;dd;hh;io;ri;pp;dn; fei;ls;la;aa;pu,up;ly;rf;dj;aa; chen;kl;kl;aa,ka;dr;sl;qc;ah;ka; ru;nk;nk;nk;yo;vr;bd;vk;nk; he;rk;rk;rk;xj,xo;or;jz;ws;rk;	0
@@ -27161,7 +27161,7 @@ use_preset_vocabulary: false
 那更乱蛩悲咽	na;ve;ve;el;rb;sl;at;vf;ve; geng;an;an;ad,ag;dy,dh;mk;fb;gj;an; luan;uv;qv;ug;sr;hu;aa;td;qv; qiong;gi;gi;ig;pf;mi;uc;am;gi; bei;fx;fx;xf,fx;pn,un;lp;rh;dj;fx; ye;ky;kd;ky;ox;rk;dm;kl;kd;	0
 那将红豆寄无聊	na;ve;ve;el;rb;sl;at;vf;ve; jiang;lc;dc;dc,jc,pc;lk;li;ak;uq;dc; hong;sg;sg;sg;ep;vm;iu;xa;sg; dou;ab;aa;aa,aq;dd;mt;zd;gk;aa; ji;bk;bk;bq;ij,io;jr;wz;pd;gk; wu;ay;ay;ag,ay,ee;uk,ur;mu;du;fq;av; liao;ee;ee;em;db;sl;qb;bq;ee;	0
 那堪正飘泊	na;ve;ve;el;rb;sl;at;vf;ve; kan;tb;tv;tu;gr;gv;ga;fa;tu; zheng;av;av;av;dr;mm;fs;gh;av; piao;xf;xx;fp;py;mk;vb;sf;xx; bo;db;db;db;ks;ea;ku;ir;db;	0
-哪里去辨什么真共假	na;ke;ke;kn;ob;rl;dt;kv;ke; li;tt;la;aa,tt;vg;wg;dl;jf;aa; qu;ts;ts;ts;gp;gi;gk;fc;tv; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; shen;ru;ru;ru;xs;oj;jn;wf;ru; me;ps;ps;ps;up;hi;tk;tc;pv; zhen;ub;ub;uj;sf;jc;nh;fh;ub; gong;cb;cb;bc,cb;zf;tc;lh;aw;cb; jia;ry;ry;rj,ry;xl;oe;jr;wn;ry;	0
+哪里去辨什么真共假	na;ke;ke;kn;ob;rl;dt;kv;ke; li;tt;la;aa,tt;vg;wg;dl;jf;aa; qu;ts;ts;ts;gp;gi;gk;fc;tv; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; shen;ru;ru;ru;xs;oj;jn;wf;ru; me;ps;ps;ps;up;hi;tk;tc;pv; zhen;ub;ub;uj;sf;jc;nh;fh;ub; gong;cb;cb;bc,cb;zf;tc;lh;aw;cb; jia;ry;ry;rj,ry;xl;oe;jr;wn;ry;	0
 那是今生	na;ve;ve;el;rb;sl;at;vf;ve; shi;oz;or;op,ov;ve;ao;ot;j,jg;or; jin;rv;rv;ra,rv;er;on;ja;wy;rv; sheng;pf;pf;na;eg;hm;ls;tg;pa;	0
 乃比于狂	nai;pv,vp;vp;pg,gp;ru;ns;vn;et;vp; bi;bb;bb;bb;aa;pp;vv;xx;bb; yu;au;al;aa;ss;md;fn;gf;av; kuang;qw;qw;qw;ba;kg;mn;qt;qw;	0
 乃不自得	nai;pv,vp;vp;pg,gp;ru;ns;vn;et;vp; bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; zi;po;po;pa,po;ss;hu;oi;th;pm; de;rc;ic;xc;hk;hi;wk;tj;rc;	0

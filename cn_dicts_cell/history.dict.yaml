@@ -672,7 +672,7 @@ use_preset_vocabulary: false
 凉公	liang;dx;dx;dj;ff;if;wy;uy;dx; gong;bs;bs;sb,bs;fp;ci;hk;wc;bv;	0
 梁末帝	liang;dm;dm;mb;kw;ed;ke;iv;dl; mo;am;an;ad,am;ee;dj;fe;gs;an; di;wj;wj;jb,wj,lj;iy;yb;ir;up;wj;	6
 烈宗	lie;dh;dh;hl;fn;mf;gc;gq;de; zong;bu;bx;bu;if;jf;wf;pf;gx;	1
-刘辨	liu;wd;wd;dw,wd;ji;yn;vp;yj;wd; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu;	10
+刘辨	liu;wd;wd;dw,wd;ji;yn;vp;yj;wd; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu;	10
 刘承祐	liu;wd;wd;dw,wd;ji;yn;vp;yj;wd; cheng;ln;vn;ad,vd;rh,ru;no;at;bd;vn; you;pk;pk;uy;ho;ir;fd;py;pk;	4
 刘劬	liu;wd;wd;dw,wd;ji;yn;vp;yj;wd; qu;jl;bl;lj;iu;ps;gs;qk;jl;	0
 刘莊	liu;wd;wd;dw,wd;ji;yn;vp;yj;wd; zhuang;ct;cu;cv;;tg;lg;an;;	0
@@ -2402,7 +2402,7 @@ use_preset_vocabulary: false
 汤武之辩	tang;dp;dp;dy;ku;eh;ke;in;dp; wu;yv;av;vy,yv;dr,ha;mm;fs;ga;vg; zhi;dn;dn;dd;hh;io;ri;pp;dn; bian;xy;lu;xx,yx;bc,bs;yj;nn;uy;lu;	0
 天地为棺	tian;ad;ad;ad;ue;mk;fm;gd;ad; di;ty;ty;ty;gr,ga;gd;ge;f,fb;ty; wei;ld;dd;dd;hh,uu;ii;ii;o,yl;dd; guan;ml;mk;mg;wd;dr;ek;sp;lg;	0
 天寒道死	tian;ad;ad;ad;ue;mk;fm;gd;ad; han;bd;bd;bd;ih;jy;ww;pf;gd; dao;zz;zz;zu;fq;yu;hu;ut;zm; si;db;db;db;ff;mp;gv;gq;db;	0
-天象之辨	tian;ad;ad;ad;ue;mk;fm;gd;ad; xiang;du;dn;du,pd,ua;gh;no;wx;qj;en; zhi;dn;dn;dd;hh;io;ri;pp;dn; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu;	0
+天象之辨	tian;ad;ad;ad;ue;mk;fm;gd;ad; xiang;du;dn;du,pd,ua;gh;no;wx;qj;en; zhi;dn;dn;dd;hh;io;ri;pp;dn; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu;	0
 铁窗讽诵	tie;jf;ju;ju;de;oo;zh;qr;ju; chuang;bw;bw;xx,bx;ij,if,id;je,jk,jn;eh;pw;gw; feng;yf;yx;yf;cy;ik;sb;ym;yx; song;yy;yy;yy;cp;ib;st;yc;yy;	0
 听诵舌耕	ting;kj;kj;kj;op;rl;dt;kr;kj; song;yy;yy;yy;cp;ib;st;yc;yy; she;qk;qk;qk;so;hr;as;td;qk; geng;lj;lj;lj;ap;qt;aq;di;fj;	0
 庭议焚书	ting;gw;gz;gt;rq;ig;xu;yt;gr; yi;yy;yy;yy;ch,cy;ik;sb;yy;yy; fen;mh;mh;hl;wt;df;ec;ss;lh; shu;vd;vd;ad,vd;rh;is;ai;nn;vd;	0
@@ -7607,7 +7607,7 @@ use_preset_vocabulary: false
 韩善长	han;uw;uw;uw,wu;sp;js;ng;fj;uw; shan;yk;yk;yk,ka,kq;fo;tr;gd;ud;ek; chang;pn;pn;pd;uh;po;pc;ta;pn;	0
 汉殇帝刘隆	han;dy;dy;dy;kl;ee;kr;ic;dy; shang;dp;dp;dy;fu;mh;ge;gq;dp; di;wj;wj;jb,wj,lj;iy;yb;ir;up;wj; liu;wd;wd;dw,wd;ji;yn;vp;yj;wd; long;eu;eu;eu;ba,bg;nm;tl;bt;eu;	2
 韩上桂	han;uw;uw;uw,wu;sp;js;ng;fj;uw; shang;ba;la;aa,ba;pd,pu;ym;yf;h,hh;aa; gui;mt;mt;mg;wg;dg;eg;sf;lt;	0
-汉少帝刘辨	han;dy;dy;dy;kl;ee;kr;ic;dy; shao;xp;xp;xp;pu;fh;yt;it;ap; di;wj;wj;jb,wj,lj;iy;yb;ir;up;wj; liu;wd;wd;dw,wd;ji;yn;vp;yj;wd; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu;	0
+汉少帝刘辨	han;dy;dy;dy;kl;ee;kr;ic;dy; shao;xp;xp;xp;pu;fh;yt;it;ap; di;wj;wj;jb,wj,lj;iy;yb;ir;up;wj; liu;wd;wd;dw,wd;ji;yn;vp;yj;wd; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu;	0
 韩诗	han;uw;uw;uw,wu;sp;js;ng;fj;uw; shi;yc;yc;ys;ck;ii;sk;yf;yc;	9
 韩世昌	han;uw;uw;uw,wu;sp;js;ng;fj;uw; shi;cv;av;ca,cv,aa;vr;pt;la;an;av; chang;oo;oo;oo;vv;aa;oo;jj;oo;	0
 韩士良	han;uw;uw;uw,wu;sp;js;ng;fj;uw; shi;ua;ua;aa;gg;jm;gs;fg;ua; liang;dg;dg;dg;hh;iv;ii;yv;dh;	0
@@ -9386,7 +9386,7 @@ use_preset_vocabulary: false
 劳史	lao;cl;cl;cl,lb;zu;ts;ls;ap;cl; shi;kn;ln;ad,ki;oy,oh;lk;db;kq;an;	0
 劳潼	lao;cl;cl;cl,lb;zu;ts;ls;ap;cl; tong;dl;dl;dt;kg;eg;kd;iu;dl;	0
 老韦	lao;lb;lb;bl,lb;ga;jp;ql;ft;ub; wei;fv;al;aa;up;qs;gw;fn;aa;	0
-劳之辨	lao;cl;cl;cl,lb;zu;ts;ls;ap;cl; zhi;dn;dn;dd;hh;io;ri;pp;dn; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu;	0
+劳之辨	lao;cl;cl;cl,lb;zu;ts;ls;ap;cl; zhi;dn;dn;dd;hh;io;ri;pp;dn; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu;	0
 乐安国	le;px;pd;pd,px;uf;hd;by;qi;pd; an;bn;bn;bn;iy;jv;wb;pv;gn; guo;ky;ky;ky;na,nh;wi;ri;l,lg;wy;	0
 乐綝	le;px;pd;pd,px;uf;hd;by;qi;pd; chen;sm;ym;sl;;vd;ie;xs;;	0
 乐纯	le;px;pd;pd,px;uf;hd;by;qi;pd; chun;st;st;st;er;vu;is;xg;st;	13
@@ -15615,7 +15615,7 @@ use_preset_vocabulary: false
 席仲甫	xi;gj;gj;jc,gj;ry;ib;xr;ya;gj; zhong;rv;rv;rv;xp;ol;jg;wk;rv; fu;uy;ad;ad;dh;ib;nf;ge;ad;	0
 熙宗完颜亶	xi;ih;kh;hs;dn;sf;qc;ah;ke; zong;bu;bx;bu;if;jf;wf;pf;gx; wan;by;be;by;ik;ju;wp;pf;ge; yan;wy;ir;yy;bm,im;yo,xb;iw;ut;wr; dan;wd;wa;wd;id;ym;zf;yl;wd;	0
 夏必达	xia;bw;aw;wz,aw;dj;me;fh;dh;aw; bi;xp;dd;dd,xp;nu;ph;ht;nt;dd; da;zd;zd;zd;xq;yk,xk;mu;dp;zd;	0
-下辨	xia;ab;ab;ab,ad;dh;my;fy;gh;ab; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu;	8
+下辨	xia;ab;ab;ab,ad;dh;my;fy;gh;ab; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu;	8
 下博	xia;ab;ab;ab,ad;dh;my;fy;gh;ab; bo;uc;uc;uc,uf;sk;ji;nk;fg;uc;	2
 下蔡	xia;ab;ab;ab,ad;dh;my;fy;gh;ab; cai;cu;cx;cj;zf;tf;lf;aw;cx;	6
 夏大霖	xia;bw;aw;wz,aw;dj;me;fh;dh;aw; da;ar;un;ad;xx;kk;md;dd;an; lin;ym;ym;yl;yw;md;te;fs;yl;	0
@@ -17527,7 +17527,7 @@ use_preset_vocabulary: false
 余祚征	yu;rm;rh;rb,rd,rh;ef;od;jx;wt;rx; zuo;pv;pv;uv;hu;is;fw;py;pv; zheng;rv;iv;xv;hr;hm;ws;tg;rv;	0
 袁鳌	yuan;ty;ty;ty;gh;gv;gt;fk;th; ao;fy;fa;ya,yw;aq;qm;aw;gq;ay;	0
 原八府	yuan;ix;ix;ix;rf;mf;xy;dr;ix; ba;pn;pn;pd;ff;ho;hb;wt;pn; fu;gc;gc;gf;rw,rk;ii;xk;yw;gc;	0
-元辨	yuan;aw;ee;aw,ee;uk;mu;mp;fq;ee; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu;	0
+元辨	yuan;aw;ee;aw,ee;uk;mu;mp;fq;ee; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu;	0
 袁表江	yuan;ty;ty;ty;gh;gv;gt;fk;th; biao;fy;fy;fy;ah;qv;at;ge;ah; jiang;dg;dg;dg;kp;em;ku;ia;dg;	0
 源长	yuan;dx;dx;dy;kf;ef;ky;id;dx; chang;pn;pn;pd;uh;po;pc;ta;pn;	2
 袁綝	yuan;ty;ty;ty;gh;gv;gt;fk;th; chen;sm;ym;sl;;vd;ie;xs;;	1

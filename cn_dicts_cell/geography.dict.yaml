@@ -70,7 +70,7 @@ use_preset_vocabulary: false
 边缘断层	bian;zl;zl;zl;uq;ys;su;lp;zl; yuan;su;su;st,su;eh;vo;ij;xx;sn; duan;vj;mj;ja,jm,jv;lp;vl;pt;on;vj; ceng;uy;us;uy;qp;si;cb;nf;uv;	0
 边缘弧	bian;zl;zl;zl;uq;ys;su;lp;zl; yuan;su;su;st,su;eh;vo;ij;xx;sn; hu;gg;gg;gg;rh;no;by;xr;gg;	0
 边缘深断裂	bian;zl;zl;zl;uq;ys;su;lp;zl; yuan;su;su;st,su;eh;vo;ij;xx;sn; shen;dm;dm;dm;kw;ed;ke;ip;dl; duan;vj;mj;ja,jm,jv;lp;vl;pt;on;vj; lie;dy;dy;yl;fk;mv;gt;gq;dh;	0
-辫状河	bian;xs;lu;sx,xx;be,bs;yj;nn;ux;lu; zhuang;lq;dq;jq,pq,qp;lb,lh;lk;am;ud;dq; he;dk;dk;dk;kj,ko;er;kz;is;dk;	4
+辫状河	bian;xs;lu,ls;sx,xx;be,bs;yj;nn;ux;lu; zhuang;lq;dq;jq,pq,qp;lb,lh;lk;am;ud;dq; he;dk;dk;dk;kj,ko;er;kz;is;dk;	4
 标贯	biao;mu;mx;mu;wf;df;ef;sf;lx; guan;mb;gr,mr,vr;bm,mb;rm;wo;ko;xf;vr;	0
 表面重力波	biao;fy;fy;fy;ah;qv;at;ge;ah; mian;ao;aa;aa;dd,du;ml;bm;dm;aa; zhong;ql;pa;pa,ql;sg;hg;ld;tg;pa; li;vp;vp;gp;uu;ks;sl;lt;vp; bo;dp;dy;dp;kl;ee;kr;ih;dy;	0
 标型化合物	biao;mu;mx;mu;wf;df;ef;sf;lx; xing;kt;kt;tx;ug;mg;fg;ga;kt; hua;rb;rb;rb;xa;op;jv;wx;rb; he;rk;rk;rk;eo;or;jd;wg;rk; wu;nw;nw;nw;bi,bu;hh;qe;tr;nw;	0
@@ -117,7 +117,7 @@ use_preset_vocabulary: false
 玻利瓦尔学院	bo;wp;wy;wp;al;me;nr;gh;wy; li;hd;hd;hd,dh;ui;hn;xp;tj;hd; wa;ad;ad;ad;dh;mi;rw;gn;ad; er;dx;dx;dx,xd;gf;nf;xy;qi;ex; xue;xz;xz;dz,zb;ha;fd;kh;ip;ez; yuan;ey;ee;ew;bk;nu;tp;bp;ee;	0
 薄煤层	bo;cc;cc;cc,cp;zk;ti;lk;ai;cc; mei;hm;hm;hm;tw;fd;ce;oa;hl; ceng;uy;us;uy;qp;si;cb;nf;uv;	0
 波频率	bo;dp;dy;dp;kl;ee;kr;ih;dy; pin;vy;vr;yb;rm;yo;sw;hi;vr; lv;wu;wu;wu;is;yj;zn;yx;wu;	15
-波谱分辨率	bo;dp;dy;dp;kl;ee;kr;ih;dy; pu;yo;yo;yp;cv;ia;so;yu;yo; fen;bd;bd;bd,db;fu,fi;ch;hp;wv;bd; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; lv;wu;wu;wu;is;yj;zn;yx;wu;	1
+波谱分辨率	bo;dp;dy;dp;kl;ee;kr;ih;dy; pu;yo;yo;yp;cv;ia;so;yu;yo; fen;bd;bd;bd,db;fu,fi;ch;hp;wv;bd; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; lv;wu;wu;wu;is;yj;zn;yx;wu;	1
 波散效应	bo;dp;dy;dp;kl;ee;kr;ih;dy; san;cw;cw;wo;zj;tk;lh;ae;cw; xiao;ww;ww;wj;ij;yk;ah;uq;ww; ying;ga;ga;ga;rd;im;xf;yi;ga;	0
 剥蚀面	bo;ed;ed;dl;si;nn;bp;vi;ld; shi;ui;ui;ui;gf;ni;qc;qn;ui; mian;ao;aa;aa;dd,du;ml;bm;dm;aa;	0
 剥蚀平原	bo;ed;ed;dl;si;nn;bp;vi;ld; shi;ui;ui;ui;gf;ni;qc;qn;ui; ping;au;au;aa,gb;ds,sf;mj;eh;gu;au; yuan;ix;ix;ix;rf;mf;xy;dr;ix;	0
@@ -2363,7 +2363,7 @@ use_preset_vocabulary: false
 鹰山组	ying;gn;gn;gn,nv;rc;im;xx;yw;gn; shan;kl;lk;aa;pp;uu;vs;mm;aa; zu;sq;sq;sq;eu;vm;if;xe;sq;	0
 影响半径	ying;op;op;pj;vu;ah;oe;jy;op; xiang;kk;kk;kx;oo;rr;dd;kt;kk; ban;bf;dl;bf;fp,fs;fq;hu;uf;da; jing;rj;ig;xg;hp;hm;wu;tc;rg;	3
 影象地图	ying;op;op;pj;vu;ah;oe;jy;op; xiang;du;dn;du,pd,ua;gh;no;wx;qj;en; di;ty;ty;ty;gr,ga;gd;ge;f,fb;ty; tu;kd;kd;kd;nh;wy;rw;lt;wd;	0
-影象分辨率	ying;op;op;pj;vu;ah;oe;jy;op; xiang;du;dn;du,pd,ua;gh;no;wx;qj;en; fen;bd;bd;bd,db;fu,fi;ch;hp;wv;bd; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; lv;wu;wu;wu;is;yj;zn;yx;wu;	0
+影象分辨率	ying;op;op;pj;vu;ah;oe;jy;op; xiang;du;dn;du,pd,ua;gh;no;wx;qj;en; fen;bd;bd;bd,db;fu,fi;ch;hp;wv;bd; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; lv;wu;wu;wu;is;yj;zn;yx;wu;	0
 影象灰度	ying;op;op;pj;vu;ah;oe;jy;op; xiang;du;dn;du,pd,ua;gh;no;wx;qj;en; hui;uh;uh;hu,uh;dt,st;kf;nc;do;ah; du;gy;gy;gy;rl;ie;xr;ya;gy;	0
 影象判读	ying;op;op;pj;vu;ah;oe;jy;op; xiang;du;dn;du,pd,ua;gh;no;wx;qj;en; pan;bd;bd;db;fi;fn;hp;ud;dd; du;yd;yd;ym;ce,cx;ik;sm;yf;yd;	0
 影象质量	ying;op;op;pj;vu;ah;oe;jy;op; xiang;du;dn;du,pd,ua;gh;no;wx;qj;en; zhi;ib;pr;bu,pb;um,rm;ho;xo;rf;pr; liang;ol;ol;ol;vg;ag;od;jg;dl;	0

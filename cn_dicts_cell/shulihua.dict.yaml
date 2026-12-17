@@ -12310,7 +12310,7 @@ use_preset_vocabulary: false
 编码理论	bian;sc;sc;sb;ej,ed;vb;ii;xy;sc; ma;um;um;um;tz;mm;mn;dc;um; li;wl;wl;wl;ag;mg;nd;gj;wl; lun;yl;yb;yl;ca;ip;sj;yw;yb;	9
 编码增益	bian;sc;sc;sb;ej,ed;vb;ii;xy;sc; ma;um;um;um;tz;mm;mn;dc;um; zeng;to;to;tc;gv;ga;go;fu;to; yi;bm;bm;mb;fd,fa;tt;ka;uw;em;	0
 编器	bian;sc;sc;sb;ej,ed;vb;ii;xy;sc; qi;kk;kk;kk,qk;oo;rr;dd;kk;kk;	1
-辫群	bian;xs;lu;sx,xx;be,bs;yj;nn;ux;lu; qun;yy;yy;yj;rp,sp;sq;bg;vt;yy;	6
+辫群	bian;xs;lu,ls;sx,xx;be,bs;yj;nn;ux;lu; qun;yy;yy;yj;rp,sp;sq;bg;vt;yy;	6
 边色数	bian;zl;zl;zl;uq;ys;su;lp;zl; se;db;db;db;gt;nu;xm;qc;eb; shu;mw;mw;wl;lj;fk;ph;ov;mw;	0
 变数函数符号	bian;wy;wy;wy,yy;il;ye;zr;yo;wy; shu;mw;mw;wl;lj;fk;ph;ov;mw; han;ku;lk;ku,lk;rp;ue;am;bi;la; shu;mw;mw;wl;lj;fk;ph;ov;mw; fu;vc;vc;vf;nw,nk;hi;rk;tw;vc; hao;kk;kv;kk;or;rs;da;kg;kv;	0
 边条件	bian;zl;zl;zl;uq;ys;su;lp;zl; tiao;wm;wm;wm;jf;hd;he;ts;wx; jian;rn;rn;rn;xb;oq;jq;wr;rn;	0
@@ -12568,7 +12568,7 @@ use_preset_vocabulary: false
 不尽根数	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; jin;id;id;id;qh;sy;cw;ny;id; gen;mg;mg;mg;wh;dv;ei;sv;lh; shu;mw;mw;wl;lj;fk;ph;ov;mw;	0
 不精密	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; jing;mo;mo;mq;ll;fb;pv;og;mo; mi;bu;be;ub,bu;ip;ju;wv;pn;gs;	1
 步决策	bu;vu;vp;vx;ru;yh;ss;hi;vp; jue;dg;dg;dd,dg;fx,fe;ik;wj;un;dn; ce;vu;vn;vc;nh;hb;rm;tg;vn;	1
-不可辨元	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; ke;dk;dk;dk;jj,jo;mr;zk;sk;av; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; yuan;aw;ee;aw,ee;uk;mu;mp;fq;ee;	0
+不可辨元	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; ke;dk;dk;dk;jj,jo;mr;zk;sk;av; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; yuan;aw;ee;aw,ee;uk;mu;mp;fq;ee;	0
 不可测集	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; ke;dk;dk;dk;jj,jo;mr;zk;sk;av; ce;dd;dd;dz;ki;en;kp;im;dd; ji;rm;rm;mv,vm;xw;od;ue;wy;rl;	1
 不可称量性	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; ke;dk;dk;dk;jj,jo;mr;zk;sk;av; cheng;hx;hx;he;uf;hf;xy;tq;hx; liang;ol;ol;ol;vg;ag;od;jg;dl; xing;xu;xu;xu;ng,na;pm;hl;nt;xu;	0
 不可达边界点	bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; ke;dk;dk;dk;jj,jo;mr;zk;sk;av; da;zd;zd;zd;xq;yk,xk;mu;dp;zd; bian;zl;zl;zl;uq;ys;su;lp;zl; jie;tj;tl;tj;wp;wl;qp;lw;tj; dian;vh;lh;hv;pn;yf,xf;yc;hk;ve;	0
@@ -17369,7 +17369,7 @@ use_preset_vocabulary: false
 可比一致性	ke;dk;dk;dk;jj,jo;mr;zk;sk;av; bi;bb;bb;bb;aa;pp;vv;xx;bb; yi;aa;aa;aa;dd;mm;fi;g,gg;aa; zhi;gw;aw;wv;dj;mk;yh;gc;vw; xing;xu;xu;xu;ng,na;pm;hl;nt;xu;	0
 可变参数模型	ke;dk;dk;dk;jj,jo;mr;zk;sk;av; bian;wy;wy;wy,yy;il;ye;zr;yo;wy; can;sp;sp;sp;pu;ih;ke;cd;vp; shu;mw;mw;wl;lj;fk;ph;ov;mw; mo;md;md;mm;wx;dk;em;sa;ld; xing;kt;kt;tx;ug;mg;fg;ga;kt;	0
 可变地址	ke;dk;dk;dk;jj,jo;mr;zk;sk;av; bian;wy;wy;wy,yy;il;ye;zr;yo;wy; di;ty;ty;ty;gr,ga;gd;ge;f,fb;ty; zhi;tv;tv;tv;gr;gm;gs;fh;tv;	0
-可辨识性	ke;dk;dk;dk;jj,jo;mr;zk;sk;av; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; shi;yv;yb;yv;cf;ic;sh;yk;yb; xing;xu;xu;xu;ng,na;pm;hl;nt;xu;	7
+可辨识性	ke;dk;dk;dk;jj,jo;mr;zk;sk;av; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; shi;yv;yb;yv;cf;ic;sh;yk;yb; xing;xu;xu;xu;ng,na;pm;hl;nt;xu;	7
 可变网距	ke;dk;dk;dk;jj,jo;mr;zk;sk;av; bian;wy;wy;wy,yy;il;ye;zr;yo;wy; wang;kx;kx;ki;oy;bk;mb;mq;ax; ju;zj;zj;zj;gr;rs;pn;kh;zj;	0
 可表示函子	ke;dk;dk;dk;jj,jo;mr;zk;sk;av; biao;fy;fy;fy;ah;qv;at;ge;ah; shi;ex,ax;ex;ex,ad;uf;mf;fs;fi;ex; han;ku;lk;ku,lk;rp;ue;am;bi;la; zi;la;va;aa,vh;aa;nd;hi;bb;va;	0
 可表示性	ke;dk;dk;dk;jj,jo;mr;zk;sk;av; biao;fy;fy;fy;ah;qv;at;ge;ah; shi;ex,ax;ex;ex,ad;uf;mf;fs;fi;ex; xing;xu;xu;xu;ng,na;pm;hl;nt;xu;	0
@@ -18591,7 +18591,7 @@ use_preset_vocabulary: false
 模同构	mo;md;md;mm;wx;dk;em;sa;ld; tong;kk;kk;kk;oo;br;md;m,mg;ak; gou;mg;ms;mg;wp;di,xi;ek;sq;lv;	0
 模同态	mo;md;md;mm;wx;dk;em;sa;ld; tong;kk;kk;kk;oo;br;md;m,mg;ak; tai;tx;tx;xt;xn;kp;mh;dy;tx;	0
 模图	mo;md;md;mm;wx;dk;em;sa;ld; tu;kd;kd;kd;nh;wy;rw;lt;wd;	0
-模型辨识	mo;md;md;mm;wx;dk;em;sa;ld; xing;kt;kt;tx;ug;mg;fg;ga;kt; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; shi;yv;yb;yv;cf;ic;sh;yk;yb;	4
+模型辨识	mo;md;md;mm;wx;dk;em;sa;ld; xing;kt;kt;tx;ug;mg;fg;ga;kt; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; shi;yv;yb;yv;cf;ic;sh;yk;yb;	4
 模型参考适应系统	mo;md;md;mm;wx;dk;em;sa;ld; xing;kt;kt;tx;ug;mg;fg;ga;kt; can;sp;sp;sp;pu;ih;ke;cd;vp; kao;lk;lv;lk;gr;js;qa;ft;uv; shi;zu;zk;zu;sq;yr;au;td;zk; ying;ga;ga;ga;rd;im;xf;yi;ga; xi;px;px;ps;uf;hf;ti;tx;px; tong;sy;se;si;ek;vu;ip;xy;se;	0
 模型降阶法	mo;md;md;mm;wx;dk;em;sa;ld; xing;kt;kt;tx;ug;mg;fg;ga;kt; jiang;ef;el;ef,ej;bp;nq;tv;bt;ea; jie;ej;el;ej;bp;nl;tp;bw;ej; fa;dq;ds;dq;kp;ei;kk;if;dv;	0
 模型链	mo;md;md;mm;wx;dk;em;sa;ld; xing;kt;kt;tx;ug;mg;fg;ga;kt; lian;ji;jz;jl;dq;oq;zu;ql;ji;	0
@@ -18672,7 +18672,7 @@ use_preset_vocabulary: false
 内蕴性质	nei;kr;ld;ad,kr;oe;ob,xb;mj;mw;ad; yun;cm;cm;cm,cw;zd,za;tt;la;ax;cm; xing;xu;xu;xu;ng,na;pm;hl;nt;xu; zhi;ib;pr;bu,pb;um,rm;ho;xo;rf;pr;	0
 内直和	nei;kr;ld;ad,kr;oe;ob,xb;mj;mw;ad; zhi;uq;uq;aa,uq;sd,su;jm;nf;fh;ua; he;hk;hk;hk;uo;hr;xd;t,tk;hk;	0
 内自同构	nei;kr;ld;ad,kr;oe;ob,xb;mj;mw;ad; zi;po;po;pa,po;ss;hu;oi;th;pm; tong;kk;kk;kk;oo;br;md;m,mg;ak; gou;mg;ms;mg;wp;di,xi;ek;sq;lv;	0
-能辨识性	neng;sb;sb;sb;pa;ip;kv;ce;vb; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; shi;yv;yb;yv;cf;ic;sh;yk;yb; xing;xu;xu;xu;ng,na;pm;hl;nt;xu;	0
+能辨识性	neng;sb;sb;sb;pa;ip;kv;ce;vb; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; shi;yv;yb;yv;cf;ic;sh;yk;yb; xing;xu;xu;xu;ng,na;pm;hl;nt;xu;	0
 能达集	neng;sb;sb;sb;pa;ip;kv;ce;vb; da;zd;zd;zd;xq;yk,xk;mu;dp;zd; ji;rm;rm;mv,vm;xw;od;ue;wy;rl;	0
 能观测性	neng;sb;sb;sb;pa;ip;kv;ce;vb; guan;yj;ye;jy,yj;lk,lr;eu;re;cm;yj; ce;dd;dd;dz;ki;en;kp;im;dd; xing;xu;xu;xu;ng,na;pm;hl;nt;xu;	0
 能检测性	neng;sb;sb;sb;pa;ip;kv;ce;vb; jian;mq;ma;ma,mq;wd;dm;ef;sw;la; ce;dd;dd;dz;ki;en;kp;im;dd; xing;xu;xu;xu;ng,na;pm;hl;nt;xu;	0
@@ -24734,7 +24734,7 @@ use_preset_vocabulary: false
 最小二乘解	zui;oy;oy;oq;vl;ae;or;jb;oy; xiao;lb;ld;ad;pf;nc;yx;ih;vd; er;aa;aa;aa;uu;mm;me;fg;aa; cheng;qr;qn;pb,hb;sf;hp;xv;tu;qn; jie;dn;dn;jn;gb;nq;xq;qe;en;	4
 最小费用函数	zui;oy;oy;oq;vl;ae;or;jb;oy; xiao;lb;ld;ad;pf;nc;yx;ih;vd; fei;fb;fr;bf,fb;rm;lo;to;xj;fr; yong;kf,ol;kl;kf;lp;bq;ty;et;pa; han;ku;lk;ku,lk;rp;ue;am;bi;la; shu;mw;mw;wl;lj;fk;ph;ov;mw;	0
 最小费用流问题	zui;oy;oy;oq;vl;ae;or;jb;oy; xiao;lb;ld;ad;pf;nc;yx;ih;vd; fei;fb;fr;bf,fb;rm;lo;to;xj;fr; yong;kf,ol;kl;kf;lp;bq;ty;et;pa; liu;di;dv;di;kr;eu;ko;iy;dv; wen;mk;mk;km,mk;oo;lr;ad;uk;mk; ti;oy;or;uy,yu;vm;ao;ow;jg;or;	1
-最小分辨角	zui;oy;oy;oq;vl;ae;or;jb;oy; xiao;lb;ld;ad;pf;nc;yx;ih;vd; fen;bd;bd;bd,db;fu,fi;ch;hp;wv;bd; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; jiao;dy;dy;dy;gp;ng,nq;xt;qe;ey;	1
+最小分辨角	zui;oy;oy;oq;vl;ae;or;jb;oy; xiao;lb;ld;ad;pf;nc;yx;ih;vd; fen;bd;bd;bd,db;fu,fi;ch;hp;wv;bd; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; jiao;dy;dy;dy;gp;ng,nq;xt;qe;ey;	1
 最小覆盖	zui;oy;oy;oq;vl;ae;or;jb;oy; xiao;lb;ld;ad;pf;nc;yx;ih;vd; fu;xw;xw;xf;pj;me;vh;st;xw; gai;ym;ym;my,ym;fd,fa;tt;ga;ug;em;	2
 最小解	zui;oy;oy;oq;vl;ae;or;jb;oy; xiao;lb;ld;ad;pf;nc;yx;ih;vd; jie;dn;dn;jn;gb;nq;xq;qe;en;	3
 最小距离	zui;oy;oy;oq;vl;ae;or;jb;oy; xiao;lb;ld;ad;pf;nc;yx;ih;vd; ju;zj;zj;zj;gr;rs;pn;kh;zj; li;wn;wd;ws,wl;ih,ip;yb;zv;yb;wd;	47
@@ -27492,7 +27492,7 @@ use_preset_vocabulary: false
 非质子性溶剂	fei;ls;la;aa;pu,up;ly;rf;dj;aa; zhi;ib;pr;bu,pb;um,rm;ho;xo;rf;pr; zi;la;va;aa,vh;aa;nd;hi;bb;va; xing;xu;xu;xu;ng,na;pm;hl;nt;xu; rong;dg;dk;dr;ko;er;kh;ip;dk; ji;qd;wd;dq;ji;yn;qp;yj;wd;	0
 非自发过程	fei;ls;la;aa;pu,up;ly;rf;dj;aa; zi;po;po;pa,po;ss;hu;oi;th;pm; fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy; guo;zc;zc;zc;kq;yi;ku;fp;zc; cheng;hw;hw;hi;ua;hg;xn;tk;hw;	0
 酚百里酚酞	fen;yf;yd;yf;pi,pu;mh;yp;sg;yd; bai;ab;ab;ab;ds;ma;fu;dj;ab; li;tt;la;aa,tt;vg;wg;dl;jf;aa; fen;yf;yd;yf;pi,pu;mh;yp;sg;yd; tai;yt;yt;yt;ph;mi;yi;sg;yt;	0
-分辨法	fen;bd;bd;bd,db;fu,fi;ch;hp;wv;bd; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; fa;dq;ds;dq;kp;ei;kk;if;dv;	1
+分辨法	fen;bd;bd;bd,db;fu,fi;ch;hp;wv;bd; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; fa;dq;ds;dq;kp;ei;kk;if;dv;	1
 吩恶嗪	fen;kf;kd;kf;oi,ou;rh;dp;kw;kd; e;yx;yx;xy;dn;mp;fh;go;yx; qin;kh;kh;kq;ow,of;rd;dx;kd;kh;	0
 酚二磺酸	fen;yf;yd;yf;pi,pu;mh;yp;sg;yd; er;aa;aa;aa;uu;mm;me;fg;aa; huang;ub;ub;uh;tf;mc;mn;da;ub; suan;yw;yw;yj,yw;pj;me;yh;sg;yw;	0
 酚红钠盐	fen;yf;yd;yf;pi,pu;mh;yp;sg;yd; hong;sg;sg;sg;ep;vm;iu;xa;sg; na;jn;jn;jn;de;ob;zj;qm;jn; yan;tm;tm;mb;gd,ga;gt;ga;fh;tm;	0

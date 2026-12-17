@@ -6285,6 +6285,46 @@ sort: by_weight
 硅基流动	gui;ut;ut;ug;tg;mg;mg;df;ut; ji;ct;qt;tq,qt;vg;tg;zg;ad;qt; liu;di;dv;di;kr;eu;ko;iy;dv; dong;yl;el;ly,yl;uu;ms;bs;fc;el;	0
 灵波	ling;eh;eh;hx,xh;st;sf;bc;vo;vh; bo;dp;dy;dp;kl;ee;kr;ih;dy;	0
 蚂蚁灵波	ma;im;im;im;fz;lm;cn;jc;im; yi;iy;iy;iy;fh,fy;lk;cb;jy;iy; ling;eh;eh;hx,xh;st;sf;bc;vo;vh; bo;dp;dy;dp;kl;ee;kr;ih;dy;	0
+# 2026-12-17 新增：知乎热榜缺词（1 词）
+水分亏缺	shui;ln;ln;ad,uv;oo;ee;ks;ii;vn; fen;bd;bd;bd,db;fu,fi;ch;hp;wv;bd; kui;ak;ev;ak,eg;ur;ms,xs;ma;fn;ev; que;fg;fg;fd,fg;ex,ee;ok;aj;rm;fn;	0
+
+# 2026-12-17 新增：AIHOT 开放接口语料挖词（26 词）
+词错率	ci;yk;yk;ys;co;ir;sd;yn;yk; cuo;jo;jo;jx;dv;oa;zo;qa;jo; lv;wu;wu;wu;is;yj;zn;yx;wu;	0
+高噪耳语	gao;wk;wk;wk;io;yr;gg;ym;wk; zao;km;km;kz;ow;rd;de;kk;kl; er;ol;aa;aa;dd,du;sj;qe;bg;aa; yu;yk;yk;yw;co;ir;sd;yg;yk;	0
+涉黄案	she;du;dp;db;ku;eh;ks;ih;db; huang;cb;cb;ad,cb;zf;tc;nh;am;cb; an;bm;bm;bm,ma;iw;jd;we;pv;gl;	0
+稀宇科技	xi;hj;hj;hx;uy;hb;xr;tq;hj; yu;by;by;by;is;jd;wn;pg;gy; ke;hd;hu;hd;uh,us;hj;xj;tu;hu; ji;fv;fy;fv;jl;qe;uc;rf;fy;	0
+亚秒级	ya;ay;ay;ay;dd;mc;fc;go;ay; miao;hu;hu;hu;uu;hh;xt;ti;hu; ji;sj;sj;sj;eh;ve;ic;xe;sj;	0
+词级	ci;yk;yk;ys;co;ir;sd;yn;yk; ji;sj;sj;sj;eh;ve;ic;xe;sj;	0
+裸片	luo;pg;pg;yg;hw;ld;te;pu;pg; pian;pv;pv;pa,pv;ii,ur;ll,ln;ap;th;pv;	0
+财季	cai;bc;kc;bc;mu;bh;ot;mf;bc; ji;hz;hz;hz;ua;hd;xh;tb;hz;	0
+归母	gui;le;le;ax,dx;ps;lm;pb;jv;aa; mu;md;vd;ad,vd;rh;wi;km;xg;vd;	0
+共置	gong;cb;cb;bc,cb;zf;tc;lh;aw;cb; zhi;sq;sq;sv;ad,au;wm;yf;lf;sv;	0
+矿商	kuang;ug;ug;ug;tr;mi;mx;dy;ug; shang;wk;wk;wk,lk,dk;io;yr;id;um;wk;	0
+二改	er;aa;aa;aa;uu;mm;me;fg;aa; gai;jw;jw;wj,jw;tj;sk;vh;nt;jw;	0
+声画	sheng;tu;up;um;gp;gh;gc;fn;up; hua;at;ak;ak;dp;mw;fm;gl;aa;	0
+首包	shou;bz;bz;qz;fs;tu;ho;ut;em; bao;bs;bs;gs;ut;pu;nv;qn;pv;	0
+日榜	ri;ka;ka;aa,or,ri;vv;aa;or;jj;wa; bang;mf;mf;mp;wf;ds;el;su;lf;	0
+削峰	xue;xd;xd;dx;hi;fn;yp;ie;ed; feng;uf;ef;uf;pa;uj;va;mt;sf;	0
+长会话	chang;pn;pn;pd;uh;po;pc;ta;pn; hui;ry;rs;ry;ep;oi;jb;wf;rv; hua;yu;yk;yu;co;ir;sa;yt;yk;	0
+扩画	kuo;fg;fg;fg;jr;qi,xi;ux;ry;fg; hua;at;ak;ak;dp;mw;fm;gl;aa;	0
+蓝潮	lan;cm;cm;cj;zd,za;tt;la;aj;cm; chao;do;do;di;kl;eb;kv;if;do;	0
+数据摄取	shu;mw;mw;wl;lj;fk;ph;ov;mw; ju;fg;fk;fj;jo;qr;uc;rn;fk; she;fy;fy;fn;jl;qe;ur;rb;fy; qu;ey;ey;ey,ye;dl;se;qr;bc;ey;	0
+受限模式	shou;vy;py;vy,yb;hl;be;yr;ep;py; xian;eg;eg;eg;bh;nv;ti;bv;eh; mo;md;md;mm;wx;dk;em;sa;ld; shi;yg;yg;gy,yg;dh,ha,ap;im;pu;aa;gg;	0
+身份感知	shen;zc;pp;pp;uu;hh;zs;tm;pp; fen;rf;rd;rf;xi,xu;oh;jp;ww;rd; gan;wx;xx,wx;xx;rn,hn;ip;nh;dg;kx; zhi;uk;uk;uk,ku;eo;or;od;td;uk;	0
+推理钩子	tui;fv;ff;fv;ja;qg;uu;rw;fa; li;wl;wl;wl;ag;mg;nd;gj;wl; gou;jg;js;jg;dp;oi,xi;zk;qq;jv; zi;la;va;aa,vh;aa;nd;hi;bb;va;	0
+弹幕翻译	dan;gu;gl;gd;rs;nj;bn;xu;gd; mu;cj;cj;jm,cj;zy;tb;lr;aj;cj; fan;cx;px;yf;hd,ud;hm;tz;to;fx; yi;yf;yl;yf;cp;iq;su;yc;ya;	0
+禾赛	he;pm;pm,qn;pd,pm;uw,sf;hd;xh;tt;qn; sai;bb;br;bb;im;jo;wo;pf;gr;	0
+近失	jin;zj,zl;zj;zj;uq;yl;tu;rp;zj; shi;pf;pf;pf;ee;ho;th;rw;pf;	0
+
+# 2026-12-17 补充：手动补词（5 词）
+对敲	dui;yc;yc;cy,yc;lk;ei;rk;cf;yc; qiao;wy;wy;gy,pg;il;ye;gh;ym;wy;	0
+扩列	kuo;fg;fg;fg;jr;qi,xi;ux;ry;fg; lie;dd;dd;dd;fi;mn;gp;gq;dd;	0
+闻味	wen;me;me;em,me;ou;lj;aq;ub;me; wei;kw;kw;kw;oe;rd;da;kf;kw;	0
+闻闻味	wen;me;me;em,me;ou;lj;aq;ub;me; wen;me;me;em,me;ou;lj;aq;ub;me; wei;kw;kw;kw;oe;rd;da;kf;kw;	0
+装糖	zhuang;ly;dy;yv;lk;lv;at;uf;dh; tang;mk;mk;mt;lo;fr;pd;oy;mk;	0
+
+# 2026-12-17 补充：手动补词（1 词）
+检疫区	jian;mq;ma;ma,mq;wd;dm;ef;sw;la; yi;bu;by;bu;ml;ke;ar;um;by; qu;kx;kx;ki;dr;sk;nb;aq;kx;	0
 曲彤	qu;kc;la;aa,oa;pd,vp;tw,xw;yq;ma;aa; tong;dp;dp;pd;ou,uu;bh;me;my;dp;	0
 刘明远	liu;wd;wd;dw,wd;ji;yn;vp;yj;wd; ming;oo;oo;oo;vl;ab;ov;je;oo; yuan;zy;ze;zy;uq;yu;mu;fq;ze;	0
 王义为	wang;at;at;aa;aa;mg;nw;gg;at; yi;dx;dx;di,id;hy,yh;ik,xk;ib;yq;dx; wei;ld;dd;dd;hh,uu;ii;ii;o,yl;dd;	0

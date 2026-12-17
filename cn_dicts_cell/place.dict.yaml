@@ -4501,7 +4501,7 @@ T2航站楼	T2;;;;;;;;; hang;;;;;;;;; zhan;vj;vj;vk;ti;hn;io;te;vj; lou;lv;lk;lv
 苏拉河	su;cb;cb;cb;zf;tc;lh;al;cb; la;fl;fl;fl;jb;qt;ui;ru;fl; he;dk;dk;dk;kj,ko;er;kz;is;dk;	1
 藤香馆	teng;cu;cu;ct;zo,zf;te;lk;ae;cu; xiang;ho;ho;ho;uv;ha;xo;tj;ho; guan;ul;uk;ug;gd;nr;qk;qn;ug;	1
 眉公河	mei;uo;vo;om,uo;rs,qs;au;cq;nh;vm; gong;bs;bs;sb,bs;fp;ci;hk;wc;bv; he;dk;dk;dk;kj,ko;er;kz;is;dk;	1
-辨奈河	bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; nai;du;dx;du;xf;kf;mf;df;dx; he;dk;dk;dk;kj,ko;er;kz;is;dk;	1
+辨奈河	bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; nai;du;dx;du;xf;kf;mf;df;dx; he;dk;dk;dk;kj,ko;er;kz;is;dk;	1
 至奈河	zhi;gt;at;tv,vt;dg;mg;yi;gc;at; nai;du;dx;du;xf;kf;mf;df;dx; he;dk;dk;dk;kj,ko;er;kz;is;dk;	1
 过奈河	guo;zc;zc;zc;kq;yi;ku;fp;zc; nai;du;dx;du;xf;kf;mf;df;dx; he;dk;dk;dk;kj,ko;er;kz;is;dk;	1
 而奈河	er;al;al;aa;ee;ml;le;dm;aa; nai;du;dx;du;xf;kf;mf;df;dx; he;dk;dk;dk;kj,ko;er;kz;is;dk;	1
@@ -7190,3 +7190,8 @@ T2航站楼	T2;;;;;;;;; hang;;;;;;;;; zhan;vj;vj;vk;ti;hn;io;te;vj; lou;lv;lk;lv
 
 # 2026-12-15 新增：知乎热榜缺词机构名（1 词）
 芯盟科技	xin;cx;cx;cx;zn;tp;lh;an;cx; meng;om;om;mm;vd,va;at;oa;je;om; ke;hd;hu;hd;uh,us;hj;xj;tu;hu; ji;fv;fy;fv;jl;qe;uc;rf;fy;	0
+
+# 2026-12-17 新增：AIHOT 开放接口语料挖词地名机构（3 词）
+塔姆布勒岭	ta;tk;tk;td,th;go;gr;gd;fa;tk; mu;nm;nm;nm;yh;vi;bk;vx;nm; bu;uj;uj;ju,uj;sy,dy;kb;nr;dm;aj; le;gl;gl;lg,gl;vu;ts;ts;af;cl; ling;us;es;ul;pp,ph;ui;vk;mw;sv;	0
+苏特罗浴场	su;cb;cb;cb;zf;tc;lh;al;cb; te;nc;nc;ns;bk;hi;qk;tr;nc; luo;sx;sx;sx;af;wi;yl;lq;sx; yu;dg;dk;dg;ko;er;kh;iw;dk; chang;tp;tp;ty;gu;gh;ge;fn;tp;	0
+博科尼大学	bo;uc;uc;uc,uf;sk;ji;nk;fg;uc; ke;hd;hu;hd;uh,us;hj;xj;tu;hu; ni;ub;ub;ub;qa;sp;cv;nx;ub; da;ar;un;ad;xx;kk;md;dd;an; xue;xz;xz;dz,zb;ha;fd;kh;ip;ez;	0

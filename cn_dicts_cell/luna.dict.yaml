@@ -3104,7 +3104,7 @@ sort: by_weight
 扃𫔎	jiong;hk;hk;hk;qo;hr,ir;md;yn;hk; jue;jk;jk;jj,jy;do;ob;zd;qc;;	0
 扃门	jiong;hk;hk;hk;qo;hr,ir;md;yn;hk; men;dv;dv;dg;oo;ls;am;uy;dv;	0
 扃关	jiong;hk;hk;hk;qo;hr,ir;md;yn;hk; guan;bt;bt;bt,qd;fx;tk;hm;ud;et;	0
-手写辨似	shou;pf;pl;pa,ub;up;qq;us;rt;pv; xie;by;by;by;id;bm;wf;pg;gy; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; si;rr;rr;ry;xe;oo;jj;wn;rr;	0
+手写辨似	shou;pf;pl;pa,ub;up;qq;us;rt;pv; xie;by;by;by;id;bm;wf;pg;gy; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; si;rr;rr;ry;xe;oo;jj;wn;rr;	0
 手榜	shou;pf;pl;pa,ub;up;qq;us;rt;pv; bang;mf;mf;mp;wf;ds;el;su;lf;	0
 手背朝下	shou;pf;pl;pa,ub;up;qq;us;rt;pv; bei;bo;lo;ob;ll;lb;av;ux;bo; chao;uo;uo;ou,uo;sl;jb;nv;fj;uo; xia;ab;ab;ab,ad;dh;my;fy;gh;ab;	0
 手长的	shou;pf;pl;pa,ub;up;qq;us;rt;pv; chang;pn;pn;pd;uh;po;pc;ta;pn; de;bu;bu,ib;bu;sh;hi,xx;ui;r,rq;bu;	0
@@ -8264,7 +8264,7 @@ sort: by_weight
 辟违	pi;ux;uu;xk;qs;sj;cn;nk;uu; wei;zw;zw;zw;uq;ys;gu;fn;zw;	0
 辟逻	bi;ux;uu;xk;qs;sj;cn;nk;uu; luo;zx;zx;zl;aq;yn;yu;lq;zx;	0
 辟雍	bi;ux;uu;xk;qs;sj;cn;nk;uu; yong;wv;wf;wv;ia;yg;zu;yx;wa;	0
-辨给	bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; ji;sk;sk;sh;eo;vr;id;xw;sk;	0
+辨给	bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; ji;sk;sk;sh;eo;vr;id;xw;sk;	0
 辞给	ci;ux;qu;ux,xu;ss;hj;an;td;qu; ji;sk;sk;sh;eo;vr;id;xw;sk;	0
 辩给	bian;xy;lu;xx,yx;bc,bs;yj;nn;uy;lu; ji;sk;sk;sh;eo;vr;id;xw;sk;	0
 辱抹	ru;ic;ic;ci,ic;rk;mi;fk;df;ic; mo;fw;fm;fm;je;qj;ue;rg;fm;	0
@@ -9420,7 +9420,7 @@ sort: by_weight
 高调照片	gao;wk;wk;wk;io;yr;gg;ym;wk; diao;yk;yk;yv;co;ir;sd;ym;yk; zhao;oh;oh;hv;vn;af;oc;jv;oe; pian;pv;pv;pa,pv;ii,ur;ll,ln;ap;th;pv;	0
 高凤流麦	gao;wk;wk;wk;io;yr;gg;ym;wk; feng;jy;jy;jy;il;he;or;mc;jy; liu;di;dv;di;kr;eu;ko;iy;dv; mo;fw;fw;fw;aj;qe;ah;gt;aw;	0
 髦髫	mao;em;am;im,mb;dr,da;su;pv;de;im; tiao;ek;ak;iv;do;sr;pd;de;ik;	0
-髫辫	tiao;ek;ak;iv;do;sr;pd;de;ik; bian;xs;lu;sx,xx;be,bs;yj;nn;ux;lu;	0
+髫辫	tiao;ek;ak;iv;do;sr;pd;de;ik; bian;xs;lu,ls;sx,xx;be,bs;yj;nn;ux;lu;	0
 发癣	fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy; xian;by;by;bx;mp;kq;ag;uq;by;	0
 髿髿	suo;eu;au;iu;;sh;pt;de;; suo;eu;au;iu;;sh;pt;de;;	0
 鬅鬙	peng;eo;ao;ip;;sb;pv;de;; seng;eo;ao;ic;;sa;po;de;;	0
@@ -14211,10 +14211,10 @@ sort: by_weight
 以为在	yi;lr;vr;rd,ry;re;vo;vj;c,ny;vr; wei;ld;dd;dd;hh,uu;ii;ii;o,yl;dd; zai;ut;ut;ta,ut;dg,sg;kg;ng;d,dh;at;	0
 以目相送	yi;lr;vr;rd,ry;re;vo;vj;c,ny;vr; mu;ke;ka;aa,om,mu;ss;bu;qm;hh;we; xiang;mo;mo;mo;ws;du;eq;sh;lm; song;zt;zt;zg;fq;yk;hu;ud;zd;	0
 以目送情	yi;lr;vr;rd,ry;re;vo;vj;c,ny;vr; mu;ke;ka;aa,om,mu;ss;bu;qm;hh;we; song;zt;zt;zg;fq;yk;hu;ud;zd; qing;xo;xo;xq;nl;pb;hv;ng;xo;	0
-以盲辨色	yi;lr;vr;rd,ry;re;vo;vj;c,ny;vr; mang;wo;wo;ow;is;yu;fq;yn;wm; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; se;db;db;db;gt;nu;xm;qc;eb;	0
+以盲辨色	yi;lr;vr;rd,ry;re;vo;vj;c,ny;vr; mang;wo;wo;ow;is;yu;fq;yn;wm; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; se;db;db;db;gt;nu;xm;qc;eb;	0
 以眦睚杀人	yi;lr;vr;rd,ry;re;vo;vj;c,ny;vr; zi;ob;ob;oc;sa;bp;qv;hh;mb; ya;ot;ot;oy;sg;bg;qg;hd;mt; sha;xm;xm;mi,im;yf;kd,xd;be;qs;xx; ren;pn;pn;pd;ee;oo;jr;w,ww;pn;	0
 以老大自居	yi;lr;vr;rd,ry;re;vo;vj;c,ny;vr; lao;lb;lb;bl,lb;ga;jp;ql;ft;ub; da;ar;un;ad;xx;kk;md;dd;an; zi;po;po;pa,po;ss;hu;oi;th;pm; ju;ug;uk;ug;qo;sr;cc;nd;uk;	0
-以聋辨声	yi;lr;vr;rd,ry;re;vo;vj;c,ny;vr; long;le;le;el,le;su,du;ij;tq;dx;le; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; sheng;tu;up;um;gp;gh;gc;fn;up;	0
+以聋辨声	yi;lr;vr;rd,ry;re;vo;vj;c,ny;vr; long;le;le;el,le;su,du;ij;tq;dx;le; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; sheng;tu;up;um;gp;gh;gc;fn;up;	0
 以致于	yi;lr;vr;rd,ry;re;vo;vj;c,ny;vr; zhi;gw;aw;wv;dj;mk;yh;gc;vw; yu;au;al;aa;ss;md;fn;gf;av;	0
 以色列工党	yi;lr;vr;rd,ry;re;vo;vj;c,ny;vr; se;db;db;db;gt;nu;xm;qc;eb; lie;dd;dd;dd;fi;mn;gp;gq;dd; gong;aa;aa;aa;pp;mm;ug;a,aa;aa; dang;xx;xe;xx,dx,ek;hk;fu;sp;ip;ee;	0
 以蜡代薪	yi;lr;vr;rd,ry;re;vo;vj;c,ny;vr; la;io;io;ix;fv;la;co;ja;io; dai;ry;ry;ry;xa,xh;op;jp;wa;rg; xin;cj;cj;cx;zp;tl;lt;au;cj;	0
@@ -20299,7 +20299,7 @@ sort: by_weight
 剃头挑子	ti;bd;bd;dd;fi;cn;hp;ux;ed; tou;dd;dd;dd;hx;yk,xk;wm;ud;dd; tiao;fv;fd;fv;jh,jf;qo;uw;ri;fv; zi;la;va;aa,vh;aa;nd;hi;bb;va;	0
 剃头担子	ti;bd;bd;dd;fi;cn;hp;ux;ed; tou;dd;dd;dd;hx;yk,xk;wm;ud;dd; dan;fd;fa;fd;jd;qm;uf;rj;fd; zi;la;va;aa,vh;aa;nd;hi;bb;va;	0
 剃头的碰到秃子	ti;bd;bd;dd;fi;cn;hp;ux;ed; tou;dd;dd;dd;hx;yk,xk;wm;ud;dd; de;bu;bu,ib;bu;sh;hi,xx;ui;r,rq;bu; peng;uy;uy;ub;td;mc;mc;du;uy; dao;gd;ad;dv;di;mn;yp;gc;vd; tu;hj;hj;hj;ui;hn;xo;tm;hj; zi;la;va;aa,vh;aa;nd;hi;bb;va;	0
-剃发留辫	ti;bd;bd;dd;fi;cn;hp;ux;ed; fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy; liu;pt;pt;td,tl,lt;uw;hw;bq;qy;pt; bian;xs;lu;sx,xx;be,bs;yj;nn;ux;lu;	0
+剃发留辫	ti;bd;bd;dd;fi;cn;hp;ux;ed; fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy; liu;pt;pt;td,tl,lt;uw;hw;bq;qy;pt; bian;xs;lu,ls;sx,xx;be,bs;yj;nn;ux;lu;	0
 剃发铺	ti;bd;bd;dd;fi;cn;hp;ux;ed; fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy; pu;jf;jf;jf;dh;ob;zn;qg;jf;	0
 剃胡	ti;bd;bd;dd;fi;cn;hp;ux;ed; hu;go;uo;og;sl;jb;cv;de;uo;	0
 则例	ze;bd;kd;bd,db;mi;bn;op;mj;bd; li;rd;rd;rl;xi;on;jp;wg;rd;	0
@@ -40450,7 +40450,7 @@ sort: by_weight
 慎始慎终	shen;xb;xb;xv;nf;pc;hh;nf;xb; shi;nk;nk;nt;yo;vr;bd;vc;nk; shen;xb;xb;xv;nf;pc;hh;nf;xb; zhong;sd;sd;sd;eh;vy;iw;xt;sd;	0
 慎子	shen;xb;xb;xv;nf;pc;hh;nf;xb; zi;la;va;aa,vh;aa;nd;hi;bb;va;	0
 慎微	shen;xb;xb;xv;nf;pc;hh;nf;xb; wei;rj;iw;xw;hj;hk;wh;tm;rw;	0
-慎思明辨	shen;xb;xb;xv;nf;pc;hh;nf;xb; si;tx;tx;tx,xt;wn;wp;qh;ln;tx; ming;oo;oo;oo;vl;ab;ov;je;oo; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu;	0
+慎思明辨	shen;xb;xb;xv;nf;pc;hh;nf;xb; si;tx;tx;tx,xt;wn;wp;qh;ln;tx; ming;oo;oo;oo;vl;ab;ov;je;oo; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu;	0
 慎思笃行	shen;xb;xb;xv;nf;pc;hh;nf;xb; si;tx;tx;tx,xt;wn;wp;qh;ln;tx; du;vm;vm;vm;nz;hm;rn;tc;vm; xing;rd;ii;xd,xi;hj,hp;hn;px;tf;rd;	0
 慎终	shen;xb;xb;xv;nf;pc;hh;nf;xb; zhong;sd;sd;sd;eh;vy;iw;xt;sd;	0
 慎谋能断	shen;xb;xb;xv;nf;pc;hh;nf;xb; mou;ym;ym;ym;cw;id;se;ya;yl; neng;sb;sb;sb;pa;ip;kv;ce;vb; duan;vj;mj;ja,jm,jv;lp;vl;pt;on;vj;	0
@@ -41928,7 +41928,7 @@ sort: by_weight
 打轮头	da;fd;fd;fd;jj;qn;ua;rs;fd; lun;il;ib;il;ta;kp;yj;lw;ib; tou;dd;dd;dd;hx;yk,xk;wm;ud;dd;	0
 打输	da;fd;fd;fd;jj;qn;ua;rs;fd; shu;id;id;iy;ti;kn;yp;lw;id;	0
 打轿	da;fd;fd;fd;jj;qn;ua;rs;fd; jiao;il;il;iq;tp;kl;yp;lt;iq;	0
-打辫子	da;fd;fd;fd;jj;qn;ua;rs;fd; bian;xs;lu;sx,xx;be,bs;yj;nn;ux;lu; zi;la;va;aa,vh;aa;nd;hi;bb;va;	0
+打辫子	da;fd;fd;fd;jj;qn;ua;rs;fd; bian;xs;lu,ls;sx,xx;be,bs;yj;nn;ux;lu; zi;la;va;aa,vh;aa;nd;hi;bb;va;	0
 打迭	da;fd;fd;fd;jj;qn;ua;rs;fd; die;zf;zu;zu;eq;yo;tu;rw;zu;	0
 打通儿	da;fd;fd;fd;jj;qn;ua;rs;fd; tong;zy;zy;zy;pq;yb;ku;ce;zy; er;pv;pv;pg;kk;lu;pe;qt;pv;	0
 打通状	da;fd;fd;fd;jj;qn;ua;rs;fd; tong;zy;zy;zy;pq;yb;ku;ce;zy; zhuang;lq;dq;jq,pq,qp;lb,lh;lk;am;ud;dq;	0
@@ -42660,7 +42660,7 @@ sort: by_weight
 折足覆𫗧	zhe;fj;fj;fj;jp;ql;ut;rr;fj; zu;kz;kr;kv;gg;ro;pu;kh;kr; fu;xw;xw;xf;pj;me;vh;st;xw; su;uu;uu;uu;gf;nl;qx;qn;;	0
 折跟头	zhe;fj;fj;fj;jp;ql;ut;rr;fj; gen;zg;zg;zg;gh;rv;pi;kh;zh; tou;dd;dd;dd;hx;yk,xk;wm;ud;dd;	0
 折身	zhe;fj;fj;fj;jp;ql;ut;rr;fj; shen;zc;pp;pp;uu;hh;zs;tm;pp;	0
-折辨	zhe;fj;fj;fj;jp;ql;ut;rr;fj; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu;	0
+折辨	zhe;fj;fj;fj;jp;ql;ut;rr;fj; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu;	0
 折辩	zhe;fj;fj;fj;jp;ql;ut;rr;fj; bian;xy;lu;xx,yx;bc,bs;yj;nn;uy;lu;	0
 折进	zhe;fj;fj;fj;jp;ql;ut;rr;fj; jin;zj;zj;zj;uq;yt;qu;fj;zj;	0
 折过儿	zhe;fj;fj;fj;jp;ql;ut;rr;fj; guo;zc;zc;zc;kq;yi;ku;fp;zc; er;pv;pv;pg;kk;lu;pe;qt;pv;	0
@@ -47289,7 +47289,7 @@ sort: by_weight
 敌伪军	di;uw;qw;wu,uw;sj;hk,xk;ah;td;qw; wei;rw;rw;rw;xu,xh;os;ji;wy;rw; jun;bi;bi;bi;it;bq;wy;pl;gi;	0
 敌前	di;uw;qw;wu,uw;sj;hk,xk;ah;td;qw; qian;bd;bd;bd,qd;fi;tn;hp;ue;ed;	0
 敌前敌后	di;uw;qw;wu,uw;sj;hk,xk;ah;td;qw; qian;bd;bd;bd,qd;fi;tn;hp;ue;ed; di;uw;qw;wu,uw;sj;hk,xk;ah;td;qw; hou;ik;pk;pk;uo;hr;xd;rg;pk;	0
-敌友辨识密码	di;uw;qw;wu,uw;sj;hk,xk;ah;td;qw; you;uy;uy;yu,uy;dl,sl;ke;nr;dc;ay; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; shi;yv;yb;yv;cf;ic;sh;yk;yb; mi;bu;be;ub,bu;ip;ju;wv;pn;gs; ma;um;um;um;tz;mm;mn;dc;um;	0
+敌友辨识密码	di;uw;qw;wu,uw;sj;hk,xk;ah;td;qw; you;uy;uy;yu,uy;dl,sl;ke;nr;dc;ay; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; shi;yv;yb;yv;cf;ic;sh;yk;yb; mi;bu;be;ub,bu;ip;ju;wv;pn;gs; ma;um;um;um;tz;mm;mn;dc;um;	0
 敌地	di;uw;qw;wu,uw;sj;hk,xk;ah;td;qw; di;ty;ty;ty;gr,ga;gd;ge;f,fb;ty;	0
 敌将	di;uw;qw;wu,uw;sj;hk,xk;ah;td;qw; jiang;lc;dc;dc,jc,pc;lk;li;ak;uq;dc;	0
 敌师	di;uw;qw;wu,uw;sj;hk,xk;ah;td;qw; shi;lj;lj;ab,aj,db,dj;py;lb;pr;jg;aj;	0
@@ -48687,7 +48687,7 @@ sort: by_weight
 易卜生主义	yi;ow;ow;ow;vi,vu;ah;oe;jq;ow; bo;ld;ld;ad;ph;yy;yb;hh;ad; sheng;pf;pf;na;eg;hm;ls;tg;pa; zhu;wt;dw;dw;ig,ha;yg;in;y,yg;wt; yi;dx;dx;di,id;hy,yh;ik,xk;ib;yq;dx;	0
 易可	yi;ow;ow;ow;vi,vu;ah;oe;jq;ow; ke;dk;dk;dk;jj,jo;mr;zk;sk;av;	0
 易司马仪	yi;ow;ow;ow;vi,vu;ah;oe;jq;ow; si;vk;vk;gk,ka;ro;sr;ad;ng;vk; ma;va;va;aa,vh;zz;nm;nm;cn;va; yi;ry;ry;ry;xy,xh;ok,xk;jb;wy;ry;	0
-易图明辨	yi;ow;ow;ow;vi,vu;ah;oe;jq;ow; tu;kd;kd;kd;nh;wy;rw;lt;wd; ming;oo;oo;oo;vl;ab;ov;je;oo; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu;	0
+易图明辨	yi;ow;ow;ow;vi,vu;ah;oe;jq;ow; tu;kd;kd;kd;nh;wy;rw;lt;wd; ming;oo;oo;oo;vl;ab;ov;je;oo; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu;	0
 易堂九子	yi;ow;ow;ow;vi,vu;ah;oe;jq;ow; tang;xt;xt;tk,dt,xt;hg;fg;sg;ip;et; jiu;pv;pv;py;ur;kn;kj;vt;pv; zi;la;va;aa,vh;aa;nd;hi;bb;va;	0
 易墓	yi;ow;ow;ow;vi,vu;ah;oe;jq;ow; mu;ct;ct;tm,ct;zg;tg;lg;aj;ct;	0
 易如翻掌	yi;ow;ow;ow;vi,vu;ah;oe;jq;ow; ru;nk;nk;nk;yo;vr;bd;vk;nk; fan;cx;px;yf;hd,ud;hm;tz;to;fx; zhang;xu;xu;uk,xu,du;hp;fq;su;ip;eu;	0
@@ -48924,7 +48924,7 @@ sort: by_weight
 是只	shi;oz;or;op,ov;ve;ao;ot;j,jg;or; zhi;kb;kb;kb;of;rc;dh;kw;kb;	0
 是非人我	shi;oz;or;op,ov;ve;ao;ot;j,jg;or; fei;ls;la;aa;pu,up;ly;rf;dj;aa; ren;pn;pn;pd;ee;oo;jr;w,ww;pn; wo;ga;pd;pd,pp;ah,ud,ha,ua,uh;hi,zz;tp;q,tr;pg;	0
 是非堆	shi;oz;or;op,ov;ve;ao;ot;j,jg;or; fei;ls;la;aa;pu,up;ly;rf;dj;aa; dui;tv;tf;tv;ga;gg;gu;fw;ta;	0
-是非莫辨	shi;oz;or;op,ov;ve;ao;ot;j,jg;or; fei;ls;la;aa;pu,up;ly;rf;dj;aa; mo;cd;cd;cd,ct;zx;tk;lm;aj;cd; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu;	0
+是非莫辨	shi;oz;or;op,ov;ve;ao;ot;j,jg;or; fei;ls;la;aa;pu,up;ly;rf;dj;aa; mo;cd;cd;cd,ct;zx;tk;lm;aj;cd; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu;	0
 是须	shi;oz;or;op,ov;ve;ao;ot;j,jg;or; xu;py;pr;py,yp;um;ho;ew;ed;pr;	0
 是鱼	shi;oz;or;op,ov;ve;ao;ot;j,jg;or; yu;da;da;da;qq;nm;wv;qg;ea;	0
 是么	shi;oz;or;op,ov;ve;ao;ot;j,jg;or; me;ps;ps;ps;up;hi;tk;tc;pv;	0
@@ -50035,7 +50035,7 @@ sort: by_weight
 有北	you;uo;uo;ou,uo;sl,dl;kb;nv;e,de;ao; bei;lb;lb;ap,bj;la;lp;av;ux;ab;	0
 有南北	you;uo;uo;ou,uo;sl,dl;kb;nv;e,de;ao; nan;ug;ug,ag;ua,uy;ss,sp;jj;ng;fm;uu; bei;lb;lb;ap,bj;la;lp;av;ux;ab;	0
 有去	you;uo;uo;ou,uo;sl,dl;kb;nv;e,de;ao; qu;ts;ts;ts;gp;gi;gk;fc;tv;	0
-有口难辨	you;uo;uo;ou,uo;sl,dl;kb;nv;e,de;ao; kou;la;la;aa;oo;rr;dk;kk;aa; nan;yv;yf;yv;la;eg;ru;cw;ya; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu;	0
+有口难辨	you;uo;uo;ou,uo;sl,dl;kb;nv;e,de;ao; kou;la;la;aa;oo;rr;dk;kk;aa; nan;yv;yf;yv;la;eg;ru;cw;ya; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu;	0
 有可	you;uo;uo;ou,uo;sl,dl;kb;nv;e,de;ao; ke;dk;dk;dk;jj,jo;mr;zk;sk;av;	0
 有司彻	you;uo;uo;ou,uo;sl,dl;kb;nv;e,de;ao; si;vk;vk;gk,ka;ro;sr;ad;ng;vk; che;rd;id;xq;hi,hu;hh;wp;ta;rd;	0
 有名契约	you;uo;uo;ou,uo;sl,dl;kb;nv;e,de;ao; ming;xk;xk;xk;fo;nr;ld;qk;xk; qi;fd;fd;dd;ax;qk;am;dh;fd; yue;su;su;su;eh;vi;ii;xq;su;	0
@@ -50538,7 +50538,7 @@ sort: by_weight
 未亏	wei;am;an;ex,ad;ee;jd;aw;fi;an; kui;ak;ev;ak,eg;ur;ms,xs;ma;fn;ev;	0
 未足为道	wei;am;an;ex,ad;ee;jd;aw;fi;an; zu;kz;kr;kv;gg;ro;pu;kh;kr; wei;ld;dd;dd;hh,uu;ii;ii;o,yl;dd; dao;zz;zz;zu;fq;yu;hu;ut;zm;	0
 未跌反涨	wei;am;an;ex,ad;ee;jd;aw;fi;an; die;zf;zu;zu;ge;ro;ph;kh;zu; fan;iy;py;py;ul;he;xr;rc;py; zhang;di;di;dv;kh;eo;kp;ix;di;	0
-未辨东西	wei;am;an;ex,ad;ee;jd;aw;fi;an; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; dong;ax;ad;ad,qx;df,af;kd;ry;ai;ad; xi;ak,wk;aa;aa;pp;mw;vx;sg;aa;	0
+未辨东西	wei;am;an;ex,ad;ee;jd;aw;fi;an; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; dong;ax;ad;ad,qx;df,af;kd;ry;ai;ad; xi;ak,wk;aa;aa;pp;mw;vx;sg;aa;	0
 未退反进	wei;am;an;ex,ad;ee;jd;aw;fi;an; tui;zg;zg;zg;sq,rq;yv;iu;ve;zh; fan;iy;py;py;ul;he;xr;rc;py; jin;zj;zj;zj;uq;yt;qu;fj;zj;	0
 未遑	wei;am;an;ex,ad;ee;jd;aw;fi;an; huang;zw;zw;zh;sq;yg;uu;rg;zw;	0
 未遑多让	wei;am;an;ex,ad;ee;jd;aw;fi;an; huang;zw;zw;zh;sq;yg;uu;rg;zw; duo;xx;xx;xx;ff;ni;ll;qq;xx; rang;yu;yu;yu;cu,cd;im;sf;yh;yu;	0
@@ -62206,7 +62206,7 @@ sort: by_weight
 王健	wang;at;at;aa;aa;mg;nw;gg;at; jian;ry;rz;rj;xq;oq;ju;wv;rj;	0
 王杰胜	wang;at;at;aa;aa;mg;nw;gg;at; jie;mh;mh;hm,mh;wn;df;ec;so;le; sheng;ou;ou;ou;la,lg;bm;vl;et;ou;	0
 王全	wang;at;at;aa;aa;mg;nw;gg;at; quan;rw;rw;rw;ea;og;jn;wg;rw;	0
-王八辫儿	wang;at;at;aa;aa;mg;nw;gg;at; ba;pn;pn;pd;ff;ho;hb;wt;pn; bian;xs;lu;sx,xx;be,bs;yj;nn;ux;lu; er;pv;pv;pg;kk;lu;pe;qt;pv;	0
+王八辫儿	wang;at;at;aa;aa;mg;nw;gg;at; ba;pn;pn;pd;ff;ho;hb;wt;pn; bian;xs;lu,ls;sx,xx;be,bs;yj;nn;ux;lu; er;pv;pv;pg;kk;lu;pe;qt;pv;	0
 王制	wang;at;at;aa;aa;mg;nw;gg;at; zhi;nd;pd;dg,dv;bi;hn;qp;rm;pd;	0
 王功	wang;at;at;aa;aa;mg;nw;gg;at; gong;gl;gl;gl,lg;pu;ms;us;al;gl;	0
 王化	wang;at;at;aa;aa;mg;nw;gg;at; hua;rb;rb;rb;xa;op;jv;wx;rb;	0
@@ -65301,7 +65301,7 @@ sort: by_weight
 盘让	pan;vm;vm;mv,vm;td,ta;ht;ia;te;vm; rang;yu;yu;yu;cu,cd;im;sf;yh;yu;	0
 盘谷	pan;vm;vm;mv,vm;td,ta;ht;ia;te;vm; gu;bk;bk;bk,kr;fo;cr;hg;ww;bk;	0
 盘蹲	pan;vm;vm;mv,vm;td,ta;ht;ia;te;vm; dun;zc;zc;zz;gk;ri;pk;kh;zc;	0
-盘辫子	pan;vm;vm;mv,vm;td,ta;ht;ia;te;vm; bian;xs;lu;sx,xx;be,bs;yj;nn;ux;lu; zi;la;va;aa,vh;aa;nd;hi;bb;va;	0
+盘辫子	pan;vm;vm;mv,vm;td,ta;ht;ia;te;vm; bian;xs;lu,ls;sx,xx;be,bs;yj;nn;ux;lu; zi;la;va;aa,vh;aa;nd;hi;bb;va;	0
 盘回	pan;vm;vm;mv,vm;td,ta;ht;ia;te;vm; hui;kk;kk;kk;no;wr;rd;lk;wk;	0
 盘逸	pan;vm;vm;mv,vm;td,ta;ht;ia;te;vm; yi;zt;zd;zt;gq;yi;wu;qk;zt;	0
 盘运	pan;vm;vm;mv,vm;td,ta;ht;ia;te;vm; yun;zy;zs;zy;uq;yi;bu;fc;zv;	0
@@ -65916,7 +65916,7 @@ sort: by_weight
 眼语	yan;og;og;og;sh;bv;qi;hv;mh; yu;yk;yk;yw;co;ir;sd;yg;yk;	0
 眼识	yan;og;og;og;sh;bv;qi;hv;mh; shi;yv;yb;yv;cf;ic;sh;yk;yb;	0
 眼跳动	yan;og;og;og;sh;bv;qi;hv;mh; tiao;zv;zd;zv;gh,gf;ro;pw;kh;zv; dong;yl;el;ly,yl;uu;ms;bs;fc;el;	0
-眼辨	yan;og;og;og;sh;bv;qi;hv;mh; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu;	0
+眼辨	yan;og;og;og;sh;bv;qi;hv;mh; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu;	0
 眼迷心荡	yan;og;og;og;sh;bv;qi;hv;mh; mi;zm;zm;zm;lq;yd;pu;op;zm; xin;dd;dd;dd;nn;pp;hx;ny;dd; dang;cp;cp;ct;zu;th;le;ai;ct;	0
 眼过劳	yan;og;og;og;sh;bv;qi;hv;mh; guo;zc;zc;zc;kq;yi;ku;fp;zc; lao;cl;cl;cl,lb;zu;ts;ls;ap;cl;	0
 眼门	yan;og;og;og;sh;bv;qi;hv;mh; men;dv;dv;dg;oo;ls;am;uy;dv;	0
@@ -68347,7 +68347,7 @@ sort: by_weight
 空间的	kong;bg;bg;xg,bg;ip;jm;eu;pw;gg; jian;mo;mo;mo,om;ov;la;ao;uj;mo; de;bu;bu,ib;bu;sh;hi,xx;ui;r,rq;bu;	0
 空间美	kong;bg;bg;xg,bg;ip;jm;eu;pw;gg; jian;mo;mo;mo,om;ov;la;ao;uj;mo; mei;yd;yd;dy,yd;fx;tk;gm;ug;ed;	0
 空闺独守	kong;bg;bg;xg,bg;ip;jm;eu;pw;gg; gui;mt;mt;mg;og;lg;ag;uf;mt; du;qi;qi;qi;bf;ki;mc;qt;qi; shou;bc;bc;bc;ik;ji;wk;pf;gc;	0
-空防辨识圈	kong;bg;bg;xg,bg;ip;jm;eu;pw;gg; fang;ef;ef;ef;bf;ns;tl;by;ef; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; shi;yv;yb;yv;cf;ic;sh;yk;yb; quan;kv;kv;kj;nt;wu;rz;lu;wv;	0
+空防辨识圈	kong;bg;bg;xg,bg;ip;jm;eu;pw;gg; fang;ef;ef;ef;bf;ns;tl;by;ef; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; shi;yv;yb;yv;cf;ic;sh;yk;yb; quan;kv;kv;kj;nt;wu;rz;lu;wv;	0
 空集合	kong;bg;bg;xg,bg;ip;jm;eu;pw;gg; ji;rm;rm;mv,vm;xw;od;ue;wy;rl; he;rk;rk;rk;eo;or;jd;wg;rk;	0
 空头事	kong;bg;bg;xg,bg;ip;jm;eu;pw;gg; tou;dd;dd;dd;hx;yk,xk;wm;ud;dd; shi;gy;al;aa;dp;jn;fb;gk;av;	0
 空头堡	kong;bg;bg;xg,bg;ip;jm;eu;pw;gg; tou;dd;dd;dd;hx;yk,xk;wm;ud;dd; bao;rt;rt;tb;xg;og;jg;wk;rt;	0
@@ -69140,7 +69140,7 @@ sort: by_weight
 答询	da;vk;vk;vh;no;hr;rd;tw;vk; xun;yo;yo;yx;cv;ia;so;yq;yo;	0
 答话机	da;vk;vk;vh;no;hr;rd;tw;vk; hua;yu;yk;yu;co;ir;sa;yt;yk; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
 答语	da;vk;vk;vh;no;hr;rd;tw;vk; yu;yk;yk;yw;co;ir;sd;yg;yk;	0
-答辨	da;vk;vk;vh;no;hr;rd;tw;vk; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu;	0
+答辨	da;vk;vk;vh;no;hr;rd;tw;vk; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu;	0
 答辞	da;vk;vk;vh;no;hr;rd;tw;vk; ci;ux;qu;ux,xu;ss;hj;an;td;qu;	0
 答飒	da;vk;vk;vh;no;hr;rd;tw;vk; sa;lf;lx;fl,lf;by;yk;ib;um;lx;	0
 策勒	ce;vu;vn;vc;nh;hb;rm;tg;vn; lei;gl;gl;lg,gl;vu;ts;ts;af;cl;	0
@@ -74878,7 +74878,7 @@ sort: by_weight
 自动档	zi;po;po;pa,po;ss;hu;oi;th;pm; dong;yl;el;ly,yl;uu;ms;bs;fc;el; dang;me;me;md;ws;dm;eb;si;ld;	0
 自动翻译机	zi;po;po;pa,po;ss;hu;oi;th;pm; dong;yl;el;ly,yl;uu;ms;bs;fc;el; fan;cx;px;yf;hd,ud;hm;tz;to;fx; yi;yf;yl;yf;cp;iq;su;yc;ya; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
 自动资料处理系统	zi;po;po;pa,po;ss;hu;oi;th;pm; dong;yl;el;ly,yl;uu;ms;bs;fc;el; zi;db;dr;bc;fm;io;wo;uq;dr; liao;md;mu;md;ls,lh;fj;pj;ou;mu; chu;wb;wb;wb;jh,uh;ho,hy,xy;hy;th;wb; li;wl;wl;wl;ag;mg;nd;gj;wl; xi;px;px;ps;uf;hf;ti;tx;px; tong;sy;se;si;ek;vu;ip;xy;se;	0
-自动辨识	zi;po;po;pa,po;ss;hu;oi;th;pm; dong;yl;el;ly,yl;uu;ms;bs;fc;el; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; shi;yv;yb;yv;cf;ic;sh;yk;yb;	0
+自动辨识	zi;po;po;pa,po;ss;hu;oi;th;pm; dong;yl;el;ly,yl;uu;ms;bs;fc;el; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; shi;yv;yb;yv;cf;ic;sh;yk;yb;	0
 自动防止辐射程序	zi;po;po;pa,po;ss;hu;oi;th;pm; dong;yl;el;ly,yl;uu;ms;bs;fc;el; fang;ef;ef;ef;bf;ns;tl;by;ef; zhi;lb,la,ba;la;aa;rr;ym;si;hh;ua; fu;it;it;if,it;tw;kw;yq;lg;it; she;uc;uc;cu,uc;uk;hi;zk;tm;uc; cheng;hw;hw;hi;ua;hg;xn;tk;hw; xu;gy;gl;gy;rp;in;xi;yc;gy;	0
 自动电话	zi;po;po;pa,po;ss;hu;oi;th;pm; dong;yl;el;ly,yl;uu;ms;bs;fc;el; dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; hua;yu;yk;yu;co;ir;sa;yt;yk;	0
 自动电话交换机	zi;po;po;pa,po;ss;hu;oi;th;pm; dong;yl;el;ly,yl;uu;ms;bs;fc;el; dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; hua;yu;yk;yu;co;ir;sa;yt;yk; jiao;wf;wx;li,wf,df;iy;yk;ab;uq;wx; huan;fr;fd;fh;jx,je;qk,xk;um;rq;fd; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
@@ -76893,7 +76893,7 @@ sort: by_weight
 菽水之养	shu;cy;cy;cu;zl;te;lr;ah;cy; shui;ln;ln;ad,uv;oo;ee;ks;ii;vn; zhi;dn;dn;dd;hh;io;ri;pp;dn; yang;yl;yl;ya,yd;fp;tl;gp;ud;ea;	0
 菽糜	shu;cy;cy;cu;zl;te;lr;ah;cy; mi;gm;gm;mm;dl,rl;id;zp;ys;gm;	0
 菽麦	shu;cy;cy;cu;zl;te;lr;ah;cy; mai;fw;fw;fw;aj;qe;ah;gt;aw;	0
-菽麦不辨	shu;cy;cy;cu;zl;te;lr;ah;cy; mai;fw;fw;fw;aj;qe;ah;gt;aw; bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu;	0
+菽麦不辨	shu;cy;cy;cu;zl;te;lr;ah;cy; mai;fw;fw;fw;aj;qe;ah;gt;aw; bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu;	0
 萁服	qi;cb;cb;cq;zf;tc;lh;aa;cb; fu;oy;oy;oy;ll;be;vr;eb;oy;	0
 萁豆	qi;cb;cb;cq;zf;tc;lh;aa;cb; dou;ab;aa;aa,aq;dd;mt;zd;gk;aa;	0
 萃然	cui;cu;cu;cz;zs;tj;ln;ay;cu; ran;xh;ph;hq;fn,un;bf;vc;qd;pe;	0
@@ -77310,7 +77310,7 @@ sort: by_weight
 蒜茸钳	suan;cu;cx;cs,cu;zf;tf;lf;af;cx; rong;ce;ce;ce;zu;tj;lq;ab;ce; qian;jg;jg;jg;dv;om;zz;qa;jg;	0
 蒜蓉油菜	suan;cu;cx;cs,cu;zf;tf;lf;af;cx; rong;cg;ck;cr;zo;tr;lh;ap;ck; you;dy;dy;dy;kp;ew;kd;im;dy; cai;cc;cm;cc;zw;td;le;ae;cl;	0
 蒜蓉荳角	suan;cu;cx;cs,cu;zf;tf;lf;af;cx; rong;cg;ck;cr;zo;tr;lh;ap;ck; dou;cb;ca;cd;;tt;lz;ag;; jiao;dy;dy;dy;gp;ng,nq;xt;qe;ey;	0
-蒜辫子	suan;cu;cx;cs,cu;zf;tf;lf;af;cx; bian;xs;lu;sx,xx;be,bs;yj;nn;ux;lu; zi;la;va;aa,vh;aa;nd;hi;bb;va;	0
+蒜辫子	suan;cu;cx;cs,cu;zf;tf;lf;af;cx; bian;xs;lu,ls;sx,xx;be,bs;yj;nn;ux;lu; zi;la;va;aa,vh;aa;nd;hi;bb;va;	0
 蒜发	suan;cu;cx;cs,cu;zf;tf;lf;af;cx; fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy;	0
 莅官	li;cl;cl;cw;zb;tt;li;aw;cl; guan;bl;bk;bg,bk;id;jr;wk;pn;ga;	0
 莅止	li;cl;cl;cw;zb;tt;li;aw;cl; zhi;lb,la,ba;la;aa;rr;ym;si;hh;ua;	0
@@ -77688,7 +77688,7 @@ sort: by_weight
 萧艾	xiao;cb;cs;cs;zf;tl;lh;av;cs; ai;cx;cx;ci;zy;tk,xk;lb;aq;cx;	0
 萧万长	xiao;cb;cs;cs;zf;tl;lh;av;cs; wan;av;ap;ag,ap;du;ms;fp;dn;ap; zhang;pn;pn;pd;uh;po;pc;ta;pn;	0
 萧参	xiao;cb;cs;cs;zf;tl;lh;av;cs; can;sp;sp;sp;pu;ih;ke;cd;vp;	0
-萧兰不辨真	xiao;cb;cs;cs;zf;tl;lh;av;cs; lan;bs;bs;bs,qe;fu;tm;ht;uf;es; bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; zhen;ub;ub;uj;sf;jc;nh;fh;ub;	0
+萧兰不辨真	xiao;cb;cs;cs;zf;tl;lh;av;cs; lan;bs;bs;bs,qe;fu;tm;ht;uf;es; bu;ab;ad;ad,ax;dh,df;mf;cb;i,gi;ad; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; zhen;ub;ub;uj;sf;jc;nh;fh;ub;	0
 萧郎	xiao;cb;cs;cs;zf;tl;lh;av;cs; lang;le;de;el;hb;il;it;yv;de;	0
 萧飒	xiao;cb;cs;cs;zf;tl;lh;av;cs; sa;lf;lx;fl,lf;by;yk;ib;um;lx;	0
 萧斋	xiao;cb;cs;cs;zf;tl;lh;av;cs; zhai;we;we;we;je;yl;vl;yd;we;	0
@@ -80487,7 +80487,7 @@ sort: by_weight
 解诂	jie;dn;dn;jn;gb;nq;xq;qe;en; gu;yg;yk;yg;co;ir;sc;yd;yk;	0
 解说法	jie;dn;dn;jn;gb;nq;xq;qe;en; shuo;yx;ye;yd;ck;iu;sp;yu;ye; fa;dq;ds;dq;kp;ei;kk;if;dv;	0
 解译	jie;dn;dn;jn;gb;nq;xq;qe;en; yi;yf;yl;yf;cp;iq;su;yc;ya;	0
-解辫	jie;dn;dn;jn;gb;nq;xq;qe;en; bian;xs;lu;sx,xx;be,bs;yj;nn;ux;lu;	0
+解辫	jie;dn;dn;jn;gb;nq;xq;qe;en; bian;xs;lu,ls;sx,xx;be,bs;yj;nn;ux;lu;	0
 解送犯人	jie;dn;dn;jn;gb;nq;xq;qe;en; song;zt;zt;zg;fq;yk;hu;ud;zd; fan;qv;qv;qe;bt;ku;mz;qt;qv; ren;pn;pn;pd;ee;oo;jr;w,ww;pn;	0
 解道	jie;dn;dn;jn;gb;nq;xq;qe;en; dao;zz;zz;zu;fq;yu;hu;ut;zm;	0
 解酲	jie;dn;dn;jn;gb;nq;xq;qe;en; cheng;yw;yw;yi;pa;mg;yn;sg;yw;	0
@@ -81745,7 +81745,7 @@ sort: by_weight
 论评	lun;yl;yb;yl;ca;ip;sj;yw;yb; ping;yp;yp;yp;cs,cf;ij;sh;yg;yu;	0
 论谈	lun;yl;yb;yl;ca;ip;sj;yw;yb; tan;yh;yh;yy;ct;if;sc;yo;yh;	0
 论赞	lun;yl;yb;yl;ca;ip;sj;yw;yb; zan;nb;nr;bx;bm;ho;qo;tf;xr;	0
-论辨	lun;yl;yb;yl;ca;ip;sj;yw;yb; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu;	0
+论辨	lun;yl;yb;yl;ca;ip;sj;yw;yb; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu;	0
 论量	lun;yl;yb;yl;ca;ip;sj;yw;yb; liang;ol;ol;ol;vg;ag;od;jg;dl;	0
 论头	lun;yl;yb;yl;ca;ip;sj;yw;yb; tou;dd;dd;dd;hx;yk,xk;wm;ud;dd;	0
 谀墓	yu;yr;yy;yy;ce;io;sj;yv;yy; mu;ct;ct;tm,ct;zg;tg;lg;aj;ct;	0
@@ -84566,7 +84566,7 @@ sort: by_weight
 跷起	qiao;zw;zw;zy;gk;ru;pp;kh;ze; qi;tj;tj;zj;qt,gt;gu;pv;fh;tj;	0
 跷起来	qiao;zw;zw;zy;gk;ru;pp;kh;ze; qi;tj;tj;zj;qt,gt;gu;pv;fh;tj; lai;am;an;am,wb;uf,ef,dl;dt;ah;go;an;	0
 跷跷	qiao;zw;zw;zy;gk;ru;pp;kh;ze; qiao;zw;zw;zy;gk;ru;pp;kh;ze;	0
-跷辫子	qiao;zw;zw;zy;gk;ru;pp;kh;ze; bian;xs;lu;sx,xx;be,bs;yj;nn;ux;lu; zi;la;va;aa,vh;aa;nd;hi;bb;va;	0
+跷辫子	qiao;zw;zw;zy;gk;ru;pp;kh;ze; bian;xs;lu,ls;sx,xx;be,bs;yj;nn;ux;lu; zi;la;va;aa,vh;aa;nd;hi;bb;va;	0
 跷过	qiao;zw;zw;zy;gk;ru;pp;kh;ze; guo;zc;zc;zc;kq;yi;ku;fp;zc;	0
 𫏋脚	jue;zl;;zq;;rl;pp;;; jiao;oe;oe;oq;lb;bl;vz;ef;oe;	0
 蹼轮汽船	pu;zf;zn;zd,zf,zp;ge,gx;ro;pi;kh;zn; lun;il;ib;il;ta;kp;yj;lw;ib; qi;dq;dq;dq;ks;en;kv;ir;dq; chuan;vk;vk;vk;to;hr;id;te;vk;	0
@@ -85450,21 +85450,21 @@ sort: by_weight
 办桌	ban;lb;ld;lb;uf;kc;sh;lw;ld; zhuo;bm;lm;mo,bm;pw;yd;ye;hj;al;	0
 办稿	ban;lb;ld;lb;uf;kc;sh;lw;ld; gao;hk;hk;hg;uo;hb;xg;ty;hk;	0
 办罪	ban;lb;ld;lb;uf;kc;sh;lw;ld; zui;sf;sf;sf;au;wy;yr;ld;sf;	0
-辨向	bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; xiang;pk;pk;pk;uo;hr;td;tm;pk;	0
-辨味	bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; wei;kw;kw;kw;oe;rd;da;kf;kw;	0
-辨复	bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; fu;pw;pw;pw,rw,wo;ej;oe;eh;tj;pw;	0
-辨志	bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; zhi;tx;ux;ux,xu;gn;gp;gh;fn;ux;	0
-辨折	bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; zhe;fj;fj;fj;jp;ql;ut;rr;fj;	0
-辨敏	bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; min;pw;pw;wm;ej;ok;eh;tx;mw;	0
-辨本	bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; ben;ma;aa;aa,ma;wd;dm;ef;sg;aa;	0
-辨正	bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; zheng;av;av;av;dr;mm;fs;gh;av;	0
-辨白	bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; bai;po;po;pa,po;ss;ha;ub;rr;po;	0
-辨章	bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; zhang;lu;lu;lz;bs,cs;yj;xn;uj;lu;	0
-辨处	bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; chu;wb;wb;wb;jh,uh;ho,hy,xy;hy;th;wb;	0
-辨裁	bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; cai;gy;uy;gy,yg;sk,ha,sh,gh;jv;nt;fa;hg;	0
-辨核	bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; he;mr;mr;mh;we,wh;do;ek;sy;lr;	0
-辨论	bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; lun;yl;yb;yl;ca;ip;sj;yw;yb;	0
-辨驳	bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; bo;mx;mx;my;zy;nk;nb;cq;mx;	0
+辨向	bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; xiang;pk;pk;pk;uo;hr;td;tm;pk;	0
+辨味	bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; wei;kw;kw;kw;oe;rd;da;kf;kw;	0
+辨复	bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; fu;pw;pw;pw,rw,wo;ej;oe;eh;tj;pw;	0
+辨志	bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; zhi;tx;ux;ux,xu;gn;gp;gh;fn;ux;	0
+辨折	bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; zhe;fj;fj;fj;jp;ql;ut;rr;fj;	0
+辨敏	bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; min;pw;pw;wm;ej;ok;eh;tx;mw;	0
+辨本	bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; ben;ma;aa;aa,ma;wd;dm;ef;sg;aa;	0
+辨正	bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; zheng;av;av;av;dr;mm;fs;gh;av;	0
+辨白	bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; bai;po;po;pa,po;ss;ha;ub;rr;po;	0
+辨章	bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; zhang;lu;lu;lz;bs,cs;yj;xn;uj;lu;	0
+辨处	bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; chu;wb;wb;wb;jh,uh;ho,hy,xy;hy;th;wb;	0
+辨裁	bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; cai;gy;uy;gy,yg;sk,ha,sh,gh;jv;nt;fa;hg;	0
+辨核	bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; he;mr;mr;mh;we,wh;do;ek;sy;lr;	0
+辨论	bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; lun;yl;yb;yl;ca;ip;sj;yw;yb;	0
+辨驳	bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; bo;mx;mx;my;zy;nk;nb;cq;mx;	0
 辞修	ci;ux;qu;ux,xu;ss;hj;an;td;qu; xiu;rp;rp;rp;xu;oh;je;wh;rp;	0
 辞典学	ci;ux;qu;ux,xu;ss;hj;an;td;qu; dian;qb;lb;ba,bd;pf;tc;ih;ma;ab; xue;xz;xz;dz,zb;ha;fd;kh;ip;ez;	0
 辞典派	ci;ux;qu;ux,xu;ss;hj;an;td;qu; dian;qb;lb;ba,bd;pf;tc;ih;ma;ab; pai;dy;dn;dp;kh;ev;kt;ir;dh;	0
@@ -85500,9 +85500,9 @@ sort: by_weight
 辞灵	ci;ux;qu;ux,xu;ss;hj;an;td;qu; ling;eh;eh;hx,xh;st;sf;bc;vo;vh;	0
 辞头	ci;ux;qu;ux,xu;ss;hj;an;td;qu; tou;dd;dd;dd;hx;yk,xk;wm;ud;dd;	0
 辞馆	ci;ux;qu;ux,xu;ss;hj;an;td;qu; guan;ul;uk;ug;gd;nr;qk;qn;ug;	0
-辫儿	bian;xs;lu;sx,xx;be,bs;yj;nn;ux;lu; er;pv;pv;pg;kk;lu;pe;qt;pv;	0
-辫穗头	bian;xs;lu;sx,xx;be,bs;yj;nn;ux;lu; sui;hx;hx;hh;un;hp;xh;tg;hx; tou;dd;dd;dd;hx;yk,xk;wm;ud;dd;	0
-辫发	bian;xs;lu;sx,xx;be,bs;yj;nn;ux;lu; fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy;	0
+辫儿	bian;xs;lu,ls;sx,xx;be,bs;yj;nn;ux;lu; er;pv;pv;pg;kk;lu;pe;qt;pv;	0
+辫穗头	bian;xs;lu,ls;sx,xx;be,bs;yj;nn;ux;lu; sui;hx;hx;hh;un;hp;xh;tg;hx; tou;dd;dd;dd;hx;yk,xk;wm;ud;dd;	0
+辫发	bian;xs;lu,ls;sx,xx;be,bs;yj;nn;ux;lu; fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy;	0
 辩人	bian;xy;lu;xx,yx;bc,bs;yj;nn;uy;lu; ren;pn;pn;pd;ee;oo;jr;w,ww;pn;	0
 辩冤	bian;xy;lu;xx,yx;bc,bs;yj;nn;uy;lu; yuan;bt;bd;bt;ih;bi;ww;pq;gt;	0
 辩别	bian;xy;lu;xx,yx;bc,bs;yj;nn;uy;lu; bie;kd;kd;dl;oi;rn,xn;dp;kl;kd;	0
@@ -89800,7 +89800,7 @@ sort: by_weight
 鉴古推今	jian;lj;lj;jv;pd,pf;lc;pz;jt;aj; gu;uk;uk;uk;so;jr;cg;dg;uk; tui;fv;ff;fv;ja;qg;uu;rw;fa; jin;rv;rv;ra,rv;er;on;ja;wy;rv;	0
 鉴核	jian;lj;lj;jv;pd,pf;lc;pz;jt;aj; he;mr;mr;mh;we,wh;do;ek;sy;lr;	0
 鉴核备查	jian;lj;lj;jv;pd,pf;lc;pz;jt;aj; he;mr;mr;mh;we,wh;do;ek;sy;lr; bei;wt;wt;wt;jw;hw;hq;tl;wt; cha;md;ma;md;wd;dm;ef;sj;ld;	0
-鉴毛辨色	jian;lj;lj;jv;pd,pf;lc;pz;jt;aj; mao;pv;pv;pg;ur,ua;hu;vm;tf;pv; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; se;db;db;db;gt;nu;xm;qc;eb;	0
+鉴毛辨色	jian;lj;lj;jv;pd,pf;lc;pz;jt;aj; mao;pv;pv;pg;ur,ua;hu;vm;tf;pv; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; se;db;db;db;gt;nu;xm;qc;eb;	0
 鉴泉	jian;lj;lj;jv;pd,pf;lc;pz;jt;aj; quan;bu;bu;bu,ub;so;he;uk;ri;bu;	0
 鉴照	jian;lj;lj;jv;pd,pf;lc;pz;jt;aj; zhao;oh;oh;hv;vn;af;oc;jv;oe;	0
 鉴相	jian;lj;lj;jv;pd,pf;lc;pz;jt;aj; xiang;mo;mo;mo;ws;du;eq;sh;lm;	0
@@ -91667,7 +91667,7 @@ sort: by_weight
 隶篆	li;yu;vn;ad,vd,vu,yd;rf,ro,so;le;bk;vi;vn; zhuan;vu;vu;vt,vu;nh;ho;rj;tx;vn;	0
 隶草	li;yu;vn;ad,vd,vu,yd;rf,ro,so;le;bk;vi;vn; cao;cu;cu;cz;zs;tj;ln;aj;cu;	0
 隶变	li;yu;vn;ad,vd,vu,yd;rf,ro,so;le;bk;vi;vn; bian;wy;wy;wy,yy;il;ye;zr;yo;wy;	0
-隶辨	li;yu;vn;ad,vd,vu,yd;rf,ro,so;le;bk;vi;vn; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu;	0
+隶辨	li;yu;vn;ad,vd,vu,yd;rf,ro,so;le;bk;vi;vn; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu;	0
 隶农	li;yu;vn;ad,vd,vu,yd;rf,ro,so;le;bk;vi;vn; nong;by;dn;by,ny;ih;hv;wt;pe;dh;	0
 隶释	li;yu;vn;ad,vd,vu,yd;rf,ro,so;le;bk;vi;vn; shi;cf;pl;pf,bf;hp,up;hq;tu;to;pa;	0
 只字片纸	zhi;kb;kb;kb;of;rc;dh;kw;kb; zi;bz;bz;bz;ia;jd;wh;pb;gz; pian;pv;pv;pa,pv;ii,ur;ll,ln;ap;th;pv; zhi;su;su;su;er,eh;vp;ib;xq;su;	0
@@ -92455,7 +92455,7 @@ sort: by_weight
 电脑兵棋	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; nao;ox;ok;ox;lp,ly;bk;vm;ey;ox; bing;qb;qb;qb;uf;oc;th;rg;qb; qi;mb;mb;mq;wf;dc;eh;sa;lb;	0
 电脑化会议	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; nao;ox;ok;ox;lp,ly;bk;vm;ey;ox; hua;rb;rb;rb;xa;op;jv;wx;rb; hui;ry;rs;ry;ep;oi;jb;wf;rv; yi;yy;yy;yy;ch,cy;ik;sb;yy;yy;	0
 电脑图书出版业	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; nao;ox;ok;ox;lp,ly;bk;vm;ey;ox; tu;kd;kd;kd;nh;wy;rw;lt;wd; shu;vd;vd;ad,vd;rh;is;ai;nn;vd; chu;uu;vk;ck,aa;pp;uu;sm;bm;va; ban;py;py;pf;ul;le,xe;ar;th;py; ye;la;la;aa;pd,hd;tc,xc;cy;og;aa;	0
-电脑字形辨识	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; nao;ox;ok;ox;lp,ly;bk;vm;ey;ox; zi;bz;bz;bz;ia;jd;wh;pb;gz; xing;kp;kp;pk;uu;mh;fe;ga;kp; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; shi;yv;yb;yv;cf;ic;sh;yk;yb;	0
+电脑字形辨识	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; nao;ox;ok;ox;lp,ly;bk;vm;ey;ox; zi;bz;bz;bz;ia;jd;wh;pb;gz; xing;kp;kp;pk;uu;mh;fe;ga;kp; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; shi;yv;yb;yv;cf;ic;sh;yk;yb;	0
 电脑孤儿	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; nao;ox;ok;ox;lp,ly;bk;vm;ey;ox; gu;zg;zg;zg;ah;no;hy;br;zg; er;pv;pv;pg;kk;lu;pe;qt;pv;	0
 电脑导航磁碟	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; nao;ox;ok;ox;lp,ly;bk;vm;ey;ox; dao;sc;sc;cs,sc;tk;ri;vk;nf;vc; hang;vj;vj;vk;ti;hn;io;te;vj; ci;uy;uy;uz;tp;mi;mi;du;us; die;um;um;um,uy;tw;md;me;da;ul;	0
 电脑彩喷	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; nao;ox;ok;ox;lp,ly;bk;vm;ey;ox; cai;cp;pp;pc;hu;bh;ye;es;pp; pen;kb;kr;kb;om;ro;do;kf;kr;	0
@@ -92484,7 +92484,7 @@ sort: by_weight
 电脑词典	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; nao;ox;ok;ox;lp,ly;bk;vm;ey;ox; ci;yk;yk;ys;co;ir;sd;yn;yk; dian;qb;lb;ba,bd;pf;tc;ih;ma;ab;	0
 电脑语言	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; nao;ox;ok;ox;lp,ly;bk;vm;ey;ox; yu;yk;yk;yw;co;ir;sd;yg;yk; yan;wk;wk;da,dk,wk;cc,io;yr;sy;yy;wk;	0
 电脑语音处理	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; nao;ox;ok;ox;lp,ly;bk;vm;ey;ox; yu;yk;yk;yw;co;ir;sd;yg;yk; yin;lo;lo;lo;cc,bv;ya;xy;uj;lo; chu;wb;wb;wb;jh,uh;ho,hy,xy;hy;th;wb; li;wl;wl;wl;ag;mg;nd;gj;wl;	0
-电脑语音辨识	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; nao;ox;ok;ox;lp,ly;bk;vm;ey;ox; yu;yk;yk;yw;co;ir;sd;yg;yk; yin;lo;lo;lo;cc,bv;ya;xy;uj;lo; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; shi;yv;yb;yv;cf;ic;sh;yk;yb;	0
+电脑语音辨识	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; nao;ox;ok;ox;lp,ly;bk;vm;ey;ox; yu;yk;yk;yw;co;ir;sd;yg;yk; yin;lo;lo;lo;cc,bv;ya;xy;uj;lo; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; shi;yv;yb;yv;cf;ic;sh;yk;yb;	0
 电脑咨询	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; nao;ox;ok;ox;lp,ly;bk;vm;ey;ox; zi;dk;dk;kc;fo;ir,mr;wd;uq;dk; xun;yo;yo;yx;cv;ia;so;yq;yo;	0
 电脑读卡机	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; nao;ox;ok;ox;lp,ly;bk;vm;ey;ox; du;yd;yd;ym;ce,cx;ik;sm;yf;yd; ka;ub;ub;bx,ub;ph;yy;yy;hh;ub; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
 电脑软体	dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; nao;ox;ok;ox;lp,ly;bk;vm;ey;ox; ruan;iq;ir;iq;te;ko;ye;lq;ir; ti;rb;rb;rb;xd;om;jf;ws;rb;	0

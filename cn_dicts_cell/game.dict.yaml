@@ -73826,7 +73826,7 @@ use_preset_vocabulary: false
 蝙蝠爪	bian;ic;ic;ib;fj,fd;lb;ci;jy;ic; fu;it;it;if,it;fw;lw;cq;jg;it; zhao;in;pn;pd;uh;ho;ya;rh;pn;	1
 边乐	bian;zl;zl;zl;uq;ys;su;lp;zl; le;px;pd;pd,px;uf;hd;by;qi;pd;	2
 卞生	bian;wb;dx;dx;ih;yy;zy;yh;wb; sheng;pf;pf;na;eg;hm;ls;tg;pa;	0
-辨声	bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; sheng;tu;up;um;gp;gh;gc;fn;up;	1
+辨声	bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; sheng;tu;up;um;gp;gh;gc;fn;up;	1
 镖车	biao;ju;jx;jp;df;of;zf;qs;jx; che;au;al;aa;tt;kq;yc;lg;aa;	12
 镖货	biao;ju;jx;jp;df;of;zf;qs;jx; huo;rb;rr;bh;xm;oo;jo;wx;rr;	0
 标记用	biao;mu;mx;mu;wf;df;ef;sf;lx; ji;yj;yj;yj;ct;iu;sv;yn;yj; yong;kf,ol;kl;kf;lp;bq;ty;et;pa;	0
@@ -80619,7 +80619,7 @@ use_preset_vocabulary: false
 命子上	ming;re;re;re;eb;ol;jz;wg;re; zi;la;va;aa,vh;aa;nd;hi;bb;va; shang;ba;la;aa,ba;pd,pu;ym;yf;h,hh;aa;	0
 命子下	ming;re;re;re;eb;ol;jz;wg;re; zi;la;va;aa,vh;aa;nd;hi;bb;va; xia;ab;ab;ab,ad;dh;my;fy;gh;ab;	0
 莫阿金	mo;cd;cd;cd,ct;zx;tk;lm;aj;cd; a;ek;ek;ek;bj,bo;nr;tz;bs;ek; jin;rb;ra;ra,pa;ed,ef;cc;zj;qq;ra;	0
-莫辨机	mo;cd;cd;cd,ct;zx;tk;lm;aj;cd; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
+莫辨机	mo;cd;cd;cd,ct;zx;tk;lm;aj;cd; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; ji;mj;mj;mj;wi;dn;eo;sm;lj;	0
 莫变机前置	mo;cd;cd;cd,ct;zx;tk;lm;aj;cd; bian;wy;wy;wy,yy;il;ye;zr;yo;wy; ji;mj;mj;mj;wi;dn;eo;sm;lj; qian;bd;bd;bd,qd;fi;tn;hp;ue;ed; zhi;sq;sq;sv;ad,au;wm;yf;lf;sv;	0
 莫采薇	mo;cd;cd;cd,ct;zx;tk;lm;aj;cd; cai;vm;pm;mv,vm;hw;bd;ye;es;pl; wei;cj;cw;cw;zj;tk;lh;at;cw;	0
 墨尘	mo;lt;ht;th,ht;ng;wg;pg;lf;ht; chen;xt;xt;tx,xt;pg;fg,xg;yg;if;at;	2
@@ -83113,7 +83113,7 @@ use_preset_vocabulary: false
 舒墨清	shu;ry;rl;yu,uy;ep;on;ji;wf;ry; mo;lt;ht;th,ht;ng;wg;pg;lf;ht; qing;do;do;dq;kl;eb;kv;ig;do;	0
 束皮护腕	shu;gr;an;ad,mk;df;dl;xs;gk;an; pi;py;vy;ad,ay,vd,vy,ya;rl;de;rp;hc;vy; hu;fh;fh;fh;jq;qs;um;ry;fh; wan;ov;ov;ow;lt;bu;vz;ep;ov;	0
 蜀棋	shu;si;si;si;af;wi;yc;lq;si; qi;mb;mb;mq;wf;dc;eh;sa;lb;	0
-孰轻孰重辨忠良	shu;ww;ww;wx,xw;ih;yi;gi;yb;ww; qing;ij;ig;ig;tp;km;yu;lc;ig; shu;ww;ww;wx,xw;ih;yi;gi;yb;ww; zhong;ql;pa;pa,ql;sg;hg;ld;tg;pa; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; zhong;vx;vx;xv;on;lp;dh;kh;vx; liang;dg;dg;dg;hh;iv;ii;yv;dh;	0
+孰轻孰重辨忠良	shu;ww;ww;wx,xw;ih;yi;gi;yb;ww; qing;ij;ig;ig;tp;km;yu;lc;ig; shu;ww;ww;wx,xw;ih;yi;gi;yb;ww; zhong;ql;pa;pa,ql;sg;hg;ld;tg;pa; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; zhong;vx;vx;xv;on;lp;dh;kh;vx; liang;dg;dg;dg;hh;iv;ii;yv;dh;	0
 书生背囊	shu;vd;vd;ad,vd;rh;is;ai;nn;vd; sheng;pf;pf;na;eg;hm;ls;tg;pa; bei;bo;lo;ob;ll;lb;av;ux;bo; nang;gy;ay;ay;dh;jv;nt;gk;ah;	0
 书生的佩剑	shu;vd;vd;ad,vd;rh;is;ai;nn;vd; sheng;pf;pf;na;eg;hm;ls;tg;pa; de;bu;bu,ib;bu;sh;hi,xx;ui;r,rq;bu; pei;rj;rj;rb,rj;xy;ob;jr;wm;rj; jian;qd,rd;rd;da,dq;ei;on;jp;wg;rd;	0
 书生解谜	shu;vd;vd;ad,vd;rh;is;ai;nn;vd; sheng;pf;pf;na;eg;hm;ls;tg;pa; jie;dn;dn;jn;gb;nq;xq;qe;en; mi;ym;yz;ym;cq;id;su;yo;ym;	0
@@ -90723,7 +90723,7 @@ use_preset_vocabulary: false
 蛮王战铠	man;wi;wi;iy,yi;if;yi;zc;yo;wi; wang;at;at;aa;aa;mg;nw;gg;at; zhan;vg;lg;gv;pa,ph;yi;yp;hk;vg; kai;jj;jj;jj,jq;dt;ou;zv;qm;jj;	0
 漫游枪手	man;dy;dy;dm;kl;ee;kr;ij;dy; you;dz;dz;dz;ka;ed;kh;iy;dz; qiang;mv;mv;mc;wt;du;ez;sw;lv; shou;pf;pl;pa,ub;up;qq;us;rt;pv;	3
 满月斩	man;dl;dl;dl;ke;eb;km;ia;dl; yue;ke;ka;oy,pa,yt;ll;bb;vy;ee;pe; zhan;ij;ij;ij,ji;tp;kl;yt;lr;ij;	0
-蛮子发辫	man;wi;wi;iy,yi;if;yi;zc;yo;wi; zi;la;va;aa,vh;aa;nd;hi;bb;va; fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy; bian;xs;lu;sx,xx;be,bs;yj;nn;ux;lu;	0
+蛮子发辫	man;wi;wi;iy,yi;if;yi;zc;yo;wi; zi;la;va;aa,vh;aa;nd;hi;bb;va; fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy; bian;xs;lu,ls;sx,xx;be,bs;yj;nn;ux;lu;	0
 蛮子头皮	man;wi;wi;iy,yi;if;yi;zc;yo;wi; zi;la;va;aa,vh;aa;nd;hi;bb;va; tou;dd;dd;dd;hx;yk,xk;wm;ud;dd; pi;py;vy;ad,ay,vd,vy,ya;rl;de;rp;hc;vy;	0
 蛮族护胫	man;wi;wi;iy,yi;if;yi;zc;yo;wi; zu;fu;fu;fu;fx;yk;lo;yt;fd; hu;fh;fh;fh;jq;qs;um;ry;fh; jing;oj;og;og;lp;bm;vu;ec;og;	0
 猫兵甲衣	mao;qt;qt;qm;bw;kw;mq;qt;qt; bing;qb;qb;qb;uf;oc;th;rg;qb; jia;ol,tl;ll;aa,oa;vp;wl;sj;lh;aa; yi;wy;wy;dd;kk;yv;ti;ye;wh;	0
@@ -101308,7 +101308,7 @@ use_preset_vocabulary: false
 蝙蝠羽翼	bian;ic;ic;ib;fj,fd;lb;ci;jy;ic; fu;it;it;if,it;fw;lw;cq;jg;it; yu;xx;xx;xx;dd;sm;zv;nn;xx; yi;xg;xb;yg,yy;df;sc;zh;nl;xb;	0
 边疆公主	bian;zl;zl;zl;uq;ys;su;lp;zl; jiang;gj;ga;gj;rd;nm;bf;xf;ga; gong;bs;bs;sb,bs;fp;ci;hk;wc;bv; zhu;wt;dw;dw;ig,ha;yg;in;y,yg;wt;	0
 变形声波	bian;wy;wy;wy,yy;il;ye;zr;yo;wy; xing;kp;kp;pk;uu;mh;fe;ga;kp; sheng;tu;up;um;gp;gh;gc;fn;up; bo;dp;dy;dp;kl;ee;kr;ih;dy;	0
-辫子长发	bian;xs;lu;sx,xx;be,bs;yj;nn;ux;lu; zi;la;va;aa,vh;aa;nd;hi;bb;va; chang;pn;pn;pd;uh;po;pc;ta;pn; fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy;	0
+辫子长发	bian;xs;lu,ls;sx,xx;be,bs;yj;nn;ux;lu; zi;la;va;aa,vh;aa;nd;hi;bb;va; chang;pn;pn;pd;uh;po;pc;ta;pn; fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy;	0
 表情变换卡	biao;fy;fy;fy;ah;qv;at;ge;ah; qing;xo;xo;xq;nl;pb;hv;ng;xo; bian;wy;wy;wy,yy;il;ye;zr;yo;wy; huan;fr;fd;fh;jx,je;qk,xk;um;rq;fd; ka;ub;ub;bx,ub;ph;yy;yy;hh;ub;	0
 秉宪	bing;qr;pn;ha,pd;sf;hl,xl;xb;tg;pn; xian;be;be;bx;ik;ju;wp;pt;ge;	0
 波浪绚纹	bo;dp;dy;dp;kl;ee;kr;ih;dy; lang;dl;dl;dl;kh;ev;ki;iy;dh; xuan;so;so;sx;ev;va;io;xq;so; wen;sw;sw;sw;ej;vk;iv;xy;sx;	0
@@ -101384,7 +101384,7 @@ use_preset_vocabulary: false
 带花的迷你	dai;cj;fj;jb;zy;tb;lr;gk;aj; hua;cb;cb;ch;za;tp;lv;aw;cb; de;bu;bu,ib;bu;sh;hi,xx;ui;r,rq;bu; mi;zm;zm;zm;lq;yd;pu;op;zm; ni;rx;rx;re;xf;of;jy;wq;rx;	0
 戴帽的头发	dai;gg;ub;gg,gy;gh,sf,ha,sh;jc;nh;fa;bg; mao;jo;jo;jm;ys;lu;rq;mh;jm; de;bu;bu,ib;bu;sh;hi,xx;ui;r,rq;bu; tou;dd;dd;dd;hx;yk,xk;wm;ud;dd; fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy;	0
 戴帽散发	dai;gg;ub;gg,gy;gh,sf,ha,sh;jc;nh;fa;bg; mao;jo;jo;jm;ys;lu;rq;mh;jm; san;cw;cw;wo;zj;tk;lh;ae;cw; fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy;	0
-戴帽小辫	dai;gg;ub;gg,gy;gh,sf,ha,sh;jc;nh;fa;bg; mao;jo;jo;jm;ys;lu;rq;mh;jm; xiao;lb;ld;ad;pf;nc;yx;ih;vd; bian;xs;lu;sx,xx;be,bs;yj;nn;ux;lu;	0
+戴帽小辫	dai;gg;ub;gg,gy;gh,sf,ha,sh;jc;nh;fa;bg; mao;jo;jo;jm;ys;lu;rq;mh;jm; xiao;lb;ld;ad;pf;nc;yx;ih;vd; bian;xs;lu,ls;sx,xx;be,bs;yj;nn;ux;lu;	0
 带毛靴	dai;cj;fj;jb;zy;tb;lr;gk;aj; mao;pv;pv;pg;ur,ua;hu;vm;tf;pv; xue;gb;gb;gh;va;tp;tv;af;cb;	0
 带裙紧身裤	dai;cj;fj;jb;zy;tb;lr;gk;aj; qun;pk;pk;yj;ho;lr;td;pu;pk; jin;lx;lx;sy;pf;lf;pi;jc;ax; shen;zc;pp;pp;uu;hh;zs;tm;pp; ku;pi;pi;yk;ht;lq;ty;pu;pi;	0
 呆若木鱼	dai;km;km;km;ow;rd;de;ks;kl; ruo;ck;ck;cy;zo;tr;ld;ad;ck; mu;ur;un,an;ad;ww;dd;em;ss;un; yu;da;da;da;qq;nm;wv;qg;ea;	0
@@ -101693,7 +101693,7 @@ use_preset_vocabulary: false
 红帽子长发	hong;sg;sg;sg;ep;vm;iu;xa;sg; mao;jo;jo;jm;ys;lu;rq;mh;jm; zi;la;va;aa,vh;aa;nd;hi;bb;va; chang;pn;pn;pd;uh;po;pc;ta;pn; fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy;	0
 红色豹纹	hong;sg;sg;sg;ep;vm;iu;xa;sg; se;db;db;db;gt;nu;xm;qc;eb; bao;vu;vu;vu;uh;bi;mi;ee;pu; wen;sw;sw;sw;ej;vk;iv;xy;sx;	0
 红色背心	hong;sg;sg;sg;ep;vm;iu;xa;sg; se;db;db;db;gt;nu;xm;qc;eb; bei;bo;lo;ob;ll;lb;av;ux;bo; xin;dd;dd;dd;nn;pp;hx;ny;dd;	1
-红色短辫	hong;sg;sg;sg;ep;vm;iu;xa;sg; se;db;db;db;gt;nu;xm;qc;eb; duan;ub;ua;ud;ed;ot;oz;td;ud; bian;xs;lu;sx,xx;be,bs;yj;nn;ux;lu;	0
+红色短辫	hong;sg;sg;sg;ep;vm;iu;xa;sg; se;db;db;db;gt;nu;xm;qc;eb; duan;ub;ua;ud;ed;ot;oz;td;ud; bian;xs;lu,ls;sx,xx;be,bs;yj;nn;ux;lu;	0
 红色短裙	hong;sg;sg;sg;ep;vm;iu;xa;sg; se;db;db;db;gt;nu;xm;qc;eb; duan;ub;ua;ud;ed;ot;oz;td;ud; qun;pk;pk;yj;ho;lr;td;pu;pk;	0
 红色短袖	hong;sg;sg;sg;ep;vm;iu;xa;sg; se;db;db;db;gt;nu;xm;qc;eb; duan;ub;ua;ud;ed;ot;oz;td;ud; xiu;py;py;yy;hp;lw;td;pu;py;	2
 红色枫叶	hong;sg;sg;sg;ep;vm;iu;xa;sg; se;db;db;db;gt;nu;xm;qc;eb; feng;mf;mx;mf;wy;dk;eb;sm;lx; ye;ku;ku;ku;os;rj;dn;kf;ku;	2
@@ -102063,7 +102063,7 @@ use_preset_vocabulary: false
 马球皮鞋	ma;va;va;aa,vh;zz;nm;nm;cn;va; qiu;wq;wq;wq;ah;me;ni;gf;wq; pi;py;vy;ad,ay,vd,vy,ya;rl;de;rp;hc;vy; xie;gt;gt;gg;vg;tg;tg;af;ct;	0
 马球上装	ma;va;va;aa,vh;zz;nm;nm;cn;va; qiu;wq;wq;wq;ah;me;ni;gf;wq; shang;ba;la;aa,ba;pd,pu;ym;yf;h,hh;aa; zhuang;ly;dy;yv;lk;lv;at;uf;dh;	0
 麻绳军绿	ma;gm;gm;gl;dd,rw;id,ic;zm;ys;gl; sheng;sd;sd;sd,sm;er,ee;vu;id;xk;sd; jun;bi;bi;bi;it;bq;wy;pl;gi; lv;su;su;sl;eo,ef;ve;ik;xv;su;	0
-马尾长辫	ma;va;va;aa,vh;zz;nm;nm;cn;va; wei;um;um;um;qr,qa;su;cv;nt;um; chang;pn;pn;pd;uh;po;pc;ta;pn; bian;xs;lu;sx,xx;be,bs;yj;nn;ux;lu;	0
+马尾长辫	ma;va;va;aa,vh;zz;nm;nm;cn;va; wei;um;um;um;qr,qa;su;cv;nt;um; chang;pn;pn;pd;uh;po;pc;ta;pn; bian;xs;lu,ls;sx,xx;be,bs;yj;nn;ux;lu;	0
 迈克步	mai;zw;zw;zw;dq;ys;fu;dn;zw; ke;ux,ge;ue;eg,ux;sk;ju;cp;dq;ue; bu;vu;vp;vx;ru;yh;ss;hi;vp;	0
 毛料礼服	mao;pv;pv;pg;ur,ua;hu;vm;tf;pv; liao;md;mu;md;ls,lh;fj;pj;ou;mu; li;pv;pv;ug;hr;iu;fa;py;pv; fu;oy;oy;oy;ll;be;vr;eb;oy;	0
 毛领上装	mao;pv;pv;pg;ur,ua;hu;vm;tf;pv; ling;ry;rr;yl;em;oo;jw;wy;rr; shang;ba;la;aa,ba;pd,pu;ym;yf;h,hh;aa; zhuang;ly;dy;yv;lk;lv;at;uf;dh;	0
@@ -102298,7 +102298,7 @@ use_preset_vocabulary: false
 前坠发型	qian;bd;bd;bd,qd;fi;tn;hp;ue;ed; zhui;et;et;td;bg;ng,xg;tg;bw;et; fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy; xing;kt;kt;tx;ug;mg;fg;ga;kt;	0
 浅紫色短袖	qian;dj;dj;dj;ka;ej;kp;ig;dg; zi;vx;vx;sc;rf;yf;si;hx;vx; se;db;db;db;gt;nu;xm;qc;eb; duan;ub;ua;ud;ed;ot;oz;td;ud; xiu;py;py;yy;hp;lw;td;pu;py;	0
 桥本梨香造型	qiao;ml;ml;mq;wp;dl;ep;st;lq; ben;ma;aa;aa,ma;wd;dm;ef;sg;aa; li;hm;hm;ml;uw;hd,xd;xe;tj;hl; xiang;ho;ho;ho;uv;ha;xo;tj;ho; zao;zk;zk;zg;bq;yr;qu;tf;zk; xing;kt;kt;tx;ug;mg;fg;ga;kt;	0
-翘辫绑发	qiao;yx;ax;gy,hh,yy;ad;jm;pz;at;gx; bian;xs;lu;sx,xx;be,bs;yj;nn;ux;lu; bang;se;se;sb;eb;vl;it;xd;se; fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy;	0
+翘辫绑发	qiao;yx;ax;gy,hh,yy;ad;jm;pz;at;gx; bian;xs;lu,ls;sx,xx;be,bs;yj;nn;ux;lu; bang;se;se;sb;eb;vl;it;xd;se; fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy;	0
 俏皮宝贝	qiao;ro;ro;rx;xl;ob;jv;wi;ro; pi;py;vy;ad,ay,vd,vy,ya;rl;de;rp;hc;vy; bao;by;by;by;ia,ih;ji;wi;pg;gy; bei;kr;kr;ad,kr;mm;bo;ob;mh;ar;	0
 俏皮长裤	qiao;ro;ro;rx;xl;ob;jv;wi;ro; pi;py;vy;ad,ay,vd,vy,ya;rl;de;rp;hc;vy; chang;pn;pn;pd;uh;po;pc;ta;pn; ku;pi;pi;yk;ht;lq;ty;pu;pi;	0
 俏皮短发	qiao;ro;ro;rx;xl;ob;jv;wi;ro; pi;py;vy;ad,ay,vd,vy,ya;rl;de;rp;hc;vy; duan;ub;ua;ud;ed;ot;oz;td;ud; fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy;	1
@@ -102367,7 +102367,7 @@ use_preset_vocabulary: false
 热情之心	re;fh;fh;hv;jn;qf;uc;rv;fe; qing;xo;xo;xq;nl;pb;hv;ng;xo; zhi;dn;dn;dd;hh;io;ri;pp;dn; xin;dd;dd;dd;nn;pp;hx;ny;dd;	0
 人偶娃娃	ren;pn;pn;pd;ee;oo;jr;w,ww;pn; ou;rd;ry;ry;xh;ob;jv;wj;rd; wa;nt;nt;ng;yg;vg;bg;vf;nt; wa;nt;nt;ng;yg;vg;bg;vf;nt;	5
 人型电脑	ren;pn;pn;pd;ee;oo;jr;w,ww;pn; xing;kt;kt;tx;ug;mg;fg;ga;kt; dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; nao;ox;ok;ox;lp,ly;bk;vm;ey;ox;	1
-忍者辫	ren;rx;rx;xr;in,rn;sp;ph;vy;rx; zhe;lo;lo;lo,ol;gv;ja;qo;ft;uo; bian;xs;lu;sx,xx;be,bs;yj;nn;ux;lu;	0
+忍者辫	ren;rx;rx;xr;in,rn;sp;ph;vy;rx; zhe;lo;lo;lo,ol;gv;ja;qo;ft;uo; bian;xs;lu,ls;sx,xx;be,bs;yj;nn;ux;lu;	0
 忍者长靴	ren;rx;rx;xr;in,rn;sp;ph;vy;rx; zhe;lo;lo;lo,ol;gv;ja;qo;ft;uo; chang;pn;pn;pd;uh;po;pc;ta;pn; xue;gb;gb;gh;va;tp;tv;af;cb;	0
 忍者木屐	ren;rx;rx;xr;in,rn;sp;ph;vy;rx; zhe;lo;lo;lo,ol;gv;ja;qo;ft;uo; mu;ur;un,an;ad;ww;dd;em;ss;un; ji;uv;uy;uv;ql;se,xe;cc;nt;uy;	0
 忍者套装	ren;rx;rx;xr;in,rn;sp;ph;vy;rx; zhe;lo;lo;lo,ol;gv;ja;qo;ft;uo; tao;dg;ds;di;xp,xh;ki;mp;dd;dv; zhuang;ly;dy;yv;lk;lv;at;uf;dh;	2
@@ -104420,7 +104420,7 @@ use_preset_vocabulary: false
 淡蓝斜十字	dan;dh;dh;dy;kt;ef;kc;io;dh; lan;cm;cm;cj;zd,za;tt;la;aj;cm; xie;rd;ru;dy;es,eh;oj;jj;wt;ru; shi;al;al;aa;ss;jj;ns;fg;aa; zi;bz;bz;bz;ia;jd;wh;pb;gz;	0
 淡蓝正十字	dan;dh;dh;dy;kt;ef;kc;io;dh; lan;cm;cm;cj;zd,za;tt;la;aj;cm; zheng;av;av;av;dr;mm;fs;gh;av; shi;al;al;aa;ss;jj;ns;fg;aa; zi;bz;bz;bz;ia;jd;wh;pb;gz;	0
 单一生物群系	dan;bu;bl;ba,bd;fs;cj;hn;uj;ea; yi;aa;aa;aa;dd;mm;fi;g,gg;aa; sheng;pf;pf;na;eg;hm;ls;tg;pa; wu;nw;nw;nw;bi,bu;hh;qe;tr;nw; qun;yy;yy;yj;rp,sp;sq;bg;vt;yy; xi;px;px;ps;uf;hf;ti;tx;px;	0
-当前分辨率	dang;xe;xe;xx;hs;fm;yb;iv;ea; qian;bd;bd;bd,qd;fi;tn;hp;ue;ed; fen;bd;bd;bd,db;fu,fi;ch;hp;wv;bd; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; lv;wu;wu;wu;is;yj;zn;yx;wu;	1
+当前分辨率	dang;xe;xe;xx;hs;fm;yb;iv;ea; qian;bd;bd;bd,qd;fi;tn;hp;ue;ed; fen;bd;bd;bd,db;fu,fi;ch;hp;wv;bd; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; lv;wu;wu;wu;is;yj;zn;yx;wu;	1
 底白横条	di;gu;gd;gd;rh;im,ii;xi;yq;gd; bai;po;po;pa,po;ss;ha;ub;rr;po; heng;mb;mb;mh;wf;dc;en;sa;lb; tiao;wm;wm;wm;jf;hd;he;ts;wx;	0
 底白三角	di;gu;gd;gd;rh;im,ii;xi;yq;gd; bai;po;po;pa,po;ss;ha;ub;rr;po; san;ae;ae;aa;uu;mm;ts;dg;ae; jiao;dy;dy;dy;gp;ng,nq;xt;qe;ey;	0
 底橙横条	di;gu;gd;gd;rh;im,ii;xi;yq;gd; cheng;mb;ma;md;wd;dt;ez;sw;ld; heng;mb;mb;mh;wf;dc;en;sa;lb; tiao;wm;wm;wm;jf;hd;he;ts;wx;	0
@@ -105734,7 +105734,7 @@ use_preset_vocabulary: false
 去皮竹块	qu;ts;ts;ts;gp;gi;gk;fc;tv; pi;py;vy;ad,ay,vd,vy,ya;rl;de;rp;hc;vy; zhu;gg;pl,gg;gg;nn;hh;ru;tt;pd; kuai;tg;tg;td,tg;ge,gx;gk;gj;fn;tn;	0
 曲速泡	qu;kc;la;aa,oa;pd,vp;tw,xw;yq;ma;aa; su;zu;zu;zu;dq;yl;xu;gk;zu; pao;db;ds;db;kt;eu;kv;iq;dv;	27
 区域效果云	qu;kx;kx;ki;dr;sk;nb;aq;kx; yu;ta;ta;th;gd,gh,ga;gm;gf;fa;tg; xiao;ww;ww;wj;ij;yk;ah;uq;ww; guo;tm;ln;ad,tm;vw;wd;qe;js;an; yun;ag,es;es;es,se;up;mi;by;fc;ev;	0
-全屏分辨率	quan;rw;rw;rw;ea;og;jn;wg;rw; ping;uk;uk;ub;qp,qz;st;cl;nu;uk; fen;bd;bd;bd,db;fu,fi;ch;hp;wv;bd; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; lv;wu;wu;wu;is;yj;zn;yx;wu;	0
+全屏分辨率	quan;rw;rw;rw;ea;og;jn;wg;rw; ping;uk;uk;ub;qp,qz;st;cl;nu;uk; fen;bd;bd;bd,db;fu,fi;ch;hp;wv;bd; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; lv;wu;wu;wu;is;yj;zn;yx;wu;	0
 群狼聚首	qun;yy;yy;yj;rp,sp;sq;bg;vt;yy; lang;ql;ql;ql;bh;kv;mi;qt;qh; ju;eu;en;ed,ey,qd,yq;dh;so;qk;bc;en; shou;bz;bz;qz;fs;tu;ho;ut;em;	0
 染色玻璃	ran;dm;dm;mg,mj;kw;ed;ke;iv;dl; se;db;db;db;gt;nu;xm;qc;eb; bo;wp;wy;wp;al;me;nr;gh;wy; li;wn;wd;wl;ah,ap;mb;nv;gy;wl;	2
 染色玻璃板	ran;dm;dm;mg,mj;kw;ed;ke;iv;dl; se;db;db;db;gt;nu;xm;qc;eb; bo;wp;wy;wp;al;me;nr;gh;wy; li;wn;wd;wl;ah,ap;mb;nv;gy;wl; ban;my;my;mf;wl;de,xe;er;sr;ly;	0
@@ -108706,7 +108706,7 @@ use_preset_vocabulary: false
 村镇院落	cun;mc;mc;mc;wk;di;ek;sf;lc; zhen;jb;jb;jv;df;oc;zh;qf;jb; yuan;ey;ee;ew;bk;nu;tp;bp;ee; luo;ck;ck;cl;zo;tr;ls;ai;ck;	0
 村中匿影	cun;mc;mc;mc;wk;di;ek;sf;lc; zhong;kl;ll;aa,ka;op;ll;dg;k,kh;aa; ni;kk;kk;kr;dr;sr;nd;aa;kk; ying;op;op;pj;vu;ah;oe;jy;op;	0
 错牙	cuo;jo;jo;jx;dv;oa;zo;qa;jo; ya;gp,ac;ap;ap;du;mh;ly;ah;ap;	11
-大辨圆成之实	da;ar;un;ad;xx;kk;md;dd;an; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; yuan;kb;kr;ky;nm;wo;ro;lk;wr; cheng;wv;wv;gg,wg;rh;is;na;dn;vg; zhi;dn;dn;dd;hh;io;ri;pp;dn; shi;bd;bd;bt;ix;jk;wm;pu;gd;	0
+大辨圆成之实	da;ar;un;ad;xx;kk;md;dd;an; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; yuan;kb;kr;ky;nm;wo;ro;lk;wr; cheng;wv;wv;gg,wg;rh;is;na;dn;vg; zhi;dn;dn;dd;hh;io;ri;pp;dn; shi;bd;bd;bt;ix;jk;wm;pu;gd;	0
 大赤沙海	da;ar;un;ad;xx;kk;md;dd;an; chi;tb;td;tb,ty;gf,gi;gc;gc;fo;td; sha;du;du;du;ku;eh;kt;ii;du; hai;dm;dm;dm;kh;ey;kk;it;dm;	1
 大地的震怒	da;ar;un;ad;xx;kk;md;dd;an; di;ty;ty;ty;gr,ga;gd;ge;f,fb;ty; de;bu;bu,ib;bu;sh;hi,xx;ui;r,rq;bu; zhen;yi;yn;yi;yh;mv;tf;fd;yh; nu;nx;nx;xn;yn;vp;bh;vc;nx;	0
 大地之潮	da;ar;un;ad;xx;kk;md;dd;an; di;ty;ty;ty;gr,ga;gd;ge;f,fb;ty; zhi;dn;dn;dd;hh;io;ri;pp;dn; chao;do;do;di;kl;eb;kv;if;do;	0
@@ -110752,7 +110752,7 @@ use_preset_vocabulary: false
 生长碧翡碎屑	sheng;pf;pf;na;eg;hm;ls;tg;pa; zhang;pn;pn;pd;uh;po;pc;ta;pn; bi;wu;wu;ub,up;at;mr;nm;gr;wk; fei;fx;fx;yf;pd,ud;lm;rz;dj;fx; sui;uu;uu;uz;ts;mj;mn;dy;uu; xie;uo;uo;ux;ql;sb;cv;ni;uo;	0
 生长天地之蕨草	sheng;pf;pf;na;eg;hm;ls;tg;pa; zhang;pn;pn;pd;uh;po;pc;ta;pn; tian;ad;ad;ad;ue;mk;fm;gd;ad; di;ty;ty;ty;gr,ga;gd;ge;f,fb;ty; zhi;dn;dn;dd;hh;io;ri;pp;dn; jue;cq;cr;cj,cq;ze;to;le;ad;cr; cao;cu;cu;cz;zs;tj;ln;aj;cu;	0
 示边	shi;ex,ax;ex;ex,ad;uf;mf;fs;fi;ex; bian;zl;zl;zl;uq;ys;su;lp;zl;	0
-示辨真意的眼	shi;ex,ax;ex;ex,ad;uf;mf;fs;fi;ex; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; zhen;ub;ub;uj;sf;jc;nh;fh;ub; yi;lx;lx;xy,lx;bn,cn;yp;xh;uj;lx; de;bu;bu,ib;bu;sh;hi,xx;ui;r,rq;bu; yan;og;og;og;sh;bv;qi;hv;mh;	0
+示辨真意的眼	shi;ex,ax;ex;ex,ad;uf;mf;fs;fi;ex; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; zhen;ub;ub;uj;sf;jc;nh;fh;ub; yi;lx;lx;xy,lx;bn,cn;yp;xh;uj;lx; de;bu;bu,ib;bu;sh;hi,xx;ui;r,rq;bu; yan;og;og;og;sh;bv;qi;hv;mh;	0
 适当增甜	shi;zu;zk;zu;sq;yr;au;td;zk; dang;xe;xe;xx;hs;fm;yb;iv;ea; zeng;to;to;tc;gv;ga;go;fu;to; tian;ug;qg;ug;sv;hm;az;td;qg;	0
 是额外条款	shi;oz;or;op,ov;ve;ao;ot;j,jg;or; e;by;br;yk;im;jo;ww;pt;gr; wai;xb;xb;xb;fh;ny;ly;qh;xb; tiao;wm;wm;wm;jf;hd;he;ts;wx; kuan;tq;ur;qu;ge;go;ge;ff;ur;	0
 世纷鸠羽寻栖枝	shi;cv;av;ca,cv,aa;vr;pt;la;an;av; fen;sf;sd;sf;ei,eu;vh;ip;xw;sd; jiu;jn;jn;nj;uc;km;kx;vq;jn; yu;xx;xx;xx;dd;sm;zv;nn;xx; xun;ec;ec;cx,xc;sk;si;bk;vf;vc; qi;mx;mx;mx;wp;dw;ev;ss;lx; zhi;mv;my;mv;wl;de;ec;sf;ly;	0
@@ -112065,7 +112065,7 @@ use_preset_vocabulary: false
 诸武精通	zhu;yo;yo;yv;cv;ia;so;yf;yo; wu;yv;av;vy,yv;dr,ha;mm;fs;ga;vg; jing;mo;mo;mq;ll;fb;pv;og;mo; tong;zy;zy;zy;pq;yb;ku;ce;zy;	0
 诸相随念净行	zhu;yo;yo;yv;cv;ia;so;yf;yo; xiang;mo;mo;mo;ws;du;eq;sh;lm; sui;eo;ez;ey,ez;bq;nb,xk;tu;bd;eo; nian;rx;rx;xj;en;op;jh;wy;rx; jing;dy;dl;dv;fp;id;wb;uq;dv; xing;rd;ii;xd,xi;hj,hp;hn;px;tf;rd;	0
 祝言	zhu;px;pe;ux;hk;iu;fp;py;pe; yan;wk;wk;da,dk,wk;cc,io;yr;sy;yy;wk;	2
-诸叶辨通	zhu;yo;yo;yv;cv;ia;so;yf;yo; ye;ku;ku;ku;os;rj;dn;kf;ku; bian;xl;lu;dx,xx;bu,bs;yj;nn;uy;lu; tong;zy;zy;zy;pq;yb;ku;ce;zy;	0
+诸叶辨通	zhu;yo;yo;yv;cv;ia;so;yf;yo; ye;ku;ku;ku;os;rj;dn;kf;ku; bian;xl;lu,ld;dx,xx;bu,bs;yj;nn;uy;lu; tong;zy;zy;zy;pq;yb;ku;ce;zy;	0
 朱殷石	zhu;pw;pw,nn;pw;ee;hd;ta;ri;pw; yin;pu;py;pu,uu;ul;he;zr;rv;py; shi;ak;ak;kp,aa,ak,pk;tt;mr;ms;dg;ak;	0
 逐影猎人	zhu;zu;zu;zu;dq;yo;ju;ep;zn; ying;op;op;pj;vu;ah;oe;jy;op; lie;qo;qo;qx;bv;ka;mo;qt;qo; ren;pn;pn;pd;ee;oo;jr;w,ww;pn;	0
 逐影套	zhu;zu;zu;zu;dq;yo;ju;ep;zn; ying;op;op;pj;vu;ah;oe;jy;op; tao;dg;ds;di;xp,xh;ki;mp;dd;dv;	0
@@ -145944,7 +145944,7 @@ use_preset_vocabulary: false
 初级武器重铸	chu;pd;pd;yd;hu,hi;lh;tp;pu;pd; ji;sj;sj;sj;eh;ve;ic;xe;sj; wu;yv;av;vy,yv;dr,ha;mm;fs;ga;vg; qi;kk;kk;kk,qk;oo;rr;dd;kk;kk; chong;ql;pa;pa,ql;sg;hg;ld;tg;pa; zhu;jc;jc;ju;dk;oi;zk;qd;jc;	0
 初级坐骑调教	chu;pd;pd;yd;hu,hi;lh;tp;pu;pd; ji;sj;sj;sj;eh;ve;ic;xe;sj; zuo;tr;rt;tc,tr,rt;eg;og;jg;ww;rt; qi;mk;mk;mq;zj,zo;nr;nz;cd;mk; tiao;yk;yk;yv;co;ir;sd;ym;yk; jiao;lw;lw;wx;gj;jk;qh;ft;uw;	0
 穿弓	chuan;by;by;xy,by;iu;jh;el;pw;gy; gong;vv;vv;ag,vg;rr;nn;bg;xn;vv;	1
-垂辫发饰	chui;qt;pa;pa;sg;hm;lg;tg;pa; bian;xs;lu;sx,xx;be,bs;yj;nn;ux;lu; fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy; shi;uj;uj;uj;gy;nb;qr;qn;uj;	0
+垂辫发饰	chui;qt;pa;pa;sg;hm;lg;tg;pa; bian;xs;lu,ls;sx,xx;be,bs;yj;nn;ux;lu; fa;fy;vd;ay,fd,vy,yd;rh,rl;ie;si;v,nt;vy; shi;uj;uj;uj;gy;nb;qr;qn;uj;	0
 春官法服	chun;io;fo;of,fo;uv;qa;ao;dw;ao; guan;bl;bk;bg,bk;id;jr;wk;pn;ga; fa;dq;ds;dq;kp;ei;kk;if;dv; fu;oy;oy;oy;ll;be;vr;eb;oy;	0
 春秋谷粮传	chun;io;fo;of,fo;uv;qa;ao;dw;ao; qiu;hh;hh;hh;ut;hf;xc;to;hh; gu;bk;bk;bk,kr;fo;cr;hg;ww;bk; liang;ml;ml;ml;lh;fv;pi;oy;mh; chuan;rv;rv;rv;xh;oi;ji;wf;rv;	0
 刺合金	ci;ud;ad;dc;di;dn;ep;gm;ad; he;rk;rk;rk;eo;or;jd;wg;rk; jin;rb;ra;ra,pa;ed,ef;cc;zj;qq;ra;	0
