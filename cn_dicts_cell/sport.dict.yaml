@@ -13281,3 +13281,12 @@ use_preset_vocabulary: true
 
 # 2026-12-08 新增：知乎热榜缺词（1 词）
 巴甲	ba;sl;sl,vv;ag,kg,vg;tt;au;mb;cn;vv; jia;ol,tl;ll;aa,oa;vp;wl;sj;lh;aa;	0
+
+# 2026-12-19 新增：知乎热榜缺词（7 词）
+近网	jin;zj,zl;zj;zj;uq;yl;tu;rp;zj; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+远网	yuan;zy;ze;zy;uq;yu;mu;fq;ze; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+放网	fang;fw;fw;wf,fw;fj;yk;lh;yt;fw; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+放远网	fang;fw;fw;wf,fw;fj;yk;lh;yt;fw; yuan;zy;ze;zy;uq;yu;mu;fq;ze; wang;kx;kx;ki;oy;bk;mb;mq;ax;	0
+每球得分制	mei;pm;pm;pm,rm;eh;oi;ek;tx;pm; qiu;wq;wq;wq;ah;me;ni;gf;wq; de;rc;ic;xc;hk;hi;wk;tj;rc; fen;bd;bd;bd,db;fu,fi;ch;hp;wv;bd; zhi;nd;pd;dg,dv;bi;hn;qp;rm;pd;	0
+坤莹	kun;tu;tu;tu;gp;gl;gg;fj;tu; ying;cy;cy;cy,yb;za,zh;ti;li;ap;cy;	0
+谭宁	tan;yu;yu;yt;cs;ij;sn;ys;yu; ning;bd;bd;bd;ij;jn;wa;ps;gd;	0
