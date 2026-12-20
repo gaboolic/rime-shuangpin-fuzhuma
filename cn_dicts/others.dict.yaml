@@ -6340,6 +6340,36 @@ sort: by_weight
 词臣	ci;yk;yk;ys;co;ir;sd;yn;yk; chen;kl;kl;aa,ka;dr;sl;qc;ah;ka;	0
 界车	jie;tj;tl;tj;wp;wl;qp;lw;tj; che;au;al;aa;tt;kq;yc;lg;aa;	0
 班助	ban;wl;ww;dw,ww;au,aa;mg;nn;gy;ww; zhu;ql;ql;lq,ql;pu;bs;fs;eg;ql;	0
+
+# 2026-12-20 新增：知乎热榜缺词（25 词）
+借展	jie;ro;ro;rx;xv;oa;jo;wa;ro; zhan;uy;un;uy;qh;sv;ct;na;uh;	0
+器身	qi;kk;kk;kk,qk;oo;rr;dd;kk;kk; shen;zc;pp;pp;uu;hh;zs;tm;pp;	0
+方尊	fang;wv;dw;dg,wd,dp,dw;ff;ys;lf;yy;wp; zun;bc;bc;cq,qc;fk;ti;hk;us;ec;	0
+铸有	zhu;jc;jc;ju;dk;oi;zk;qd;jc; you;uo;uo;ou,uo;sl,dl;kb;nv;e,de;ao;	0
+串标	chuan;kl,vv;ll;aa,vv;op;ll;dg;kk;aa; biao;mu;mx;mu;wf;df;ef;sf;lx;	0
+全器	quan;rw;rw;rw;ea;og;jn;wg;rw; qi;kk;kk;kk,qk;oo;rr;dd;kk;kk;	0
+分铸法	fen;bd;bd;bd,db;fu,fi;ch;hp;wv;bd; zhu;jc;jc;ju;dk;oi;zk;qd;jc; fa;dq;ds;dq;kp;ei;kk;if;dv;	0
+判责	pan;bd;bd;db;fi;fn;hp;ud;dd; ze;fb;fr;bf,fb;am;qo;ao;gm;ar;	0
+彩釉陶	cai;cp;pp;pc;hu;bh;ye;es;pp; you;cy;py;py,by;hp,up;bw,hw;td;to;py; tao;ef;ef;ef,et;bp;nu;ta;bq;ef;	0
+残石	can;dj;dj;dj;fa;mj;gp;gq;dg; shi;ak;ak;kp,aa,ak,pk;tt;mr;ms;dg;ak;	0
+封断	feng;tc;tc;cg;gk;gi;gk;ff;tc; duan;vj;mj;ja,jm,jv;lp;vl;pt;on;vj;	0
+蛇钮	she;ib;ib;it;fa;lp;cv;jp;ib; niu;ji;ji;ji;dg;og;zg;qn;ji;	0
+表义	biao;fy;fy;fy;ah;qv;at;ge;ah; yi;dx;dx;di,id;hy,yh;ik,xk;ib;yq;dx;	0
+酒尊	jiu;dy;dy;dy;kd;ew;ky;is;dy; zun;bc;bc;cq,qc;fk;ti;hk;us;ec;	0
+陪标	pei;ek;ek;ek,ep;bo;nr;td;bu;ek; biao;mu;mx;mu;wf;df;ef;sf;lx;	0
+绘有	hui;sy;ss;sh;ep;vi;ib;xw;sv; you;uo;uo;ou,uo;sl,dl;kb;nv;e,de;ao;	0
+圈足	quan;kv;kv;kj;nt;wu;rz;lu;wv; zu;kz;kr;kv;gg;ro;pu;kh;kr;	0
+鼎身	ding;po;ov;oa,od;sr;bl,bn;qa;hn;mv; shen;zc;pp;pp;uu;hh;zs;tm;pp;	0
+鼎腹	ding;po;ov;oa,od;sr;bl,bn;qa;hn;mv; fu;ow;ow;of;lj;be;vh;et;ow;	0
+陶鹰鼎	tao;ef;ef;ef,et;bp;nu;ta;bq;ef; ying;gn;gn;gn,nv;rc;im;xx;yw;gn; ding;po;ov;oa,od;sr;bl,bn;qa;hn;mv;	0
+滇王之印	dian;db;db;dv;kf;ec;kh;if;db; wang;at;at;aa;aa;mg;nw;gg;at; zhi;dn;dn;dd;hh;io;ri;pp;dn; yin;pe;pe;ey,pe;ub;hl;bz;qg;pe;	0
+琅琊刻石	lang;wl;wl;wl;ah;mv;ni;gy;wh; ya;we;we;wx;ab;ml;nt;ga;we; ke;wd;wd;dh;ii;yn;kp;yn;wd; shi;ak;ak;kp,aa,ak,pk;tt;mr;ms;dg;ak;	0
+利簋	li;hd;hd;hd,dh;ui;hn;xp;tj;hd; gui;vm;vm;vm;nd,na;ht;ra;tv;vm;	0
+妇好鸮尊	fu;ne;ne;nx;ys;vm;bb;vv;na; hao;nz;nz;nz;ya;vd;bh;vb;nz; xiao;kn;kn;nh;oc;rm,xy;dx;kg;kn; zun;bc;bc;cq,qc;fk;ti;hk;us;ec;	0
+纵目面具	zong;sr;sr;sc;ee;vo;ij;xw;sr; mu;ke;ka;aa,om,mu;ss;bu;qm;hh;we; mian;ao;aa;aa;dd,du;ml;bm;dm;aa; ju;qb;qb;ba,bq,qb;pf;bc;qh;hw;ab;	0
+
+# 2026-12-20 补充：币圈热词（1 词）
+貔貅币	pi;vb;vb;vb;ua;bp;mv;ee;pb; xiu;vm;vm;vx;uw;bd;me;ee;pl; bi;pj;pj;pj;uy;hb;tr;tm;pj;	0
 曲彤	qu;kc;la;aa,oa;pd,vp;tw,xw;yq;ma;aa; tong;dp;dp;pd;ou,uu;bh;me;my;dp;	0
 刘明远	liu;wd;wd;dw,wd;ji;yn;vp;yj;wd; ming;oo;oo;oo;vl;ab;ov;je;oo; yuan;zy;ze;zy;uq;yu;mu;fq;ze;	0
 王义为	wang;at;at;aa;aa;mg;nw;gg;at; yi;dx;dx;di,id;hy,yh;ik,xk;ib;yq;dx; wei;ld;dd;dd;hh,uu;ii;ii;o,yl;dd;	0
