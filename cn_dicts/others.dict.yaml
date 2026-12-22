@@ -6377,6 +6377,17 @@ sort: by_weight
 舱体	cang;vv;vv;vc;tt;hu;iz;te;vv; ti;rb;rb;rb;xd;om;jf;ws;rb;	0
 阻塞状态	zu;eq;eq;eq;bu;nm;tf;be;eq; se;bt;bt;tb,bt;ig;jg;wg;pf;gt; zhuang;lq;dq;jq,pq,qp;lb,lh;lk;am;ud;dq; tai;tx;tx;xt;xn;kp;mh;dy;tx;	0
 私养	si;hs;hs;hs;up;hi;xk;tc;hv; yang;yl;yl;ya,yd;fp;tl;gp;ud;ea;	0
+
+# 2026-12-22 新增：知乎热榜缺词（9 词）
+化骨水	hua;rb;rb;rb;xa;op;jv;wx;rb; gu;go;lo;go,ob,og;cc;bb;fg;me;ao; shui;ln;ln;ad,uv;oo;ee;ks;ii;vn;	0
+敌氟灵	di;uw;qw;wu,uw;sj;hk,xk;ah;td;qw; fu;qf;qf;qf;sp;on;vt;rn;qf; ling;eh;eh;hx,xh;st;sf;bc;vo;vh;	0
+桃农	tao;mv;md;mv;wh,wf;do;ew;si;lv; nong;by;dn;by,ny;ih;hv;wt;pe;dh;	0
+误饮	wu;yt;yt;yw;cx;ik;sm;yk;yt; yin;uq;ur;uq;ge;no;qe;qn;ur;	0
+讲戏	jiang;yj;yj;yj;cp;it;sq;yf;yj; xi;yg;yg;yg;la,lh;ei;rp;ca;yg;	0
+厮战	si;ij;ij;is;rp;ml;xt;da;ij; zhan;vg;lg;gv;pa,ph;yi;yp;hk;vg;	0
+玩赖	wan;wy;we;wy;ak;mu;np;gf;we; lai;ub;ur;uf;dm;do;xo;gk;ur;	0
+机窗	ji;mj;mj;mj;wi;dn;eo;sm;lj; chuang;bw;bw;xx,bx;ij,if,id;je,jk,jn;eh;pw;gw;	0
+验牌	yan;mq;ma;ma,mq;zd;nm;nf;cw;ma; pai;pu;pu;pb;us;lj;an;th;pu;	0
 曲彤	qu;kc;la;aa,oa;pd,vp;tw,xw;yq;ma;aa; tong;dp;dp;pd;ou,uu;bh;me;my;dp;	0
 刘明远	liu;wd;wd;dw,wd;ji;yn;vp;yj;wd; ming;oo;oo;oo;vl;ab;ov;je;oo; yuan;zy;ze;zy;uq;yu;mu;fq;ze;	0
 王义为	wang;at;at;aa;aa;mg;nw;gg;at; yi;dx;dx;di,id;hy,yh;ik,xk;ib;yq;dx; wei;ld;dd;dd;hh,uu;ii;ii;o,yl;dd;	0
