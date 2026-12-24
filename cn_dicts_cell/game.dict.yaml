@@ -151979,6 +151979,11 @@ use_preset_vocabulary: false
 
 # 2026-12-16 新增：知乎热榜缺词游戏角色名（1 词）
 敖尹	ao;fw;fw;wd,wg,wp;aj;gk,qk;ah;gq;aw; yin;ep;vp;ap,vp;ru,su;sk,xk;bt;vt;vp;	0
+
+# 2026-12-24 新增：知乎热榜缺词游戏角色名（3 词）
+歌斐木	ge;kq;dr;qg;je;mo;ze;sk;gr; fei;fw;fw;wf;pj,uj;lk;rv;dj;fx; mu;ur;un,an;ad;ww;dd;em;ss;un;	0
+纳努克	na;sn;sn;sn;ee;vb;ij;xm;sn; nu;nl;nl;ln;yu;vs;bs;vc;nl; ke;ux,ge;ue;eg,ux;sk;ju;cp;dq;ue;	0
+耀嘉音	yao;gv;xf;gd,gv;ha;fg;mu;iq;ea; jia;tk;uk;uj;go;gr,xr;hd;fk;uk; yin;lo;lo;lo;cc,bv;ya;xy;uj;lo;	0
 龙渊	long;yp;ud;ad;sh,dh;ip;tl;dx;ab; yuan;dl;dl;da,dm;kp;el;kp;it;da;	27
 黑铁头盔	hei;lh;lh;ad,ha;nn;wf;ph;lf;ae; tie;jf;ju;ju;de;oo;zh;qr;ju; tou;dd;dd;dd;hx;yk,xk;wm;ud;dd; kui;um;um;mh;sd,sa,da;kt;na;do;hm;	0
 神圣印记	shen;pu;pu;uu;hp;il;fg;py;pu; sheng;yt;yt;ty,yt;lg;eg;rg;cf;yt; yin;pe;pe;ey,pe;ub;hl;bz;qg;pe; ji;yj;yj;yj;ct;iu;sv;yn;yj;	0
