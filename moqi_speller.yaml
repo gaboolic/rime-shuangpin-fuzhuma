@@ -4,7 +4,6 @@ quanpin_speller:
 zrm_speller:
     #- erase/^xx;.*$/
     - derive/^([jqxy])u(;.*)$/$1v$2/
-    - derive/^([aoe])([ioun])(;.*)$/$1$1$2$3/
     - xform/^([aoe])(ng)?(;.*)$/$1$1$2$3/
     - xform/^(\w+?)iu(;.*)$/$1Ⓠ$2/
     - xform/^(\w+?)[uv]an(;.*)$/$1Ⓡ$2/
@@ -37,7 +36,6 @@ zrm_speller:
 flypy_speller:
     #- erase/^xx$/
     - derive/^([jqxy])u(;.*)$/$1v$2/
-    - derive/^([aoe])([ioun])(;.*)$/$1$1$2$3/
     - xform/^([aoe])(ng)?(;.*)$/$1$1$2$3/
     - xform/^(\w+?)iu(;.*)/$1Ⓠ$2/
     - xform/^(\w+?)ei(;.*)/$1Ⓦ$2/
@@ -69,8 +67,8 @@ flypy_speller:
 
 ms_speller:
     - derive/^([jqxy])u(;.*)$/$1v$2/
-    - derive/^([aoe].*)(;.*)$/o$1$2/
-    - xform/^([ae])(.*)(;.*)$/$1$1$2$3/
+    # 零声母：固定用 o + 韵母键（微软双拼规则）
+    - xform/^([aoe].*)(;.*)$/o$1$2/
     - xform/^(\w+?)iu(;.*)/$1Ⓠ$2/
     - xform/^(\w+?)er(;.*)/$1Ⓡ$2/
     - xform/^(\w+?)[uv]an(;.*)/$1Ⓡ$2/
@@ -104,8 +102,8 @@ ms_speller:
 
 sogou_speller:
     - derive/^([jqxy])u(;.*)$/$1v$2/
-    - derive/^([aoe].*)(;.*)$/o$1$2/
-    - xform/^([ae])(.*)(;.*)$/$1$1$2$3/
+    # 零声母：固定用 o + 韵母键（搜狗双拼规则）
+    - xform/^([aoe].*)(;.*)$/o$1$2/
     - xform/^(\w+?)iu(;.*)$/$1Ⓠ$2/
     - xform/^(\w+?)[iu]a(;.*)$/$1Ⓦ$2/
     - xform/^(\w+?)er(;.*)$/$1Ⓡ$2/
@@ -169,7 +167,8 @@ abc_speller:
 
 ziguang_speller:
     - derive/^([jqxy])u(;.*)$/$1v$2/
-    - xform/^([aoe].*)(;.*)$/Ⓞ$1$2/  # 添上固定的零聲母o，先標記爲大寫O
+    # 零声母：固定用 o + 韵母键（紫光双拼规则）
+    - xform/^([aoe].*)(;.*)$/o$1$2/
     - xform/^(\w+?)en(;.*)$/$1Ⓦ$2/
     - xform/^(\w+?)eng(;.*)$/$1Ⓣ$2/
     - xform/^(\w+?)in$|uai(;.*)$/$1Ⓨ$2/
