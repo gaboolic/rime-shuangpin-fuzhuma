@@ -36753,3 +36753,12 @@ use_preset_vocabulary: false
 基弧	ji;ct;qt;tq,qt;vg;tg;zg;ad;qt; hu;gg;gg;gg;rh;no;by;xr;gg;	102
 静定问题	jing;fy;fl;qv;ap;qd;ab;ge;qv; ding;bz;br;bp;ie;jo;wt;pg;gr; wen;mk;mk;km,mk;oo;lr;ad;uk;mk; ti;oy;or;uy,yu;vm;ao;ow;jg;or;	15
 束缚电子	shu;gr;an;ad,mk;df;dl;xs;gk;an; fu;sc;sc;sc,sf;ek;vi;ik;xg;sc; dian;ov,yv;lv;ag,og;ee,ve;lu;oa;jn;av; zi;la;va;aa,vh;aa;nd;hi;bb;va;	16
+
+# 2026-12-27 新增：知乎热榜缺词数理化术语（7 词）
+单重	dan;bu;bl;ba,bd;fs;cj;hn;uj;ea; chong;ql;pa;pa,ql;sg;hg;ld;tg;pa;	0
+宇称算符	yu;by;by;by;is;jd;wn;pg;gy; chen;hx;hx;he;uf;hf;xy;tq;hx; suan;vc;vc;vc;np,nz;ht;rl;th;va; fu;vc;vc;vf;nw,nk;hi;rk;tw;vc;	0
+干涉项	gan;au;au;aa;ss;mj;eg;fg;au; she;du;dp;db;ku;eh;ks;ih;db; xiang;gy;gr;gy,yg;pm;mo;uw;ad;gr;	0
+变号	bian;wy;wy;wy,yy;il;ye;zr;yo;wy; hao;kk;kv;kk;or;rs;da;kg;kv;	0
+奇项	qi;dk;dk;dk;xj,xo;kr;mz;ds;dk; xiang;gy;gr;gy,yg;pm;mo;uw;ad;gr;	0
+末态	mo;am;an;ad,am;ee;dj;fe;gs;an; tai;tx;tx;xt;xn;kp;mh;dy;tx;	0
+自伴	zi;po;po;pa,po;ss;hu;oi;th;pm; ban;rb;rb;rb;xp,xs;oq;ju;wu;rb;	0
