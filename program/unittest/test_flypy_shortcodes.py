@@ -66,7 +66,7 @@ class FlypyShortcodes(unittest.TestCase):
                 self.assertNotIn((char, old), entries)
                 self.assertIn((char, full[:3]), entries)
         for char, code in (('试', 'uiyg/'), ('围', 'wwkw/'), ('翻', 'fjp'),
-                           ('噢', 'ook'), ('嘛', 'mak')):
+                           ('噢', 'ook'), ('嘛', 'mak'), ('宅', 'vdb')):
             self.assertIn((char, code), entries)
         self.assertIn(['她', 'ta', '1'], rows)
 
@@ -112,7 +112,7 @@ class FlypyShortcodes(unittest.TestCase):
                             self.assertEqual(candidates(code)[:2], [full, short])
                             self.assertNotEqual(candidates(code[:-1])[:1], [full])
                     for char, code in (('试', 'uiyg/'), ('围', 'wwkw/'), ('翻', 'fjp'),
-                                       ('曲', 'qul'), ('唉', 'aiku/')):
+                                       ('曲', 'qul'), ('唉', 'aiku/'), ('宅', 'vdb')):
                         with self.subTest(code=code):
                             self.assertEqual(candidates(code)[:1], [char])
                 finally:
