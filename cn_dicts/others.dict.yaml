@@ -6450,6 +6450,24 @@ sort: by_weight
 爷奶	ye;fe;be;fe;fb;cl;hz;wq;be; nai;nn;nn;nn;yu;vs;bv;ve;nn;	0
 靠尺	kao;nf;nf;fg,nf;bu;hy;qr;tf;gf; chi;un;un;ad,vd;qh;so;ci;ny;un;	0
 枪棍	qiang;mv;mv;mc;wt;du;ez;sw;lv; gun;mb;mb;mk;wa;dp;ev;sj;lb;	0
+
+# 2026-12-30 新增：知乎热榜缺词（16 词）
+晚周	wan;oe;ov;om;vr,vk;au;op;jq;om; zhou;kk;kk;kj,kk;oo,uo;br;md;mf;pk;	0
+检材	jian;mq;ma;ma,mq;wd;dm;ef;sw;la; cai;mc;mc;mc;wu;dh;et;sf;lc;	0
+硅光	gui;ut;ut;ug;tg;mg;mg;df;ut; guang;xe;xw;ea,xw;hk;fu;mg;iq;ee;	0
+福马	fu;pt;pt;uf,ut;hw;iw;fq;py;pt; ma;va;va;aa,vh;zz;nm;nm;cn;va;	0
+冷案	leng;ds;ds;dl;fp,fh;ii;wk;uw;dv; an;bm;bm;bm,ma;iw;jd;we;pv;gl;	0
+勇管	yong;sl;sl;ly;pu;ns;ks;ce;vl; guan;vl;vk;vg;nd;hr;rk;tp;vg;	0
+广马	guang;di;di,wp;dp;rr;yh;xg;yy;wp; ma;va;va;aa,vh;zz;nm;nm;cn;va;	0
+签位	qian;vq;va;va,vq;nd;hm;rf;tw;va; wei;rl;rl;rl;xb;ot;ji;wu;rl;	0
+精斑	jing;mo;mo;mq;ll;fb;pv;og;mo; ban;ww;ww;ww;aj,aa;mg;nn;gy;ww;	0
+缩微胶片	suo;sb;sb;ss;eo,es;va;iu;xp;so; wei;rj;iw;xw;hj;hk;wh;tm;rw; jiao;of;ox;oj;ly;bk;vb;eu;ox; pian;pv;pv;pa,pv;ii,ur;ll,ln;ap;th;pv;	0
+腊制	la;oo;oo;ox;lv;ba;vo;ea;oo; zhi;nd;pd;dg,dv;bi;hn;qp;rm;pd;	0
+猴科	hou;qu;qu;qh;bx;kk;mo;qt;qd; ke;hd;hu;hd;uh,us;hj;xj;tu;hu;	0
+通线	tong;zy;zy;zy;pq;yb;ku;ce;zy; xian;sj;sj;sj;ea;vj;ip;xg;sg;	0
+银企	yin;jg;jg;jg;dh;ov;zi;qv;jh; qi;rv;rv;rv;er;om;js;wh;rv;	0
+雄蝉	xiong;uv;uf;vh,vs;da,sa;kg;nu;dc;aa; chan;iu;il;id;fs;lj;cn;ju;id;	0
+昇腾卡	sheng;oc;ou;ou;vz,vp;at;ol;jt;ou; teng;om;om;om;lz;bm;vn;eu;om; ka;ub;ub;bx,ub;ph;yy;yy;hh;ub;	0
 曲彤	qu;kc;la;aa,oa;pd,vp;tw,xw;yq;ma;aa; tong;dp;dp;pd;ou,uu;bh;me;my;dp;	0
 刘明远	liu;wd;wd;dw,wd;ji;yn;vp;yj;wd; ming;oo;oo;oo;vl;ab;ov;je;oo; yuan;zy;ze;zy;uq;yu;mu;fq;ze;	0
 王义为	wang;at;at;aa;aa;mg;nw;gg;at; yi;dx;dx;di,id;hy,yh;ik,xk;ib;yq;dx; wei;ld;dd;dd;hh,uu;ii;ii;o,yl;dd;	0
