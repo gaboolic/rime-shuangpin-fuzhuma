@@ -35859,3 +35859,16 @@ use_preset_vocabulary: false
 
 # 2026-12-28 新增：知乎热榜缺词文学角色名（1 词）
 卢娜	lu;bu;lu;bu;pq;ys;yc;hn;au; na;ne;ne;nn;yb;vl;bt;vv;ne;	0
+
+# 2026-12-31 新增：知乎热榜缺词《斗破苍穹》《水浒传》《秦吏》专名（11 词）
+萧族	xiao;cb;cs;cs;zf;tl;lh;av;cs; zu;fu;fu;fu;fx;yk;lo;yt;fd;	0
+萧玄	xiao;cb;cs;cs;zf;tl;lh;av;cs; xuan;wy;wy;wy;ip;yi;zi;yx;ws;	0
+魂族	hun;yg;eg;gy,yg;us,up;mi;ba;fc;ev; zu;fu;fu;fu;fx;yk;lo;yt;fd;	0
+斗尊	dou;ud;du;du;hs,sh;yj;jd;uf;du; zun;bc;bc;cq,qc;fk;ti;hk;us;ec;	0
+炎盟	yan;hh;hh;hh;tt;ff;cc;oo;hh; meng;om;om;mm;vd,va;at;oa;je;om;	0
+魂殿	hun;yg;eg;gy,yg;us,up;mi;ba;fc;ev; dian;uu;uy;ug;ql;se;cr;na;uy;	0
+唐震	tang;gk;gk;gk;ro;ir;xd;yv;gk; zhen;yi;yn;yi;yh;mv;tf;fd;yh;	0
+萧战	xiao;cb;cs;cs;zf;tl;lh;av;cs; zhan;vg;lg;gv;pa,ph;yi;yp;hk;vg;	0
+魂灭生	hun;yg;eg;gy,yg;us,up;mi;ba;fc;ev; mie;ah;ah;ah;dt;mf,xf;fc;go;ah; sheng;pf;pf;na;eg;hm;ls;tg;pa;	0
+锦儿	jin;jj;jj;jb,jj;dy;ob;zr;qr;jj; er;pv;pv;pg;kk;lu;pe;qt;pv;	0
+黑夫	hei;lh;lh;ad,ha;nn;wf;ph;lf;ae; fu;er;an;ad,er;ee;qo;hf;fw;an;	0
